@@ -340,9 +340,17 @@
     const el = document.getElementById(id);
     if (!el) return;
     closeSearch();
-    const y = el.getBoundingClientRect().top + window.scrollY - 80;
-    window.scrollTo({ top: y, behavior: root.classList.contains('no-motion') ? 'auto' : 'smooth' });
-    if (el.classList.contains('chapter')) el.classList.add('in');
+    // Let the modal release the page before jumping. Long smooth scrolls across
+    // a 100k-pixel book look broken, so search results jump instantly.
+    setTimeout(() => {
+      const y = el.getBoundingClientRect().top + window.scrollY - 80;
+      const docRoot = document.documentElement;
+      const previous = docRoot.style.scrollBehavior;
+      docRoot.style.scrollBehavior = 'auto';
+      window.scrollTo({ top: y });
+      docRoot.style.scrollBehavior = previous;
+      if (el.classList.contains('chapter')) el.classList.add('in');
+    }, 60);
   }
   searchOpenBtn && searchOpenBtn.addEventListener('click', openSearch);
   searchCloseBtn && searchCloseBtn.addEventListener('click', closeSearch);
