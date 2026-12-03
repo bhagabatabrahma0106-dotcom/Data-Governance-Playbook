@@ -1,0 +1,16 @@
+{
+  "version": 2,
+  "builds": [
+    { "src": "index.html", "use": "@vercel/static" },
+    { "src": "assets/**", "use": "@vercel/static" },
+    { "src": "data/**", "use": "@vercel/static" },
+    { "src": "tools/**", "use": "@vercel/static" },
+    { "src": "The-Data-Governance-Playbook.pdf", "use": "@vercel/static" }
+  ],
+  "routes": [
+    { "src": "/assets/(.*)", "headers": { "cache-control": "s-maxage=31536000, immutable" }, "dest": "/assets/$1" },
+    { "src": "/data/(.*)", "headers": { "cache-control": "s-maxage=31536000, immutable" }, "dest": "/data/$1" },
+    { "src": "/The-Data-Governance-Playbook.pdf", "dest": "/The-Data-Governance-Playbook.pdf" },
+    { "src": "/(.*)", "dest": "/index.html" }
+  ]
+}
