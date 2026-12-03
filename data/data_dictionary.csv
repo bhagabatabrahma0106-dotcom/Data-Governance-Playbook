@@ -1,0 +1,25 @@
+table_name,column_name,data_type,business_definition,sensitivity,domain
+invoices,invoice_no,varchar(20),Invoice or credit-note number; C prefix means cancellation,Public,Order domain
+invoices,stock_code,varchar(20),Product code,Public,Product domain
+invoices,description,varchar(200),Product description as captured at sale time,Public,Product domain
+invoices,quantity,int,Units sold; negative on cancellations and returns,Confidential,Order domain
+invoices,invoice_date,datetime2,Timestamp the transaction was created,Confidential,Order domain
+invoices,unit_price,"decimal(12,2)",Unit price in GBP,Confidential,Finance domain
+invoices,customer_id,int,Pseudonymous customer number; null at guest checkout,Personal,Customer domain
+invoices,country,varchar(60),Country of the customer at time of sale,Personal,Customer domain
+customers,crm_record_id,varchar(20),CRM row identifier (not the customer key),Internal,Customer domain
+customers,customer_id,int,Customer number shared with the order system,Personal,Customer domain
+customers,customer_name,varchar(120),Full name,PII,Customer domain
+customers,email,varchar(200),Email address,PII,Customer domain
+customers,phone,varchar(40),Telephone number,PII,Customer domain
+customers,postcode,varchar(20),Postal code,PII,Customer domain
+customers,marketing_consent,bit,Lawful marketing permission,Personal,Privacy
+payments,amount_gbp,"decimal(12,2)",Payment or refund amount in GBP,Confidential,Finance domain
+payments,status,varchar(20),"captured, pending, refunded or short_paid",Confidential,Finance domain
+shipments,promised_date,date,Date promised to the customer,Internal,Operations
+shipments,delivered_date,date,Actual delivery date; null if not delivered,Internal,Operations
+reviews,comment,varchar(1000),Free-text customer comment; may contain accidental PII,PII,Customer domain
+reviews,score,tinyint,Customer rating from 1 to 5,Internal,Customer domain
+products,stock_code,varchar(20),Product business key,Public,Product domain
+products,category,varchar(40),Merchandising category,Public,Product domain
+products,supplier_id,varchar(20),Supplier foreign key,Confidential,Supplier domain

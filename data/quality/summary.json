@@ -1,0 +1,113 @@
+{
+  "feed": "dirty",
+  "source_file": "invoices_dirty.csv",
+  "rows_in": 142,
+  "structural_rejects": 3,
+  "rows_checked": 139,
+  "rows_failed": 9,
+  "row_pass_rate": 93.53,
+  "rules_failed": 7,
+  "average_rule_pass_rate": 99.35,
+  "rules": [
+    {
+      "rule_id": "DQ-001",
+      "rule_name": "Invoice number present",
+      "dimension": "Completeness",
+      "records_checked": 139,
+      "records_failed": 0,
+      "pass_rate": 100.0,
+      "threshold_pct": 100.0,
+      "status": "pass"
+    },
+    {
+      "rule_id": "DQ-002",
+      "rule_name": "Stock code present",
+      "dimension": "Completeness",
+      "records_checked": 139,
+      "records_failed": 0,
+      "pass_rate": 100.0,
+      "threshold_pct": 100.0,
+      "status": "pass"
+    },
+    {
+      "rule_id": "DQ-003",
+      "rule_name": "Description present",
+      "dimension": "Completeness",
+      "records_checked": 139,
+      "records_failed": 1,
+      "pass_rate": 99.28,
+      "threshold_pct": 99.5,
+      "status": "fail"
+    },
+    {
+      "rule_id": "DQ-004",
+      "rule_name": "No duplicate invoice line",
+      "dimension": "Uniqueness",
+      "records_checked": 139,
+      "records_failed": 2,
+      "pass_rate": 98.56,
+      "threshold_pct": 100.0,
+      "status": "fail"
+    },
+    {
+      "rule_id": "DQ-005",
+      "rule_name": "Quantity valid",
+      "dimension": "Validity",
+      "records_checked": 139,
+      "records_failed": 2,
+      "pass_rate": 98.56,
+      "threshold_pct": 100.0,
+      "status": "fail"
+    },
+    {
+      "rule_id": "DQ-006",
+      "rule_name": "Unit price non-negative",
+      "dimension": "Validity",
+      "records_checked": 139,
+      "records_failed": 1,
+      "pass_rate": 99.28,
+      "threshold_pct": 100.0,
+      "status": "fail"
+    },
+    {
+      "rule_id": "DQ-007",
+      "rule_name": "Invoice date in range",
+      "dimension": "Timeliness",
+      "records_checked": 139,
+      "records_failed": 1,
+      "pass_rate": 99.28,
+      "threshold_pct": 100.0,
+      "status": "fail"
+    },
+    {
+      "rule_id": "DQ-008",
+      "rule_name": "Country in reference list",
+      "dimension": "Validity",
+      "records_checked": 139,
+      "records_failed": 1,
+      "pass_rate": 99.28,
+      "threshold_pct": 99.5,
+      "status": "fail"
+    },
+    {
+      "rule_id": "DQ-009",
+      "rule_name": "Customer exists or is guest",
+      "dimension": "Referential",
+      "records_checked": 139,
+      "records_failed": 1,
+      "pass_rate": 99.28,
+      "threshold_pct": 100.0,
+      "status": "fail"
+    },
+    {
+      "rule_id": "DQ-010",
+      "rule_name": "Product exists",
+      "dimension": "Referential",
+      "records_checked": 139,
+      "records_failed": 0,
+      "pass_rate": 100.0,
+      "threshold_pct": 100.0,
+      "status": "pass"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+rule_id,rule_name,dimension,records_checked,records_failed,pass_rate,threshold_pct,status
+DQ-001,Invoice number present,Completeness,139,0,100.0,100.0,pass
+DQ-002,Stock code present,Completeness,139,0,100.0,100.0,pass
+DQ-003,Description present,Completeness,139,1,99.28,99.5,fail
+DQ-004,No duplicate invoice line,Uniqueness,139,2,98.56,100.0,fail
+DQ-005,Quantity valid,Validity,139,2,98.56,100.0,fail
+DQ-006,Unit price non-negative,Validity,139,1,99.28,100.0,fail
+DQ-007,Invoice date in range,Timeliness,139,1,99.28,100.0,fail
+DQ-008,Country in reference list,Validity,139,1,99.28,99.5,fail
+DQ-009,Customer exists or is guest,Referential,139,1,99.28,100.0,fail
+DQ-010,Product exists,Referential,139,0,100.0,100.0,pass

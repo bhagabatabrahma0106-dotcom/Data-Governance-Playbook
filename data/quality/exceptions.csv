@@ -1,0 +1,10 @@
+source_row_id,invoice_no,stock_code,test_note,failure_count,failed_rules
+TEST-001,TEST-001,85123A,valid control row,1,DQ-004
+TEST-002,TEST-001,85123A,exact duplicate of TEST-001,1,DQ-004
+TEST-004,TEST-004,85099B,future date,1,DQ-007
+TEST-005,TEST-005,22470,zero quantity,1,DQ-005
+TEST-006,TEST-006,84997B,negative unit price,1,DQ-006
+TEST-007,TEST-007,85123A,blank description,1,DQ-003
+TEST-008,TEST-008,22385,invalid country,1,DQ-008
+TEST-009,TEST-009,22630,invalid customer id,1,DQ-009
+TEST-012,TEST-012,23166,quantity outlier,1,DQ-005

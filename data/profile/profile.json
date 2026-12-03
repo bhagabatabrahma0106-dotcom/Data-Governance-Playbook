@@ -1,0 +1,136 @@
+{
+  "tables": [
+    {
+      "table": "invoices.csv",
+      "rows": 130,
+      "columns": 10,
+      "duplicate_rows": 0,
+      "missing_cells": 13,
+      "missing_by_column": {
+        "customer_id": 13
+      }
+    },
+    {
+      "table": "customers.csv",
+      "rows": 16,
+      "columns": 14,
+      "duplicate_rows": 0,
+      "missing_cells": 0,
+      "missing_by_column": {}
+    },
+    {
+      "table": "products.csv",
+      "rows": 84,
+      "columns": 7,
+      "duplicate_rows": 0,
+      "missing_cells": 0,
+      "missing_by_column": {}
+    },
+    {
+      "table": "suppliers.csv",
+      "rows": 7,
+      "columns": 6,
+      "duplicate_rows": 0,
+      "missing_cells": 0,
+      "missing_by_column": {}
+    },
+    {
+      "table": "payments.csv",
+      "rows": 25,
+      "columns": 8,
+      "duplicate_rows": 0,
+      "missing_cells": 0,
+      "missing_by_column": {}
+    },
+    {
+      "table": "shipments.csv",
+      "rows": 23,
+      "columns": 7,
+      "duplicate_rows": 0,
+      "missing_cells": 2,
+      "missing_by_column": {
+        "delivered_date": 2
+      }
+    },
+    {
+      "table": "reviews.csv",
+      "rows": 23,
+      "columns": 7,
+      "duplicate_rows": 0,
+      "missing_cells": 3,
+      "missing_by_column": {
+        "customer_id": 2,
+        "comment": 1
+      }
+    },
+    {
+      "table": "invoices_dirty.csv",
+      "rows": 142,
+      "columns": 11,
+      "duplicate_rows": 0,
+      "missing_cells": 146,
+      "missing_by_column": {
+        "invoice_no": 1,
+        "stock_code": 1,
+        "description": 1,
+        "customer_id": 13,
+        "test_note": 130
+      }
+    }
+  ],
+  "invoices": {
+    "rows": 130,
+    "invoices": 23,
+    "customers": 14,
+    "products": 84,
+    "countries": 6,
+    "date_min": "2011-01-07 14:53:00",
+    "date_max": "2011-03-25 14:50:00",
+    "gross_gbp": 142732.19,
+    "cancellations_gbp": -77183.6,
+    "returns_gbp": 0.0,
+    "net_revenue_gbp": 65548.59,
+    "guest_lines": 13,
+    "guest_invoices": 2,
+    "cancellation_invoices": 1,
+    "orphan_customer_lines": 0,
+    "orphan_product_lines": 0,
+    "invoice_customers_not_in_crm": []
+  },
+  "dirty_feed": {
+    "rows": 142,
+    "structural_rejects": 3,
+    "structural_reject_notes": [
+      "null invoice number",
+      "non-ISO date",
+      "blank stock code"
+    ],
+    "business_rule_candidates": 139
+  },
+  "reviews": {
+    "rows": 23,
+    "avg_score": 3.65,
+    "low_scores": 6,
+    "blank_comments": 1,
+    "pii_rows": [
+      {
+        "review_id": "REV-0002",
+        "findings": [
+          "email"
+        ]
+      },
+      {
+        "review_id": "REV-0014",
+        "findings": [
+          "phone"
+        ]
+      },
+      {
+        "review_id": "REV-0022",
+        "findings": [
+          "phone"
+        ]
+      }
+    ]
+  }
+}

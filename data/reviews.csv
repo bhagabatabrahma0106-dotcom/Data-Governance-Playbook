@@ -1,0 +1,24 @@
+review_id,invoice_no,customer_id,score,comment,created_at,is_synthetic
+REV-0001,540478,15769,5,Exactly as described. Would order again.,2011-01-14,true
+REV-0002,540507,12939,5,Email me at tom.baker@example.com to arrange a replacement.,2011-01-15,true
+REV-0003,540689,17450,1,Good value for a wholesale order.,2011-01-22,true
+REV-0004,540785,12557,5,,2011-01-18,true
+REV-0005,541093,12471,5,The box arrived crushed and two glasses were broken.,2011-01-19,true
+REV-0006,541431,12346,5,The box arrived crushed and two glasses were broken.,2011-01-23,true
+REV-0007,541756,12664,5,Still waiting for this order.,2011-01-28,true
+REV-0008,543047,16210,4,Still waiting for this order.,2011-02-10,true
+REV-0009,543192,17381,3,One item was missing but the team sorted it out.,2011-02-13,true
+REV-0010,543379,18102,5,One item was missing but the team sorted it out.,2011-02-12,true
+REV-0011,543831,15769,5,Perfect for our Christmas window display.,2011-02-21,true
+REV-0012,544073,14935,1,Good value for a wholesale order.,2011-02-26,true
+REV-0013,544938,,1,Exactly as described. Would order again.,2011-03-10,true
+REV-0014,545320,14156,5,Please call me on +44 7700 900123 about the damaged box.,2011-03-07,true
+REV-0015,545644,16333,1,Arrived quickly and the packaging was excellent.,2011-03-16,true
+REV-0016,545865,15769,3,Perfect for our Christmas window display.,2011-03-14,true
+REV-0017,546067,17450,5,Exactly as described. Would order again.,2011-03-17,true
+REV-0018,546411,12939,1,Still waiting for this order.,2011-03-21,true
+REV-0019,546789,15769,4,Exactly as described. Would order again.,2011-03-24,true
+REV-0020,547089,,1,One item was missing but the team sorted it out.,2011-04-06,true
+REV-0021,547812,18102,5,The box arrived crushed and two glasses were broken.,2011-03-31,true
+REV-0022,547821,12621,4,Please call me on +44 7700 900123 about the damaged box.,2011-04-03,true
+REV-0023,540478,15769,5,Exactly as described. Would order again.,2011-01-14,true

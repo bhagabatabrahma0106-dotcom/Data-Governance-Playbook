@@ -1,0 +1,17 @@
+crm_record_id,customer_id,customer_name,email,phone,city,postcode,country,segment,marketing_consent,created_at,updated_at,source_system,is_synthetic
+CRM-0001,17450,Oliver Hartley,oliver.hartley@example.com,+44 7700 900101,London,EC1A 1BB,United Kingdom,Wholesale,true,2010-04-20,2011-03-31,Shopify,true
+CRM-0002,15769,Amelia Clarke,amelia.clarke@example.com,+44 7700 900102,Manchester,M1 1AE,United Kingdom,Wholesale,true,2010-08-17,2011-03-31,Shopify,true
+CRM-0003,18102,George Whitfield,george.whitfield@example.com,+44 7700 900103,Bristol,BS1 4DJ,United Kingdom,Wholesale,false,2010-06-11,2011-03-31,Shopify,true
+CRM-0004,12939,Sophie Bennett,sophie.bennett@example.com,+44 7700 900104,Leeds,LS1 4AP,United Kingdom,Retail,false,2010-07-18,2011-03-31,Shopify,true
+CRM-0005,12557,Lucía Romero,lucia.romero@example.com,+34 600 000 101,Barcelona,08001,Spain,Wholesale,true,2010-08-05,2011-03-31,Shopify,true
+CRM-0006,12471,Lukas Weber,lukas.weber@example.com,+49 30 0000001,Berlin,10115,Germany,Retail,false,2010-05-11,2011-03-31,Shopify,true
+CRM-0007,12346,Margaret Hughes,margaret.hughes@example.com,+44 7700 900105,London,SW1A 1AA,United Kingdom,VIP,true,2010-07-25,2011-03-31,Shopify,true
+CRM-0008,12664,Aino Korhonen,aino.korhonen@example.com,+358 40 000 0001,Helsinki,00100,Finland,Retail,true,2010-05-04,2011-03-31,Shopify,true
+CRM-0009,16210,Daniel Foster,daniel.foster@example.com,+44 7700 900106,Birmingham,B1 1BB,United Kingdom,Retail,true,2010-03-11,2011-03-31,Shopify,true
+CRM-0010,17381,Priya Nair,priya.nair@example.com,+44 7700 900107,London,E1 6AN,United Kingdom,Wholesale,true,2010-08-29,2011-03-31,Shopify,true
+CRM-0011,14935,Élodie Martin,elodie.martin@example.com,+44 7700 900108,St Helier,JE2 3NB,Channel Islands,Retail,true,2010-07-14,2011-03-31,Shopify,true
+CRM-0012,14156,Siobhán Murphy,siobhan.murphy@example.com,+353 85 000 0001,Dublin,D02 X285,EIRE,Wholesale,true,2010-08-04,2011-03-31,Shopify,true
+CRM-0013,16333,Harry Chapman,harry.chapman@example.com,+44 7700 900109,Nottingham,NG1 5FS,United Kingdom,Retail,true,2010-07-12,2011-03-31,Shopify,true
+CRM-0014,12621,Klara Schmidt,klara.schmidt@example.com,+49 89 0000001,Munich,80331,Germany,Retail,false,2010-03-22,2011-03-31,Shopify,true
+CRM-0015,15769,Amelia Clark,a.clark@example.com,+44 7700 900112,Manchester,M1 1AE,United Kingdom,Wholesale,false,2010-09-14,2011-02-02,Legacy ERP,true
+CRM-0016,18102,G. Whitfield,george.whitfield@example.com,+44 7700 900103,Bristol,BS1 4DJ,United Kingdom,Wholesale,true,2010-11-20,2011-03-01,Legacy ERP,true

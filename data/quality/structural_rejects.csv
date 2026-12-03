@@ -1,0 +1,4 @@
+source_row_id,invoice_no,stock_code,invoice_date,test_note,reason
+TEST-003,,22469,2011-01-11 10:00:00,null invoice number,invoice_no missing
+TEST-010,TEST-010,22936,,non-ISO date,invoice_date not ISO
+TEST-011,TEST-011,,2011-01-15 16:00:00,blank stock code,stock_code missing

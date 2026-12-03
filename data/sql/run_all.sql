@@ -1,0 +1,9 @@
+:r .\00_create_database.sql
+:r .\01_staging.sql
+:r .\02_typed_landing.sql
+:r .\03_profile.sql
+:r .\04_quality.sql
+:r .\05_master_data.sql
+:r .\06_governance.sql
+:r .\07_marts.sql
+:r .\08_ai.sql

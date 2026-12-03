@@ -52,12 +52,21 @@ chapters = [
     ("18", "The first 90 days"),
     ("19", "The interview playbook"),
     ("20", "Templates, checklists and the one-page artefacts"),
+    ("21", "A real company, a real extract, a working pipeline"),
+    ("22", "Four domains, ten CDEs, one accountable name per decision"),
+    ("23", "One column, three descriptions, one search result"),
+    ("24", "Follow the pound: lineage, impact and the shortcut it found"),
+    ("25", "Quality you can put in a release gate"),
+    ("26", "Two records, one customer, and a consent that cannot be averaged"),
+    ("27", "Privacy is a path, not a policy"),
+    ("28", "The number, the contract and the evidence behind it"),
 ]
 
 parts = [
     ("Part I — Foundations", "Decide how decisions get made", chapters[:3]),
     ("Part II — The backbone", "Make the invisible visible", chapters[3:13]),
-    ("Part III — Scale and prove value", "Turn control into growth", chapters[13:]),
+    ("Part III — Scale and prove value", "Turn control into growth", chapters[13:20]),
+    ("Part IV — Run it live", "Run it live: one company, one dataset, every control", chapters[20:]),
 ]
 
 toc = []
@@ -79,7 +88,7 @@ for part_title, part_marker, subset in parts:
     part_page = find(part_marker, 2)
     add(1, part_title, part_page)
     for num, title in subset:
-        add(2, f"{num} · {title}", find(title, part_page or 2))
+        add(2, f"{num} — {title}", find(title, part_page or 2))
 
 add(1, "Appendix A — Glossary", find("A P P E N D I X A", 2, prefer_last=True))
 add(1, "Appendix B — References and video library", find("A P P E N D I X B", 2, prefer_last=True))

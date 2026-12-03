@@ -1,0 +1,87 @@
+# AI context data contract
+# The assistant may retrieve only what this contract allows.
+# Test: SELECT * FROM gov.vw_ai_readiness; SELECT * FROM mart.vw_ai_context;
+
+contract: ai-context
+version: 0.9.0
+status: pilot
+owner: ravi.menon@kestrel.example
+steward: priya.nair@kestrel.example
+domain: AI
+dataset: mart.vw_ai_context
+grain: one row per context item
+description: >
+  The retrieval corpus for the Kestrel support assistant. Certified metrics,
+  approved CDEs and PII-free review text only. No raw customer contact data,
+  no unapproved glossary terms and no uncertified metric.
+
+allowed_context_types:
+  - metric
+  - cde
+  - review
+
+forbidden:
+  - raw email, phone or postcode
+  - customer_name
+  - payment gateway reference
+  - uncertified metric
+  - glossary term without an owner
+
+quality:
+  - id: AI-001
+    name: PII-free context
+    rule: pii_findings_in_context = 0
+    severity: critical
+    action: block release
+  - id: AI-002
+    name: Citation required
+    rule: every answered response has at least one context_id
+    severity: critical
+    action: block release
+  - id: AI-003
+    name: Refusal on low retrieval
+    rule: top_score < 0.10 returns a refusal, never a guess
+    severity: critical
+    action: block release
+  - id: AI-004
+    name: Evaluation pass
+    rule: overall_pass_rate >= 0.90 on the frozen eval set
+    severity: high
+    action: block release
+  - id: AI-005
+    name: Human review
+    rule: high-risk use cases have a named human reviewer
+    severity: high
+    action: block release
+
+evaluation:
+  set: ai/eval.json
+  questions: 8
+  answerable: 5
+  refusal_cases: 3
+  metrics:
+    hit_at_3: 1.0
+    refusal_accuracy: 1.0
+    citation_coverage: 1.0
+    pii_leakage: 0
+    overall_pass_rate: 1.0
+  reviewed_on: 2026-01-20
+  reviewer: Grace Okafor
+
+access:
+  classification: Internal
+  roles:
+    - AIservice
+    - DataSteward
+    - PrivacyLead
+  row_filter: none
+  logging: every prompt, retrieval id and answer for 90 days
+
+change_management:
+  breaking_changes:
+    - add a context type
+    - remove a context type
+    - change the retrieval threshold
+    - change the evaluation set
+  notice_days: 14
+  approval: AI Product Owner + Privacy Lead

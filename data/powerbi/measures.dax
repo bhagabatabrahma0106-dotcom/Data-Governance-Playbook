@@ -1,0 +1,110 @@
+// ============================================================
+// Kestrel & Co. — Power BI measures for the certified model
+// Model: fact_sales, fact_fulfilment, dim_customer, dim_product,
+//        dim_date, dq_scorecard, metric_catalog
+// Every measure below has a definition in gov.metric_catalog.
+// ============================================================
+
+// ---------- revenue ----------
+Net Revenue =
+SUM ( fact_sales[line_total] )
+
+Gross Revenue =
+CALCULATE (
+    SUM ( fact_sales[line_total] ),
+    fact_sales[line_total] > 0
+)
+
+Cancellations =
+CALCULATE (
+    SUM ( fact_sales[line_total] ),
+    fact_sales[is_cancellation] = 1
+)
+
+Returns =
+CALCULATE (
+    SUM ( fact_sales[line_total] ),
+    fact_sales[is_return] = 1
+)
+
+// Should be zero on every visual. Put it on the finance QA page.
+Revenue Bridge Variance =
+[Gross Revenue] + [Cancellations] + [Returns] - [Net Revenue]
+
+Orders =
+CALCULATE (
+    DISTINCTCOUNT ( fact_sales[invoice_no] ),
+    fact_sales[is_cancellation] = 0
+)
+
+Active Customers =
+CALCULATE (
+    DISTINCTCOUNT ( fact_sales[customer_sk] ),
+    fact_sales[is_cancellation] = 0,
+    DATESINPERIOD ( dim_date[Date], MAX ( dim_date[Date] ), -365, DAY )
+)
+
+Revenue per Customer =
+DIVIDE ( [Net Revenue], [Active Customers] )
+
+// ---------- fulfilment ----------
+Late Deliveries =
+CALCULATE (
+    COUNTROWS ( fact_fulfilment ),
+    fact_fulfilment[is_late] = 1
+)
+
+Delivered Shipments =
+CALCULATE (
+    COUNTROWS ( fact_fulfilment ),
+    fact_fulfilment[is_delivered] = 1
+)
+
+Late Delivery Rate =
+DIVIDE ( [Late Deliveries], [Delivered Shipments] )
+
+On-time Delivery % =
+1 - [Late Delivery Rate]
+
+// ---------- quality and governance ----------
+DQ Rule Pass Rate =
+AVERAGE ( dq_scorecard[pass_rate] )
+
+DQ Rules Failing =
+CALCULATE (
+    COUNTROWS ( dq_scorecard ),
+    dq_scorecard[status] = "fail"
+)
+
+Certified Metrics =
+CALCULATE (
+    COUNTROWS ( metric_catalog ),
+    metric_catalog[certified] = 1
+)
+
+// Guardrail: show a revenue number only when the selected metric is certified.
+Certified Net Revenue =
+IF (
+    SELECTEDVALUE ( metric_catalog[certified] ) = 1,
+    [Net Revenue],
+    BLANK ()
+)
+
+// ---------- display ----------
+Net Revenue (GBP) =
+FORMAT ( [Net Revenue], "£#,##0" )
+
+Late Delivery Rate % =
+FORMAT ( [Late Delivery Rate], "0.0%" )
+
+// ---------- tooltip / QA page ----------
+Revenue Date Max =
+MAX ( fact_sales[invoice_date] )
+
+Revenue Rows =
+COUNTROWS ( fact_sales )
+
+// A report page should show this next to Net Revenue. If it is not zero,
+// the report is not certified.
+Certification Check =
+IF ( ABS ( [Revenue Bridge Variance] ) < 0.01, "PASS", "FAIL — do not publish" )

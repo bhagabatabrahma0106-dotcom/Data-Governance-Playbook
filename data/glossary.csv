@@ -1,0 +1,13 @@
+term,display_name,definition,formula,owner
+GMV,Gross merchandise value,"Sum of positive invoice line value before cancellations and returns, in GBP.",SUM(quantity * unit_price) where line_total > 0,Finance
+Net revenue,Net revenue,"Gross revenue plus cancellations and returns, in GBP. The only revenue number certified for the board pack.",gross_revenue_gbp + cancellations_gbp + returns_gbp,Finance
+Cancellation,Cancellation,A credit note that reverses all or part of a previous invoice.,invoice_no LIKE 'C%',Order
+Active customer,Active customer,A customer with at least one non-cancelled invoice in the last 365 days.,"COUNT(DISTINCT customer_id) where invoice_date >= DATEADD(year,-1,GETDATE())",Customer
+On-time delivery,On-time delivery,A shipment delivered on or before its promised date.,delivered_date <= promised_date,Operations
+Late delivery,Late delivery,A shipment delivered after its promised date.,delivered_date > promised_date,Operations
+Customer,Customer,A party that places an order; may be a guest with no CRM record.,One row per customer_id in the golden customer view,Customer
+Golden customer,Golden customer,"The survivorship-built, deduplicated view of a customer across CRM and order systems.",One row per customer_id after match/merge,Customer
+Data quality score,Data quality score,Weighted percentage of quality checks that pass for a dataset.,passed checks / total checks * 100,Governance
+Exception,Data quality exception,A record that fails one or more active quality rules and needs triage.,Rule result = fail,Governance
+PII,Personally identifiable information,Data that identifies or can reasonably identify a person.,Classification = PII,Privacy
+Retention period,Retention period,The minimum and maximum time a record is kept for a legal or business reason.,disposition_date = trigger_date + retention_months,Privacy

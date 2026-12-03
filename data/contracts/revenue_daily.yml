@@ -1,0 +1,128 @@
+# Revenue Daily data contract
+# Owner: Finance Data Owner. Steward: Revenue Steward.
+# Test: EXEC gov.usp_test_revenue_contract;
+# The YAML is the human-readable agreement; the stored procedure is the
+# executable half. Change both in the same pull request.
+
+contract: revenue-daily
+version: 1.2.0
+status: active
+owner: tom.baker@kestrel.example
+steward: priya.nair@kestrel.example
+domain: Finance
+dataset: mart.vw_revenue_daily
+grain: one row per revenue_date
+description: >
+  Certified daily revenue for the CFO pack and finance close. Gross revenue is
+  positive invoice line value. Cancellations and returns are negative. Net
+  revenue is the sum of all three and is the only revenue number certified for
+  the board pack.
+
+freshness:
+  max_delay_hours: 24
+  measured_against: max(invoice_date)
+  alert_after_missed_runs: 2
+  timezone: Europe/London
+
+schema:
+  - name: revenue_date
+    type: date
+    nullable: false
+    description: Date the invoice was raised, in Europe/London.
+  - name: gross_gbp
+    type: decimal(14,2)
+    nullable: false
+    description: Sum of positive invoice line value.
+  - name: cancellations_gbp
+    type: decimal(14,2)
+    nullable: false
+    description: Credit-note value; zero or negative.
+  - name: returns_gbp
+    type: decimal(14,2)
+    nullable: false
+    description: Negative lines on non-cancellation invoices; zero or negative.
+  - name: net_revenue_gbp
+    type: decimal(14,2)
+    nullable: false
+    description: gross_gbp + cancellations_gbp + returns_gbp.
+  - name: orders
+    type: integer
+    nullable: false
+    description: Distinct non-cancelled invoices.
+  - name: customers
+    type: integer
+    nullable: false
+    description: Distinct customer numbers, including null guest checkouts excluded from the count.
+
+quality:
+  - id: REV-001
+    name: Arithmetic identity
+    rule: abs(net_revenue_gbp - (gross_gbp + cancellations_gbp + returns_gbp)) <= 0.01
+    severity: critical
+    action: block release
+  - id: REV-002
+    name: Unique date
+    rule: count(revenue_date) = count(distinct revenue_date)
+    severity: critical
+    action: block release
+  - id: REV-003
+    name: Date boundary
+    rule: revenue_date <= max(source.invoice_date)
+    severity: high
+    action: block release
+  - id: REV-004
+    name: Freshness
+    rule: max(revenue_date) >= max(source.invoice_date) - 1 day
+    severity: high
+    action: alert and annotate
+  - id: REV-005
+    name: Non-empty
+    rule: count(*) > 0 and sum(orders) > 0
+    severity: critical
+    action: block release
+
+semantics:
+  gross_gbp: >
+    Sum of quantity * unit_price for lines where line_total > 0. Includes
+    wholesale and retail orders. Excludes credit notes.
+  cancellations_gbp: >
+    Sum of quantity * unit_price for invoices whose number begins with C.
+    Reported as a negative number so the bridge adds cleanly.
+  returns_gbp: >
+    Sum of negative lines on non-cancellation invoices. A negative quantity on
+    a C invoice is a cancellation, not a return.
+  net_revenue_gbp: >
+    Gross plus cancellations plus returns. This is the certified number. Do not
+    create a second net revenue measure in a report.
+
+access:
+  classification: Confidential
+  roles:
+    - FinanceAnalyst
+    - CFO
+    - DataSteward
+  row_filter: none
+  export: aggregate only
+  pii: none
+
+change_management:
+  breaking_changes:
+    - rename a column
+    - change a data type
+    - remove a column
+    - change the grain
+    - change the net revenue formula
+  notice_days: 30
+  approval: Finance Data Owner
+  versioning: semver
+
+consumers:
+  - name: CFO weekly pack
+    criticality: high
+    contact: cfo-office@kestrel.example
+  - name: Finance close
+    criticality: high
+    contact: finance-ops@kestrel.example
+  - name: Board narrative generator
+    criticality: medium
+    contact: ai-product@kestrel.example

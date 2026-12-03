@@ -1,0 +1,8 @@
+supplier_id,supplier_name,country,risk_tier,contract_end,category
+SUP-01,Hearth & Co. Interiors,United Kingdom,Low,2012-12-31,Home
+SUP-02,Copper Lane Kitchenware,United Kingdom,Low,2012-06-30,Kitchen
+SUP-03,Noel Imports BV,Netherlands,Medium,2011-12-31,Seasonal
+SUP-04,Fold & Tie Paper Goods,United Kingdom,Low,2013-03-31,Stationery
+SUP-05,Grün Garten Handel,Germany,Medium,2012-09-30,Garden
+SUP-06,Savon & Sel,France,High,2011-09-30,Bath
+SUP-07,Northline Packaging,United Kingdom,Low,2013-12-31,Packaging
