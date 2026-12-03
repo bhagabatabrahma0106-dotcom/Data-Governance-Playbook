@@ -94,6 +94,14 @@
         <a href="#ch27" class="toc-link" data-ch="ch27"><span>27</span> Privacy, access, retention</a>
         <a href="#ch28" class="toc-link" data-ch="ch28"><span>28</span> Contracts, AI, proof</a>
 
+        <p class="toc-label">Part V — Interview Mastery</p>
+        <a href="#ch29" class="toc-link" data-ch="ch29"><span>29</span> Data Governance &amp; Data Quality</a>
+        <a href="#ch30" class="toc-link" data-ch="ch30"><span>30</span> Metadata, Lineage &amp; Master Data</a>
+        <a href="#ch31" class="toc-link" data-ch="ch31"><span>31</span> Privacy, Compliance &amp; DPDP/GDPR</a>
+        <a href="#ch32" class="toc-link" data-ch="ch32"><span>32</span> AI Governance, Tools &amp; Stack</a>
+        <a href="#ch33" class="toc-link" data-ch="ch33"><span>33</span> Scenario-Based Case Studies</a>
+        <a href="#ch34" class="toc-link" data-ch="ch34"><span>34</span> Behavioral &amp; India-Specific</a>
+
         <p class="toc-label">Career &amp; toolkit</p>
         <a href="#ch19" class="toc-link" data-ch="ch19"><span>19</span> Interview playbook</a>
         <a href="#ch20" class="toc-link" data-ch="ch20"><span>20</span> Templates &amp; checklists</a>
@@ -128,9 +136,9 @@
             <a class="btn btn-outline" href="#ch21">Run the real-data lab</a>
           </div>
           <ul class="cover-stats">
-            <li><strong>28</strong><span>chapters</span></li>
+            <li><strong>34</strong><span>chapters</span></li>
             <li><strong>172</strong><span>interview answers</span></li>
-            <li><strong>28</strong><span>animated models</span></li>
+            <li><strong>63</strong><span>animated models</span></li>
             <li><strong>8</strong><span>tool labs</span></li>
           </ul>
           <p class="cover-by">Bhagabata Brahma · Data Analyst · Power BI Developer · Data Governance Analyst</p>
@@ -5502,6 +5510,1922 @@ consumers:
           <p>The final lesson is the least glamorous: <strong>governance is the set of controls that still work when the demo is over.</strong> A definition that survives a contract test, a mask that survives an export, a consent rule that survives a merge, a refusal that survives a board request. Build those, attach evidence, and put one number in front of someone who is paid to doubt it.</p>
         </div>
         <p><strong>The lab is yours now.</strong> Change the extract, break a rule, add a country, remove a cancellation. The pack is designed to be challenged. The moment you can explain why a number changed, you are doing data governance rather than describing it.</p>
+      </div>
+    </section>
+
+    <!-- ============ PART V ============ -->
+    <section class="part-open" id="part5">
+      <div class="live-hero reveal">
+        <span class="live-badge"><span class="pulse"></span>Part V · Interview Mastery</span>
+        <h3>Crack the data governance interview</h3>
+        <p>Real questions asked in India and globally — with answers, real-world scenarios, step-by-step implementation, and animated visualisations for every answer. Questions cover DPDP Act (India), GDPR (EU/UK), CCPA (California), and global governance frameworks.</p>
+        <div class="lh-grid">
+          <div class="lh-stat"><div class="num">30</div><div class="cap">interview questions</div></div>
+          <div class="lh-stat"><div class="num">6</div><div class="cap">topic chapters</div></div>
+          <div class="lh-stat"><div class="num">30</div><div class="cap">animated visualisations</div></div>
+          <div class="lh-stat"><div class="num">6</div><div class="cap">real-world case studies</div></div>
+        </div>
+        <div class="lh-foot"><span>Regions <b>India · UAE · UK · EU · US · Singapore</b></span><span>Levels <b>Analyst · Steward · Manager · Lead</b></span></div>
+      </div>
+      <div class="prose reveal">
+        <p>Data governance interviews test three things: <strong>can you define it</strong>, <strong>have you done it</strong>, and <strong>can you explain it simply</strong>. This part gives you all three. Every question includes an answer a hiring manager wants to hear, a real-world scenario from Kestrel &amp; Co. or an Indian enterprise, exact implementation steps in SQL/Collibra/Power BI, and an animated SVG that makes the concept visual.</p>
+        <p>Read the question, answer it out loud, then check the model answer. Walk through the scenario as if you are in the room. The implementation steps are copy-paste ready for your next job.</p>
+      </div>
+      <div class="part-map reveal" aria-label="Part V chapters">
+        <a href="#ch29"><b>29</b><span>Data Governance &amp; Data Quality</span><small>Foundations, DQ rules, dimensions</small></a>
+        <a href="#ch30"><b>30</b><span>Metadata, Lineage &amp; Master Data</span><small>Catalogue, column paths, golden record</small></a>
+        <a href="#ch31"><b>31</b><span>Privacy, Compliance &amp; DPDP/GDPR</span><small>PII, consent, DPIA, right to be forgotten</small></a>
+        <a href="#ch32"><b>32</b><span>AI Governance, Tools &amp; Stack</span><small>RAG, refusal, Collibra, SQL, Power BI</small></a>
+        <a href="#ch33"><b>33</b><span>Scenario-Based Case Studies</span><small>Revenue mismatch, PII breach, AI refusal</small></a>
+        <a href="#ch34"><b>34</b><span>Behavioral &amp; India-Specific</span><small>DPDP Act, stakeholder management, conflict</small></a>
+      </div>
+    </section>
+
+    <!-- ============ CH 29 ============ -->
+    <section class="chapter" id="ch29" data-ch="ch29">
+      <div class="chapter-head reveal">
+        <p class="kicker">Chapter 29 · Part V · Interview Mastery</p>
+        <h2 class="chapter-title">Data Governance &amp; Data Quality Interview Questions</h2>
+        <p class="lede">The most asked questions: what is governance, who owns data, what is a CDE, how do you measure quality, and what do you do when the number is wrong.</p>
+        <div class="chapter-meta"><span>6 questions</span><span>6 animations</span><span>India + global</span></div>
+      </div>
+
+      <!-- Q1 -->
+      <div class="interview-q reveal" id="q29-1">
+        <div class="q-head">
+          <span class="q-num">Q1</span>
+          <h3>“What is data governance, and why does it matter?”</h3>
+        </div>
+        <div class="q-answer">
+          <p><strong>Answer:</strong> Data governance is the exercise of decision rights and accountability over data assets. It decides who owns what data, what it means, how good it must be, who may use it, and when it dies. Without governance, every team counts customers differently — and no number is defensible.</p>
+        </div>
+        <div class="q-scenario">
+          <p><strong>Real-world scenario:</strong> An Indian e-commerce company's finance team says monthly revenue is ₹4.2 crore, while marketing says ₹5.1 crore. Both are “right” — finance counts only delivered orders, marketing counts all placed orders. Governance fixes this by defining “revenue” once, naming an owner, and publishing the definition to everyone.</p>
+        </div>
+        <div class="q-implementation">
+          <p><strong>Implementation:</strong> (1) Name one decision that hurts (e.g., monthly revenue). (2) Assign an accountable owner. (3) Write the definition in plain English with formula. (4) Publish in a business glossary linked to the physical table. (5) Add a quality rule and contract test. (6) Review monthly.</p>
+        </div>
+        <div class="q-easy">
+          <p><strong>Simple explanation:</strong> Governance is like traffic rules for data. Without rules, every driver goes their own way and crashes happen. With rules, everyone knows who goes first, what speed is safe, and who is responsible if something goes wrong.</p>
+        </div>
+        <div class="q-figure reveal" role="group" aria-label="Data governance traffic rules analogy">
+          <svg viewBox="0 0 700 400" role="img" aria-labelledby="q291t q291d">
+            <title id="q291t">Data governance as traffic rules</title>
+            <desc id="q291d">Without governance, data flows chaotically in different directions. With governance, lanes, signs and traffic lights direct data flow to the right destination safely.</desc>
+            <g stroke="#94A3B8" stroke-width="2" fill="none">
+              <path d="M50 200 L650 200" stroke-dasharray="6 6"/>
+              <path d="M350 50 L350 350" stroke-dasharray="6 6"/>
+            </g>
+            <g class="fadeup d1">
+              <rect x="30" y="180" width="280" height="40" rx="8" style="fill:#FEE2E2;stroke:#DC2626"/>
+              <text x="170" y="207" text-anchor="middle" style="font-size:12px;fill:#DC2626;font-weight:700">NO GOVERNANCE</text>
+              <text x="170" y="225" text-anchor="middle" style="font-size:10px;fill:#7F1D1D">Everyone counts differently</text>
+              <circle cx="170" cy="300" r="20" style="fill:#DC2626;opacity:0.8"/>
+              <text x="170" y="304" text-anchor="middle" style="font-size:10px;fill:#fff;font-weight:700">Crash</text>
+            </g>
+            <g class="fadeup d2">
+              <rect x="390" y="180" width="280" height="40" rx="8" style="fill:#D1FAE5;stroke:#10B981"/>
+              <text x="530" y="207" text-anchor="middle" style="font-size:12px;fill:#10B981;font-weight:700">WITH GOVERNANCE</text>
+              <text x="530" y="225" text-anchor="middle" style="font-size:10px;fill:#14532D">One definition, one owner</text>
+              <rect x="440" y="270" width="180" height="60" rx="8" style="fill:#10B981"/>
+              <text x="530" y="300" text-anchor="middle" style="font-size:12px;fill:#fff;font-weight:700">₹4.2 crore</text>
+              <text x="530" y="318" text-anchor="middle" style="font-size:10px;fill:#D1FAE5">Certified number</text>
+            </g>
+            <path d="M310 200 L330 200" stroke="#10B981" stroke-width="3" stroke-linecap="round" marker-end="url(#arrow)"/>
+            <defs>
+              <marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto">
+                <path d="M0 0 L10 5 L0 10 Z" fill="#10B981"/>
+              </marker>
+            </defs>
+          </svg>
+          <figcaption>Without governance: chaos. With governance: one certified number.</figcaption>
+        </div>
+      </div>
+
+      <!-- Q2 -->
+      <div class="interview-q reveal" id="q29-2">
+        <div class="q-head">
+          <span class="q-num">Q2</span>
+          <h3>“What is a Critical Data Element (CDE), and how do you choose one?”</h3>
+        </div>
+        <div class="q-answer">
+          <p><strong>Answer:</strong> A CDE is a data field whose quality materially affects a decision, regulatory obligation, or customer outcome. You choose CDEs by scoring candidates on decision impact, reuse, volatility, and regulatory exposure — not by picking every field.</p>
+        </div>
+        <div class="q-scenario">
+          <p><strong>Real-world scenario:</strong> A UAE bank has 2,000 customer fields. The compliance team says “govern them all.” But governing 2,000 fields means governing nothing. The right approach: score each field. “Customer PAN/Emirates ID” scores high (regulatory, used in KYC, changes rarely). “Last login IP” scores low (no decision impact, changes daily). Only the high scorers become CDEs.</p>
+        </div>
+        <div class="q-implementation">
+          <p><strong>Implementation:</strong> (1) List candidate fields from source systems. (2) Score each 1–5 on: decision impact, reuse frequency, regulatory exposure, volatility. (3) Fields scoring ≥12 become CDEs. (4) Name an owner per CDE. (5) Register in the CDE register with threshold and steward. (6) Review quarterly.</p>
+        </div>
+        <div class="q-easy">
+          <p><strong>Simple explanation:</strong> A CDE is like the ingredients you taste before serving a dish. You don't check every grain of salt — you check the main ingredients that make or break the meal. CDEs are those main ingredients.</p>
+        </div>
+        <div class="q-figure reveal" role="group" aria-label="CDE scoring matrix">
+          <svg viewBox="0 0 700 400" role="img" aria-labelledby="q292t q292d">
+            <title id="q292t">CDE scoring matrix</title>
+            <desc id="q292d">Fields are scored on decision impact and regulatory exposure. High scorers become CDEs; low scorers are left ungoverned.</desc>
+            <g stroke="#94A3B8" stroke-width="1">
+              <line x1="50" y1="320" x2="650" y2="320"/>
+              <line x1="50" y1="320" x2="50" y2="80"/>
+            </g>
+            <text x="325" y="345" text-anchor="middle" style="font-size:11px;fill:#64748B">Decision impact →</text>
+            <text x="30" y="200" text-anchor="middle" style="font-size:11px;fill:#64748B" transform="rotate(-90 30,200)">Regulatory exposure →</text>
+            <!-- Low scorer -->
+            <g class="fadeup d1">
+              <circle cx="120" cy="290" r="12" style="fill:#FCA5A5"/>
+              <text x="120" y="310" text-anchor="middle" style="font-size:9px;fill:#991B1B">Last login IP</text>
+              <text x="120" y="322" text-anchor="middle" style="font-size:9px;fill:#991B1B">Score: 3 → Not CDE</text>
+            </g>
+            <!-- High scorer -->
+            <g class="fadeup d2">
+              <circle cx="580" cy="100" r="14" style="fill:#10B981"/>
+              <text x="580" y="122" text-anchor="middle" style="font-size:9px;fill:#14532D">PAN / Emirates ID</text>
+              <text x="580" y="134" text-anchor="middle" style="font-size:9px;fill:#14532D">Score: 18 → CDE</text>
+            </g>
+            <text x="60" y="60" style="font-size:10px;fill:#64748B">High regulatory</text>
+            <text x="600" y="335" style="font-size:10px;fill:#64748B">High decision impact</text>
+          </svg>
+          <figcaption>Score fields on impact + exposure. Only high scorers become CDEs.</figcaption>
+        </div>
+      </div>
+
+      <!-- Q3 -->
+      <div class="interview-q reveal" id="q29-3">
+        <div class="q-head">
+          <span class="q-num">Q3</span>
+          <h3>“What is data quality, and what are its dimensions?”</h3>
+        </div>
+        <div class="q-answer">
+          <p><strong>Answer:</strong> Data quality is fitness for purpose. It is measured across dimensions: completeness (no missing values), accuracy (matches reality), consistency (same value everywhere), timeliness (available when needed), uniqueness (no duplicates), validity (matches format/rules), and referential integrity (references exist).</p>
+        </div>
+        <div class="q-scenario">
+          <p><strong>Real-world scenario:</strong> A Singapore logistics company ships to “Singapore,” “SG,” and “SIN.” Three different values for one country. The completeness rule passes (country is filled), but the validity rule fails (not in the ISO country reference list). The result: packages go to the wrong warehouse.</p>
+        </div>
+        <div class="q-implementation">
+          <p><strong>Implementation:</strong> (1) Pick one CDE (e.g., country). (2) Write a rule: country must be in ISO 3166-1 reference list. (3) Set threshold: 100% pass. (4) Run against production data. (5) Publish failures to an exception queue with owner. (6) Fix root cause, not just the row.</p>
+        </div>
+        <div class="q-easy">
+          <p><strong>Simple explanation:</strong> Data quality is like checking groceries before cooking. Completeness = all items in the bag. Accuracy = the price tag matches. Consistency = same brand across stores. Timeliness = milk isn't expired. Uniqueness = you didn't buy two cartons by mistake. Validity = the item is actually food.</p>
+        </div>
+        <div class="q-figure reveal" role="group" aria-label="Data quality dimensions radar chart">
+          <svg viewBox="0 0 700 400" role="img" aria-labelledby="q293t q293d">
+            <title id="q293t">Data quality dimensions</title>
+            <desc id="q293d">Seven dimensions of data quality arranged around a center, each with a score.</desc>
+            <g stroke="#E2E8F0" stroke-width="1">
+              <circle cx="350" cy="200" r="140" fill="none"/>
+              <circle cx="350" cy="200" r="95" fill="none"/>
+              <circle cx="350" cy="200" r="50" fill="none"/>
+            </g>
+            <g stroke="#94A3B8" stroke-width="1">
+              <line x1="350" y1="60" x2="350" y2="340"/>
+              <line x1="225" y1="110" x2="475" y2="290"/>
+              <line x1="245" y1="255" x2="455" y2="145"/>
+            </g>
+            <text x="350" y="45" text-anchor="middle" style="font-size:10px;fill:#64748B">Completeness</text>
+            <text x="630" y="205" style="font-size:10px;fill:#64748B">Accuracy</text>
+            <text x="350" y="360" text-anchor="middle" style="font-size:10px;fill:#64748B">Consistency</text>
+            <text x="70" y="205" style="font-size:10px;fill:#64748B">Timeliness</text>
+            <text x="600" y="130" style="font-size:10px;fill:#64748B">Uniqueness</text>
+            <text x="90" y="130" style="font-size:10px;fill:#64748B">Validity</text>
+            <text x="350" y="100" text-anchor="middle" style="font-size:10px;fill:#64748B">Referential</text>
+            <!-- Quality polygon -->
+            <polygon points="350,130 560,200 350,270 140,200 350,180 520,160 350,110" style="fill:#3B82F6;opacity:0.2;stroke:#3B82F6;stroke-width:2"/>
+            <g class="fadeup d1">
+              <circle cx="350" cy="130" r="6" style="fill:#3B82F6"/>
+              <text x="350" y="115" text-anchor="middle" style="font-size:10px;fill:#1E40AF">95%</text>
+            </g>
+          </svg>
+          <figcaption>Seven quality dimensions, each scored. The shape shows where you're strong and weak.</figcaption>
+        </div>
+      </div>
+
+      <!-- Q4 -->
+      <div class="interview-q reveal" id="q29-4">
+        <div class="q-head">
+          <span class="q-num">Q4</span>
+          <h3>“What is the difference between a data owner and a data steward?”</h3>
+        </div>
+        <div class="q-answer">
+          <p><strong>Answer:</strong> The data owner is accountable — they approve definitions, access, thresholds, and remediation, and they are answerable if the data is wrong. The data steward is responsible for execution — they curate definitions, monitor quality, and resolve issues on the owner's behalf. One owner per domain; many stewards possible.</p>
+        </div>
+        <div class="q-scenario">
+          <p><strong>Real-world scenario:</strong> An Indian insurance company's “customer address” field is wrong for 12% of policies. The data owner (Head of Customer Data) approves the fix budget and signs off the new address-standardisation rule. The data steward (data analyst) runs the cleansing scripts, updates the catalogue, and tracks the exception queue until it hits zero.</p>
+        </div>
+        <div class="q-implementation">
+          <p><strong>Implementation:</strong> (1) Assign one owner per domain (Customer, Finance, Product). (2) Name stewards who do the work. (3) Owner signs: CDE register, thresholds, access matrix. (4) Steward runs: quality checks, exception triage, catalogue updates. (5) Monthly council: owner reviews, steward reports.</p>
+        </div>
+        <div class="q-easy">
+          <p><strong>Simple explanation:</strong> Think of a restaurant. The owner decides the menu, sets prices, and is responsible if customers get sick. The steward (chef) buys ingredients, cooks the food, and keeps the kitchen clean. The owner is accountable; the steward is responsible.</p>
+        </div>
+        <div class="q-figure reveal" role="group" aria-label="Owner vs steward responsibilities">
+          <svg viewBox="0 0 700 400" role="img" aria-labelledby="q294t q294d">
+            <title id="q294t">Owner vs steward</title>
+            <desc id="q294t">Two boxes: owner (accountable, approves) and steward (responsible, executes), with arrows showing delegation and reporting.</desc>
+            <g class="fadeup d1">
+              <rect x="50" y="140" width="260" height="120" rx="10" style="fill:#FEE2E2;stroke:#DC2626;stroke-width:2"/>
+              <text x="180" y="170" style="font-size:13px;fill:#DC2626;font-weight:700">DATA OWNER</text>
+              <text x="180" y="190" text-anchor="middle" style="font-size:11px;fill:#7F1D1D">Accountable</text>
+              <text x="70" y="210" style="font-size:11px;fill:#374151">• Approves definitions</text>
+              <text x="70" y="228" style="font-size:11px;fill:#374151">• Sets thresholds</text>
+              <text x="70" y="246" style="font-size:11px;fill:#374151">• Approves access</text>
+              <text x="70" y="264" style="font-size:11px;fill:#374151">• Signs off fixes</text>
+            </g>
+            <g class="fadeup d2">
+              <rect x="390" y="140" width="260" height="120" rx="10" style="fill:#D1FAE5;stroke:#10B981;stroke-width:2"/>
+              <text x="520" y="170" style="font-size:13px;fill:#10B981;font-weight:700">DATA STEWARD</text>
+              <text x="520" y="190" text-anchor="middle" style="font-size:11px;fill:#14532D">Responsible</text>
+              <text x="410" y="210" style="font-size:11px;fill:#374151">• Curates definitions</text>
+              <text x="410" y="228" style="font-size:11px;fill:#374151">• Monitors quality</text>
+              <text x="410" y="246" style="font-size:11px;fill:#374151">• Resolves issues</text>
+              <text x="410" y="264" style="font-size:11px;fill:#374151">• Updates catalogue</text>
+            </g>
+            <path d="M310 200 L390 200" stroke="#374151" stroke-width="2" stroke-linecap="round" marker-end="url(arrow)"/>
+            <path d="M550 200 L390 200" stroke="#374151" stroke-width="2" stroke-linecap="round" marker-end="url(arrow)"/>
+            <text x="350" y="225" text-anchor="middle" style="font-size:10px;fill:#64748B">Reports to</text>
+            <text x="350" y="175" text-anchor="middle" style="font-size:10px;fill:#64748B">Delegates to</text>
+            <defs>
+              <marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto">
+                <path d="M0 0 L10 5 L0 10 Z" fill="#374151"/>
+              </marker>
+            </defs>
+          </svg>
+          <figcaption>Owner is accountable; steward is responsible. Steward reports to owner.</figcaption>
+        </div>
+      </div>
+
+      <!-- Q5 -->
+      <div class="interview-q reveal" id="q29-5">
+        <div class="q-head">
+          <span class="q-num">Q5</span>
+          <h3>“What do you do when two systems show different numbers for the same metric?”</h3>
+        </div>
+        <div class="q-answer">
+          <p><strong>Answer:</strong> Do not pick one and ignore the other. (1) Find the definition each system uses — they are probably different. (2) Document both. (3) Reconcile to a single source of truth. (4) Name the certified metric and owner. (5) Add a contract test so they cannot drift again. (6) Communicate the change to all consumers.</p>
+        </div>
+        <div class="q-scenario">
+          <p><strong>Real-world scenario:</strong> A UK retailer's CRM says 5,100 active customers; billing says 4,870. CRM counts anyone who logged in; billing counts anyone invoiced in 90 days. The fix: define “active customer” as “invoiced in last 90 days,” make it a CDE owned by the commercial director, publish it in the glossary, and add a contract test. Next month, both systems show 4,870.</p>
+        </div>
+        <div class="q-implementation">
+          <p><strong>Implementation:</strong> (1) Pull both queries and compare row by row. (2) Interview each system's owner: “How do you define this?” (3) Write both definitions side by side. (4) Choose one as certified. (5) Publish definition + formula. (6) Add contract test. (7) Retire the uncertified count.</p>
+        </div>
+        <div class="q-easy">
+          <p><strong>Simple explanation:</strong> It's like two watches showing different times. You don't just pick one — you check which one is set to the right time zone, then set both to the same correct time. Different numbers mean different definitions; fix the definition, not the number.</p>
+        </div>
+        <div class="q-figure reveal" role="group" aria-label="Two systems converging to one certified number">
+          <svg viewBox="0 0 700 400" role="img" aria-labelledby="q295t q295d">
+            <title id="q295t">Reconcile two systems</title>
+            <desc id="q295d">CRM and billing show different numbers; they converge to one certified number with a definition and contract test.</desc>
+            <g class="fadeup d1">
+              <rect x="50" y="130" width="260" height="140" rx="10" style="fill:#FEE2E2;stroke:#DC2626"/>
+              <text x="180" y="160" style="font-size:13px;fill:#DC2626;font-weight:700">CRM</text>
+              <text x="180" y="185" text-anchor="middle" style="font-size:20px;fill:#DC2626;font-weight:800">5,100</text>
+              <text x="180" y="210" text-anchor="middle" style="font-size:10px;fill:#7F1D1D">“Logged in”</text>
+            </g>
+            <g class="fadeup d2">
+              <rect x="390" y="130" width="260" height="140" rx="10" style="fill:#FEE2E2;stroke:#DC2626"/>
+              <text x="520" y="160" style="font-size:13px;fill:#DC2626;font-weight:700">Billing</text>
+              <text x="520" y="185" text-anchor="middle" style="font-size:20px;fill:#DC2626;font-weight:800">4,870</text>
+              <text x="520" y="210" text-anchor="middle" style="font-size:10px;fill:#7F1D1D">“Invoiced 90 days”</text>
+            </g>
+            <g class="fadeup d3">
+              <rect x="220" y="280" width="260" height="100" rx="10" style="fill:#D1FAE5;stroke:#10B981"/>
+              <text x="350" y="315" style="font-size:13px;fill:#10B981;font-weight:700">CERTIFIED</text>
+              <text x="350" y="340" text-anchor="middle" style="font-size:20px;fill:#14532D;font-weight:800">4,870</text>
+              <text x="350" y="362" text-anchor="middle" style="font-size:10px;fill:#14532D">“Invoiced 90 days”</text>
+            </g>
+            <path d="M180 200 L220 280" stroke="#10B981" stroke-width="2" marker-end="url(arrow)"/>
+            <path d="M520 200 L480 280" stroke="#10B981" stroke-width="2" marker-end="url(arrow)"/>
+            <defs>
+              <marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto">
+                <path d="M0 0 L10 5 L0 10 Z" fill="#10B981"/>
+              </marker>
+            </defs>
+          </svg>
+          <figcaption>Two definitions converge to one certified number.</figcaption>
+        </div>
+      </div>
+
+      <!-- Q6 -->
+      <div class="interview-q reveal" id="q29-6">
+        <div class="q-head">
+          <span class="q-num">Q6</span>
+          <h3>“What is a data contract, and why do you need one?”</h3>
+        </div>
+        <div class="q-answer">
+          <p><strong>Answer:</strong> A data contract is a versioned, testable agreement between a data producer and its consumers covering schema, semantics, quality, freshness, and change management. It is executable — tests run automatically and block release on failure. Without it, consumers build dashboards on data that can change silently beneath them.</p>
+        </div>
+        <div class="q-scenario">
+          <p><strong>Real-world scenario:</strong> A Dubai logistics company renames “delivery_date” to “delivered_at” without telling the analytics team. The Power BI report breaks. The CFO's board pack shows zero deliveries. A data contract with a change-management clause (30-day notice, approval by data owner) would have prevented this — the rename would fail the contract test and alert the team before production.</p>
+        </div>
+        <div class="q-implementation">
+          <p><strong>Implementation:</strong> (1) Write contract in YAML: grain, owner, consumers, freshness, quality tests, breaking-change policy. (2) Store in version control. (3) Implement executable tests in SQL. (4) Run tests in CI/CD before every release. (5) Block release on failure. (6) Review contract quarterly with consumers.</p>
+        </div>
+        <div class="q-easy">
+          <p><strong>Simple explanation:</strong> A data contract is like a restaurant's menu with a promise: “This dish will always have these ingredients, served this hot, ready in 20 minutes.” If the kitchen changes the recipe, they must tell customers first. Data contracts do the same for data.</p>
+        </div>
+        <div class="q-figure reveal" role="group" aria-label="Data contract between producer and consumer">
+          <svg viewBox="0 0 700 400" role="img" aria-labelledby="q296t q296d">
+            <title id="q296t">Data contract producer-consumer</title>
+            <desc id="q296d">Producer and consumer sign a contract with version, tests, and consequences for breaking changes.</desc>
+            <g class="fadeup d1">
+              <rect x="50" y="130" width="260" height="140" rx="10" style="fill:#EFF6FF;stroke:#3B82F6"/>
+              <text x="180" y="160" style="font-size:13px;fill:#1E40AF;font-weight:700">PRODUCER</text>
+              <text x="180" y="185" text-anchor="middle" style="font-size:10px;fill:#1E40AF">SQL Server</text>
+              <text x="180" y="210" text-anchor="middle" style="font-size:10px;fill:#1E40AF">Finance table</text>
+              <text x="70" y="240" style="font-size:11px;fill:#374151">• Publishes data</text>
+              <text x="70" y="258" style="font-size:11px;fill:#374151">• Runs tests</text>
+            </g>
+            <g class="fadeup d2">
+              <rect x="390" y="130" width="260" height="140" rx="10" style="fill:#F0FDF4;stroke:#10B981"/>
+              <text x="520" y="160" style="font-size:13px;fill:#14532D;font-weight:700">CONSUMER</text>
+              <text x="520" y="185" text-anchor="middle" style="font-size:10px;fill:#14532D">Power BI</text>
+              <text x="520" y="210" text-anchor="middle" style="font-size:10px;fill:#14532D">Board pack</text>
+              <text x="410" y="240" style="font-size:11px;fill:#374151">• Reads data</text>
+              <text x="410" y="258" style="font-size:11px;fill:#374151">• Relies on tests</text>
+            </g>
+            <g class="fadeup d3">
+              <rect x="220" y="40" width="260" height="60" rx="8" style="fill:#1E40AF"/>
+              <text x="350" y="62" text-anchor="middle" style="font-size:12px;fill:#fff;font-weight:700">DATA CONTRACT v1.2.0</text>
+              <text x="350" y="80" text-anchor="middle" style="font-size:10px;fill:#BFDBFE">Schema · Quality · Freshness · Change policy</text>
+            </g>
+            <path d="M180 200 L220 100" stroke="#3B82F6" stroke-width="2" marker-end="url(arrow)"/>
+            <path d="M520 200 L480 100" stroke="#10B981" stroke-width="2" marker-end="url(arrow)"/>
+            <text x="350" y="115" text-anchor="middle" style="font-size:10px;fill:#64748B">Signs</text>
+            <defs>
+              <marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto">
+                <path d="M0 0 L10 5 L0 10 Z" fill="#374151"/>
+              </marker>
+            </defs>
+          </svg>
+          <figcaption>Producer and consumer sign a versioned contract with tests.</figcaption>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CH 30 ============ -->
+    <section class="chapter" id="ch30" data-ch="ch30">
+      <div class="chapter-head reveal">
+        <p class="kicker">Chapter 30 · Part V · Interview Mastery</p>
+        <h2 class="chapter-title">Metadata, Lineage &amp; Master Data Interview Questions</h2>
+        <p class="lede">Questions about the catalogue, column-level lineage, golden records, survivorship, and how to find any data asset in seconds.</p>
+        <div class="chapter-meta"><span>6 questions</span><span>6 animations</span><span>India + global</span></div>
+      </div>
+
+      <!-- Q1 -->
+      <div class="interview-q reveal" id="q30-1">
+        <div class="q-head">
+          <span class="q-num">Q1</span>
+          <h3>“What is data lineage, and why is column-level lineage better than table-level?”</h3>
+        </div>
+        <div class="q-answer">
+          <p><strong>Answer:</strong> Data lineage is the path data takes from source to consumption, including every transformation. Table-level lineage tells you “this table feeds that dashboard.” Column-level lineage tells you “this dashboard's revenue number comes from this column, multiplied by this exchange rate, filtered by this rule.” Column-level is essential for impact analysis and root-cause.</p>
+        </div>
+        <div class="q-scenario">
+          <p><strong>Real-world scenario:</strong> An Indian pharmaceutical company's “expiry_date” column is wrong in the sales dashboard. Table-level lineage shows the dashboard reads “sales_fact.” But there are 15 transformations between source and dashboard. Column-level lineage traces the error to a specific “DATEDIFF” calculation in step 7 that subtracts instead of adds. Fix one line, not 15 tables.</p>
+        </div>
+        <div class="q-implementation">
+          <p><strong>Implementation:</strong> (1) Inventory all source tables and target dashboards. (2) Parse SQL/view definitions to extract column mappings. (3) Store edges: source_column → target_column via transformation. (4) Visualise as a directed graph. (5) On change, run impact analysis: “Which dashboards read this column?” (6) On issue, run root cause: “Which source column produced this wrong value?”</p>
+        </div>
+        <div class="q-easy">
+          <p><strong>Simple explanation:</strong> Table-level lineage is like knowing a letter went from Mumbai to Delhi. Column-level lineage is knowing exactly which paragraph was copied from which page of which document, and who edited each sentence. You need the paragraph-level detail to fix errors.</p>
+        </div>
+        <div class="q-figure reveal" role="group" aria-label="Column-level lineage tracing">
+          <svg viewBox="0 0 700 400" role="img" aria-labelledby="q301t q301d">
+            <title id="q301t">Column-level lineage</title>
+            <desc id="q301d">Source column flows through transformations to dashboard, showing exact column paths.</desc>
+            <g class="fadeup d1">
+              <rect x="50" y="100" width="200" height="100" rx="8" style="fill:#EFF6FF;stroke:#3B82F6"/>
+              <text x="150" y="130" style="font-size:12px;fill:#1E40AF;font-weight:700">SOURCE</text>
+              <text x="150" y="155" text-anchor="middle" style="font-size:11px;fill:#374151">orders.invoice_date</text>
+              <text x="70" y="180" style="font-size:10px;fill:#64748B">• 2011-01-15</text>
+              <text x="70" y="195" style="font-size:10px;fill:#64748B">• raw string</text>
+            </g>
+            <g class="fadeup d2">
+              <rect x="450" y="100" width="200" height="100" rx="8" style="fill:#F0FDF4;stroke:#10B981"/>
+              <text x="550" y="130" style="font-size:12px;fill:#14532D;font-weight:700">DASHBOARD</text>
+              <text x="550" y="155" text-anchor="middle" style="font-size:11px;fill:#374151">revenue_daily.revenue_date</text>
+              <text x="470" y="180" style="font-size:10px;fill:#64748B">• 2011-01-15</text>
+              <text x="470" y="195" style="font-size:10px;fill:#64748B">• date type</text>
+            </g>
+            <g class="fadeup d3">
+              <rect x="250" y="220" width="200" height="80" rx="8" style="fill:#FEF3C7;stroke:#B45309"/>
+              <text x="350" y="250" style="font-size:12px;fill:#92400E;font-weight:700">TRANSFORMATION</text>
+              <text x="350" y="270" text-anchor="middle" style="font-size:10px;fill:#78350F">TRY_CONVERT(date, invoice_date)</text>
+            </g>
+            <path d="M250 150 L250 220" stroke="#3B82F6" stroke-width="2" marker-end="url(arrow)"/>
+            <path d="M450 260 L450 300" stroke="#B45309" stroke-width="2" marker-end="url(arrow)"/>
+            <text x="250" y="205" text-anchor="middle" style="font-size:10px;fill:#64748B">feeds</text>
+            <text x="450" y="285" text-anchor="middle" style="font-size:10px;fill:#64748B">becomes</text>
+            <defs>
+              <marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto">
+                <path d="M0 0 L10 5 L0 10 Z" fill="#374151"/>
+              </marker>
+            </defs>
+          </svg>
+          <figcaption>Column-level: exact path from source column to dashboard column.</figcaption>
+        </div>
+      </div>
+
+      <!-- Q2 -->
+      <div class="interview-q reveal" id="q30-2">
+        <div class="q-head">
+          <span class="q-num">Q2</span>
+          <h3>“What is master data, and how is it different from transaction data?”</h3>
+        </div>
+        <div class="q-answer">
+          <p><strong>Answer:</strong> Master data is shared, relatively stable entities — customer, product, supplier, location — that multiple systems reference. Transaction data is the events — orders, payments, shipments — that happen over time. Master data answers “who” and “what”; transaction data answers “when,” “how much,” and “what happened.”</p>
+        </div>
+        <div class="q-scenario">
+          <p><strong>Real-world scenario:</strong> A UAE retailer changes a customer's phone number in the CRM. Without master data management, the billing system still has the old number and sends invoices to the wrong phone. With MDM, the change propagates to all systems: CRM, billing, shipping, marketing. One customer, one golden record, everywhere.</p>
+        </div>
+        <div class="q-implementation">
+          <p><strong>Implementation:</strong> (1) Identify master entities (customer, product, supplier). (2) Choose source of truth per attribute (CRM for contact, ERP for pricing). (3) Build golden record with survivorship rules. (4) Propagate changes to all consuming systems. (5) Assign steward per entity. (6) Review duplicates monthly.</p>
+        </div>
+        <div class="q-easy">
+          <p><strong>Simple explanation:</strong> Master data is like your address book — your friend's name and phone number don't change every day. Transaction data is like your call log — every call you make, when, and how long. You update the address book once; the call log grows every day.</p>
+        </div>
+        <div class="q-figure reveal" role="group" aria-label="Master data vs transaction data">
+          <svg viewBox="0 0 700 400" role="img" aria-labelledby="q302t q302d">
+            <title id="q302t">Master vs transaction data</title>
+            <desc id="q302d">Master data is stable entities; transaction data is events that reference them.</desc>
+            <g class="fadeup d1">
+              <rect x="50" y="120" width="280" height="160" rx="10" style="fill:#F0FDF4;stroke:#10B981"/>
+              <text x="190" y="150" style="font-size:13px;fill:#14532D;font-weight:700">MASTER DATA</text>
+              <text x="190" y="175" text-anchor="middle" style="font-size:11px;fill:#374151">(stable, shared)</text>
+              <text x="70" y="195" style="font-size:11px;fill:#64748B">• Customer</text>
+              <text x="70" y="213" style="font-size:11px;fill:#64748B">• Product</text>
+              <text x="70" y="231" style="font-size:11px;fill:#64748B">• Supplier</text>
+              <text x="70" y="249" style="font-size:11px;fill:#64748B">• Location</text>
+              <text x="70" y="267" style="font-size:11px;fill:#64748B">Changes rarely</text>
+            </g>
+            <g class="fadeup d2">
+              <rect x="370" y="120" width="280" height="160" rx="10" style="fill:#FEE2E2;stroke:#DC2626"/>
+              <text x="510" y="150" style="font-size:13px;fill:#DC2626;font-weight:700">TRANSACTION DATA</text>
+              <text x="510" y="175" text-anchor="middle" style="font-size:11px;fill:#7F1D1D">(events, growing)</text>
+              <text x="390" y="195" style="font-size:11px;fill:#64748B">• Order #541431</text>
+              <text x="390" y="213" style="font-size:11px;fill:#64748B">• Payment ₹4,500</text>
+              <text x="390" y="231" style="font-size:11px;fill:#64748B">• Shipment DHL</text>
+              <text x="390" y="249" style="font-size:11px;fill:#64748B">• Return ₹200</text>
+              <text x="390" y="267" style="font-size:11px;fill:#64748B">Grows every minute</text>
+            </g>
+            <path d="M330 190 L370 190" stroke="#64748B" stroke-width="2" marker-end="url(arrow)"/>
+            <text x="340" y="210" text-anchor="middle" style="font-size:10px;fill:#64748B">references</text>
+            <defs>
+              <marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto">
+                <path d="M0 0 L10 5 L0 10 Z" fill="#64748B"/>
+              </marker>
+            </defs>
+          </svg>
+          <figcaption>Transactions reference master data. One customer, many orders.</figcaption>
+        </div>
+      </div>
+
+      <!-- Q3 -->
+      <div class="interview-q reveal" id="q30-3">
+        <div class="q-head">
+          <span class="q-num">Q3</span>
+          <h3>“What is a golden record, and how does survivorship work?”</h3>
+        </div>
+        <div class="q-answer">
+          <p><strong>Answer:</strong> A golden record is the trusted, single view of a master entity built by merging duplicate source records. Survivorship is the rule that decides which source value wins when building the golden record — for example, “most recent update wins” for phone number, “most complete record wins” for address, “CRM wins” for email.</p>
+        </div>
+        <div class="q-scenario">
+          <p><strong>Real-world scenario:</strong> An Indian bank has two records for the same customer: CRM says phone +91-98765-43210 (updated yesterday), ERP says +91-98765-43209 (updated last year). Survivorship rule: “most recently updated wins for phone.” Golden record gets +91-98765-43210. For address, “most complete record wins,” so the ERP's full address is kept even though it's older.</p>
+        </div>
+        <div class="q-implementation">
+          <p><strong>Implementation:</strong> (1) Match duplicate records using deterministic + probabilistic rules. (2) Define survivorship per attribute (most recent, most complete, system priority). (3) Build golden record table. (4) Log every merge decision with evidence. (5) Publish golden record to consuming systems. (6) Review merges monthly with steward.</p>
+        </div>
+        <div class="q-easy">
+          <p><strong>Simple explanation:</strong> A golden record is like creating one best resume from three job applications — you take the most recent phone number, the most complete address, and the highest degree. Survivorship is the rulebook that says which application wins for each field.</p>
+        </div>
+        <div class="q-figure reveal" role="group" aria-label="Golden record with survivorship rules">
+          <svg viewBox="0 0 700,400" role="img" aria-labelledby="q303t q303d">
+            <title id="q303t">Golden record survivorship</title>
+            <desc id="q303d">Two source records merge into one golden record with per-attribute survivorship rules.</desc>
+            <g class="fadeup d1">
+              <rect x="50" y="120" width="260" height="140" rx="8" style="fill:#FEE2E2;stroke:#DC2626"/>
+              <text x="180" y="145" style="font-size:12px;fill:#DC2626;font-weight:700">SOURCE 1: CRM</text>
+              <text x="70" y="170" style="font-size:11px;fill:#374151">Phone: +91-98765-43210</text>
+              <text x="70" y="188" style="font-size:11px;fill:#374151">Updated: yesterday</text>
+              <text x="70" y="206" style="font-size:11px;fill:#374151">Address: 1st Floor</text>
+            </g>
+            <g class="fadeup d2">
+              <rect x="390" y="120" width="260" height="140" rx="8" style="fill:#EFF6FF;stroke:#3B82F6"/>
+              <text x="520" y="145" style="font-size:12px;fill:#1E40AF;font-weight:700">SOURCE 2: ERP</text>
+              <text x="410" y="170" style="font-size:11px;fill:#374151">Phone: +91-98765-43209</text>
+              <text x="410" y="188" style="font-size:11px;fill:#374151">Updated: last year</text>
+              <text x="410" y="206" style="font-size:11px;fill:#374151">Address: 1st Floor, Main Rd</text>
+            </g>
+            <g class="fadeup d3">
+              <rect x="220" y="280" width="260" height="100" rx="8" style="fill:#D1FAE5;stroke:#10B981"/>
+              <text x="350" y="310" style="font-size:12px;fill:#14532D;font-weight:700">GOLDEN RECORD</text>
+              <text x="240" y="332" style="font-size:11px;fill:#374151">Phone: +91-98765-43210</text>
+              <text x="240" y="348" style="font-size:10px;fill:#64748B">→ most recent wins</text>
+              <text x="460" y="332" style="font-size:11px;fill:#374151">Address: 1st Floor, Main Rd</text>
+              <text x="460" y="348" style="font-size:10px;fill:#64748B">→ most complete wins</text>
+            </g>
+            <path d="M180 190 L220 330" stroke="#DC2626" stroke-width="2" marker-end="url(arrow)"/>
+            <path d="M520 190 L480 330" stroke="#3B82F6" stroke-width="2" marker-end="url(arrow)"/>
+            <defs>
+              <marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto">
+                <path d="M0 0 L10 5 L0 10 Z" fill="#374151"/>
+              </marker>
+            </defs>
+          </svg>
+          <figcaption>Per-attribute survivorship: most recent for phone, most complete for address.</figcaption>
+        </div>
+      </div>
+
+      <!-- Q4 -->
+      <div class="interview-q reveal" id="q30-4">
+        <div class="q-head">
+          <span class="q-num">Q4</span>
+          <h3>“What is a data catalogue, and what should it contain?”</h3>
+        </div>
+        <div class="q-answer">
+          <p><strong>Answer:</strong> A data catalogue is an inventory of data assets with metadata, ownership, lineage, and usage context. It should contain: asset name and description, owner and steward, classification (PII/confidential), location and schema, quality score, lineage (upstream/downstream), consumers, last updated, and access instructions.</p>
+        </div>
+        <div class="q-scenario">
+          <p><strong>Real-world scenario:</strong> A Singapore analyst needs “customer churn” data. Without a catalogue, she emails five people and waits three days. With a catalogue, she searches “churn,” finds the asset, sees it's owned by the marketing steward, has a 94% quality score, and contains PII — so she requests access through the catalogue workflow and gets it in 30 minutes.</p>
+        </div>
+        <div class="q-implementation">
+          <p><strong>Implementation:</strong> (1) Scan all databases, files, BI reports. (2) Extract technical metadata (schema, types, row counts). (3) Add business metadata (description, owner, domain). (4) Add governance metadata (classification, quality, lineage). (5) Enable search: “what, who, where, may I?” (6) Link to quality scores and contract tests.</p>
+        </div>
+        <div class="q-easy">
+          <p><strong>Simple explanation:</strong> A data catalogue is like a library catalogue. Instead of searching every shelf, you look up the book, see who the author is, where it's located, whether it's available, and if you need permission to borrow it.</p>
+        </div>
+        <div class="q-figure reveal" role="group" aria-label="Data catalogue search interface">
+          <svg viewBox="0 0 700 400" role="img" aria-labelledby="q304t q304d">
+            <title id="q304t">Data catalogue</title>
+            <desc id="q304d">Catalogue card showing asset details: owner, classification, quality, lineage, access.</desc>
+            <g class="fadeup d1">
+              <rect x="50" y="80" width="600" height="260" rx="12" style="fill:#fff;stroke:#E2E8F0;stroke-width:1;opacity:0.95"/>
+              <text x="80" y="110" style="font-size:14px;fill:#1E293B;font-weight:700">customer_churn_v2</text>
+              <text x="80" y="132" style="font-size:11px;fill:#64748B">Domain: Marketing · Steward: Priya Nair · Owner: Elena Rossi</text>
+              <rect x="80" y="150" width="120" height="28" rx="6" style="fill:#D1FAE5;stroke:#10B981"/>
+              <text x="140" y="170" text-anchor="middle" style="font-size:10px;fill:#14532D;font-weight:700">Quality: 94%</text>
+              <rect x="210" y="150" width="120" height="28" rx="6" style="fill:#FEF3C7;stroke:#B45309"/>
+              <text x="270" y="170" text-anchor="middle" style="font-size:10px;fill:#92400E;font-weight:700">PII: Yes</text>
+              <rect x="340" y="150" width="120" height="28" rx="6" style="fill:#EFF6FF;stroke:#3B82F6"/>
+              <text x="400" y="170" text-anchor="middle" style="font-size:10px;fill:#1E40AF;font-weight:700">Lineage: 12 edges</text>
+              <text x="80" y="200" style="font-size:11px;fill:#64748B">Description: Monthly churn rate by segment and channel</text>
+              <text x="80" y="220" style="font-size:11px;fill:#64748B">Location: mart.vw_customer_churn · Updated: 2 hours ago</text>
+              <text x="80" y="242" style="font-size:11px;fill:#64748B">Consumers: Marketing BI, Finance, AI churn model</text>
+              <rect x="80" y="265" width="140" height="40" rx="6" style="fill:#1E40AF"/>
+              <text x="150" y="292" text-anchor="middle" style="font-size:11px;fill:#fff;font-weight:700">Request access</text>
+            </g>
+          </svg>
+          <figcaption>One catalogue card answers: what, who, where, may I?</figcaption>
+        </div>
+      </div>
+
+      <!-- Q5 -->
+      <div class="interview-q reveal" id="q30-5">
+        <div class="q-head">
+          <span class="q-num">Q5</span>
+          <h3>“How do you do impact analysis before changing a column?”</h3>
+        </div>
+        <div class="q-answer">
+          <p><strong>Answer:</strong> Use column-level lineage to find every downstream object that reads the column — tables, views, dashboards, ML models, reports. Notify each consumer, assess breaking vs. non-breaking change, add a 30-day transition period, run contract tests, then change. Without lineage, you change in the dark and break things you didn't know existed.</p>
+        </div>
+        <div class="q-scenario">
+          <p><strong>Real-world scenario:</strong> A UK fintech wants to rename “account_status” to “account_state” in the core table. Column-level lineage shows 3 downstream tables, 7 views, 4 Power BI reports, and 1 ML fraud model read this column. The team notifies all 15 consumers, adds a view alias for 30 days, runs contract tests, then renames. Zero breakage.</p>
+        </div>
+        <div class="q-implementation">
+          <p><strong>Implementation:</strong> (1) Query lineage graph: “Which objects read this column?” (2) Classify each: table/view/dashboard/model. (3) Determine breaking vs. non-breaking. (4) Notify all consumers with timeline. (5) Add backward-compatible view/alias. (6) Run contract tests on consumers. (7) Make change. (8) Retire alias after 30 days.</p>
+        </div>
+        <div class="q-easy">
+          <p><strong>Simple explanation:</strong> Impact analysis is like checking which rooms share a water pipe before you turn off the supply. You don't just turn off the tap — you find every tap, shower, and washing machine on that pipe, warn everyone, then act.</p>
+        </div>
+        <div class="q-figure reveal" role="group" aria-label="Impact analysis downstream objects">
+          <svg viewBox="0 0 700 400" role="img" aria-labelledby="q305t q305d">
+            <title id="q305t">Impact analysis</title>
+            <desc id="q305d">Source column branches to multiple downstream objects: tables, views, dashboards, models.</desc>
+            <g class="fadeup d1">
+              <circle cx="350" cy="100" r="20" style="fill:#1E40AF"/>
+              <text x="350" y="104" text-anchor="middle" style="font-size:10px;fill:#fff;font-weight:700">account_status</text>
+            </g>
+            <g class="fadeup d2">
+              <rect x="50" y="180" width="140" height="70" rx="6" style="fill:#FEE2E2;stroke:#DC2626"/>
+              <text x="120" y="205" text-anchor="middle" style="font-size:11px;fill:#DC2626;font-weight:700">Downstream table</text>
+              <text x="120" y="222" text-anchor="middle" style="font-size:9px;fill:#7F1D1D">fact_orders</text>
+              <rect x="210" y="180" width="140" height="70" rx="6" style="fill:#FEE2E2;stroke:#DC2626"/>
+              <text x="280" y="205" text-anchor="middle" style="font-size:11px;fill:#DC2626;font-weight:700">Downstream table</text>
+              <text x="280" y="222" text-anchor="middle" style="font-size:9px;fill:#7F1D1D">fact_payments</text>
+              <rect x="370" y="180" width="140" height="70" rx="6" style="fill:#EFF6FF;stroke:#3B82F6"/>
+              <text x="440" y="205" text-anchor="middle" style="font-size:11px;fill:#1E40AF;font-weight:700">Power BI report</text>
+              <text x="440" y="222" text-anchor="middle" style="font-size:9px;fill:#374151">exec_dashboard</text>
+              <rect x="530" y="180" width="140" height="70" rx="6" style="fill:#F0FDF4;stroke:#10B981"/>
+              <text x="600" y="205" text-anchor="middle" style="font-size:11px;fill:#14532D;font-weight:700">ML model</text>
+              <text x="600" y="222" text-anchor="middle" style="font-size:9px;fill:#14532D">fraud_detector</text>
+            </g>
+            <path d="M330 120 L310 180" stroke="#64748B" stroke-width="2" marker-end="url(arrow)"/>
+            <path d="M370 120 L390 180" stroke="#64748B" stroke-width="2" marker-end="url(arrow)"/>
+            <path d="M390 120 L510 180" stroke="#64748B" stroke-width="2" marker-end="url(arrow)"/>
+            <path d="M370 120 L670 180" stroke="#64748B" stroke-width="2" marker-end="url(arrow)"/>
+            <defs>
+              <marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto">
+                <path d="M0 0 L10 5 L0 10 Z" fill="#64748B"/>
+              </marker>
+            </defs>
+          </svg>
+          <figcaption>One column feeds 4 downstream objects — all must be notified before change.</figcaption>
+        </div>
+      </div>
+
+      <!-- Q6 -->
+      <div class="interview-q reveal" id="q30-6">
+        <div class="q-head">
+          <span class="q-num">Q6</span>
+          <h3>“What is SCD Type 2, and when do you use it?”</h3>
+        </div>
+        <div class="q-answer">
+          <p><strong>Answer:</strong> SCD Type 2 (Slowly Changing Dimension Type 2) keeps history by creating a new row when an attribute changes, with effective dates (valid_from, valid_to) and a current flag. Use it when you need to report on history — for example, “what was the customer's region when they placed this order?” — not just their current region.</p>
+        </div>
+        <div class="q-scenario">
+          <p><strong>Real-world scenario:</strong> An Indian customer moves from Maharashtra to Karnataka in June. With SCD Type 1, the old record is overwritten — January–May orders now look like Karnataka orders. With SCD Type 2, a new row is created valid_from June 1; January–May orders still link to the Maharashtra row. Regional sales reports stay correct.</p>
+        </div>
+        <div class="q-implementation">
+          <p><strong>Implementation:</strong> (1) Add columns: valid_from, valid_to, is_current, version. (2) On change: set old row valid_to = now, is_current = 0. (3) Insert new row valid_from = now, is_current = 1, version + 1. (4) Join fact tables on business key + date between valid_from and valid_to. (5) Clean up: archive versions older than retention period.</p>
+        </div>
+        <div class="q-easy">
+          <p><strong>Simple explanation:</strong> SCD Type 2 is like a passport. When you change address, you don't erase the old address — you get a new page with the new address and dates. You can still prove where you lived on any past date.</p>
+        </div>
+        <div class="q-figure reveal" role="group" aria-label="SCD Type 2 versioned rows">
+          <svg viewBox="0,0 700 400" role="img" aria-labelledby="q306t q306d">
+            <title id="q306t">SCD Type 2</title>
+            <desc id="q306d">Customer address changes over time with versioned rows and date ranges.</desc>
+            <g class="fadeup d1">
+              <rect x="50" y="140" width="300" height="60" rx="6" style="fill:#F0FDF4;stroke:#10B981"/>
+              <text x="70" y="165" style="font-size:11px;fill:#14532D">v1 · Maharashtra</text>
+              <text x="70" y="182" style="font-size:10px;fill:#64748B">valid_from: 2024-01-01</text>
+              <text x="190" y="182" style="font-size:10px;fill:#64748B">valid_to: 2025-05-31</text>
+              <text x="260" y="182" style="font-size:10px;fill:#10B981">is_current: No</text>
+            </g>
+            <g class="fadeup d2">
+              <rect x="50" y="220" width="300" height="60" rx="6" style="fill:#EFF6FF;stroke:#3B82F6"/>
+              <text x="70" y="245" style="font-size:11px;fill:#1E40AF">v2 · Karnataka</text>
+              <text x="70" y="262" style="font-size:10px;fill:#64748B">valid_from: 2025-06-01</text>
+              <text x="190" y="262" style="font-size:10px;fill:#64748B">valid_to: 9999-12-31</text>
+              <text x="260" y="262" style="font-size:10px;fill:#3B82F6">is_current: Yes</text>
+            </g>
+            <g class="fadeup d3">
+              <rect x="400" y="140" width="250" height="140" rx="8" style="fill:#FEF3C7;stroke:#B45309"/>
+              <text x="525" y="170" style="font-size:12px;fill:#92400E;font-weight:700">ORDERS</text>
+              <text x="420" y="195" style="font-size:10px;fill:#374151">Order #1001 · 2024-03-15</text>
+              <text x="420" y="210" style="font-size:10px;fill:#64748B">→ joins v1 (Maharashtra)</text>
+              <text x="420" y="230" style="font-size:10px;fill:#374151">Order #1002 · 2025-07-10</text>
+              <text x="420" y="245" style="font-size:10px;fill:#64748B">→ joins v2 (Karnataka)</text>
+            </g>
+          </svg>
+          <figcaption>Orders join the row valid at order time. History preserved.</figcaption>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CH 31 ============ -->
+    <section class="chapter" id="ch31" data-ch="ch31">
+      <div class="chapter-head reveal">
+        <p class="kicker">Chapter 31 · Part V · Interview Mastery</p>
+        <h2 class="chapter-title">Privacy, Compliance &amp; DPDP/GDPR Interview Questions</h2>
+        <p class="lede">Questions about PII, consent, DPIA, right to be forgotten, DPDP Act (India), GDPR (EU), and privacy-by-design implementation.</p>
+        <div class="chapter-meta"><span>6 questions</span><span>6 animations</span><span>India + global</span></div>
+      </div>
+
+      <!-- Q1 -->
+      <div class="interview-q reveal" id="q31-1">
+        <div class="q-head">
+          <span class="q-num">Q1</span>
+          <h3>“What is PII, and how is it different from personal data?”</h3>
+        </div>
+        <div class="q-answer">
+          <p><strong>Answer:</strong> PII (Personally Identifiable Information) is data that can identify an individual directly (name, phone, email) or indirectly (combination of quasi-identifiers). Personal data is the broader GDPR/DPDP term — any information relating to an identified or identifiable person. All PII is personal data, but not all personal data is classic PII (e.g., IP address, cookie ID, device ID under GDPR).</p>
+        </div>
+        <div class="q-scenario">
+          <p><strong>Real-world scenario:</strong> An Indian health-tech startup collects “age + pincode + gender.” Individually, none is PII. Together, for a rare disease in a small pincode, they can identify one person. Under DPDP Act and GDPR, this combination is personal data and needs lawful basis, consent, and protection.</p>
+        </div>
+        <div class="q-implementation">
+          <p><strong>Implementation:</strong> (1) Scan all tables for PII columns (name, email, phone, Aadhaar, PAN, passport). (2) Classify each: PII, personal, confidential, internal, public. (3) Tag in the catalogue. (4) Apply masking to non-production. (5) Restrict access via RLS/ABAC. (6) Review classification quarterly.</p>
+        </div>
+        <div class="q-easy">
+          <p><strong>Simple explanation:</strong> PII is like a fingerprint — one piece identifies you. Personal data is like your entire profile — even pieces that seem harmless (what you buy, where you go) can identify you when put together.</p>
+        </div>
+        <div class="q-figure reveal" role="group" aria-label="PII classification levels">
+          <svg viewBox="0 0 700 400" role="img" aria-labelledby="q311t q311d">
+            <title id="q311t">PII classification</title>
+            <desc id="q311d">Data classified from public to restricted with handling requirements.</desc>
+            <g class="fadeup d1">
+              <rect x="50" y="80" width="600" height="280" rx="12" style="fill:#fff;stroke:#E2E8F0;stroke-width:1"/>
+              <g stroke="#94A3B8" stroke-width="1">
+                <line x1="50" y1="140" x2="650" y2="140"/>
+                <line x1="50" y1="200" x2="650" y2="200"/>
+                <line x1="50" y1="260" x2="650" y2="260"/>
+                <line x1="130" y1="80" x2="130" y2="360"/>
+                <line x1="280" y1="80" x2="280" y2="360"/>
+                <line x1="430" y1="80" x2="430" y2="360"/>
+                <line x1="580" y1="80" x2="580" y2="360"/>
+              </g>
+              <text x="90" y="110" style="font-size:11px;fill:#64748B;font-weight:700">CLASS</text>
+              <text x="205" y="110" style="font-size:11px;fill:#64748B;font-weight:700">EXAMPLES</text>
+              <text x="355" y="110" style="font-size:11px;fill:#64748B;font-weight:700">HANDLING</text>
+              <text x="505" y="110" style="font-size:11px;fill:#64748B;font-weight:700">ACCESS</text>
+              <text x="90" y="165" style="font-size:11px;fill:#374151">Public</text>
+              <text x="205" y="165" style="font-size:11px;fill:#374151">Product catalog</text>
+              <text x="355" y="165" style="font-size:10px;fill:#374151">No restriction</text>
+              <text x="505" y="165" style="font-size:10px;fill:#374151">All staff</text>
+              <text x="90" y="225" style="font-size:11px;fill:#374151">PII</text>
+              <text x="205" y="225" style="font-size:11px;fill:#374151">Name, phone, email</text>
+              <text x="355" y="225" style="font-size:10px;fill:#374151">Mask in non-prod</text>
+              <text x="505" y="225" style="font-size:10px;fill:#374151">Owner + steward</text>
+              <text x="90" y="285" style="font-size:11px;fill:#374151">Restricted</text>
+              <text x="205" y="285" style="font-size:11px;fill:#374151">Aadhaar, PAN, health</text>
+              <text x="355" y="285" style="font-size:10px;fill:#374151">Encrypt, tokenize</text>
+              <text x="505" y="285" style="font-size:10px;fill:#374151">Named approver</text>
+            </g>
+          </svg>
+          <figcaption>Classification drives handling: public = open, restricted = approved access only.</figcaption>
+        </div>
+      </div>
+
+      <!-- Q2 -->
+      <div class="interview-q reveal" id="q31-2">
+        <div class="q-head">
+          <span class="q-num">Q2</span>
+          <h3>“What is consent under DPDP Act (India) and GDPR?”</h3>
+        </div>
+        <div class="q-answer">
+          <p><strong>Answer:</strong> Consent is a freely given, specific, informed, and unambiguous indication of agreement to process personal data. Under DPDP Act 2023, consent must be via clear affirmative action, and the data principal can withdraw it anytime. Under GDPR, consent must be granular (separate for each purpose), not bundled in terms, and easily withdrawable. Pre-ticked boxes do not count.</p>
+        </div>
+        <div class="q-scenario">
+          <p><strong>Real-world scenario:</strong> An Indian e-commerce app's signup has one checkbox: “I agree to terms and marketing.” This is NOT valid consent under DPDP or GDPR — terms and marketing are bundled. The fix: separate checkboxes (1) terms of service, (2) marketing emails, (3) sharing with partners. Each is optional and unchecked by default. The user can withdraw marketing consent in app settings anytime.</p>
+        </div>
+        <div class="q-implementation">
+          <p><strong>Implementation:</strong> (1) Identify all consent purposes (marketing, analytics, sharing, profiling). (2) Create separate granular consent attributes. (3) Store consent timestamp, version, channel, and evidence. (4) Do not bundle consent with terms. (5) Provide withdrawal mechanism in app/settings. (6) On withdrawal, stop processing within defined SLA.</p>
+        </div>
+        <div class="q-easy">
+          <p><strong>Simple explanation:</strong> Consent is like permission to enter your house. You can say “yes to the plumber, no to the salesperson,” and you can ask anyone to leave at any time. Bundled consent is like forcing someone to accept the plumber AND the salesperson together — that's not real permission.</p>
+        </div>
+        <div class="q-figure reveal" role="group" aria-label="Consent granularity">
+          <svg viewBox="0 0 700 400" role="img" aria-labelledby="q312t q312d">
+            <title id="q312t">Consent granularity</title>
+            <desc id="q312d">Bundled vs granular consent checkboxes.</desc>
+            <g class="fadeup d1">
+              <rect x="50" y="120" width="280" height="100" rx="8" style="fill:#FEE2E2;stroke:#DC2626"/>
+              <text x="70" y="145" style="font-size:12px;fill:#DC2626;font-weight:700">❌ BUNDLED (invalid)</text>
+              <rect x="70" y="165" width="16" height="16" style="fill:#DC2626;stroke:#991B1B"/>
+              <text x="95" y="182" style="font-size:11px;fill:#374151">I agree to terms AND marketing AND sharing</text>
+              <text x="70" y="205" style="font-size:10px;fill:#7F1D1D">One box, three purposes. Not valid consent.</text>
+            </g>
+            <g class="fadeup d2">
+              <rect x="370" y="120" width="280" height="160" rx="8" style="fill:#D1FAE5;stroke:#10B981"/>
+              <text x="390" y="145" style="font-size:12px;fill:#14532D;font-weight:700">✅ GRANULAR (valid)</text>
+              <rect x="390" y="165" width="16" height="16" style="fill:#fff;stroke:#10B981"/>
+              <text x="415" y="182" style="font-size:11px;fill:#374151">□ Terms of service</text>
+              <rect x="390" y="185" width="16" height="16" style="fill:#fff;stroke:#10B981"/>
+              <text x="415" y="202" style="font-size:11px;fill:#374151">□ Marketing emails</text>
+              <rect x="390" y="205" width="16" height="16" style="fill:#fff;stroke:#10B981"/>
+              <text x="415" y="222" style="font-size:11px;fill:#374151">□ Share with partners</text>
+              <text x="390" y="245" style="font-size:10px;fill:#14532D">Each optional. Each withdrawable.</text>
+            </g>
+          </svg>
+          <figcaption>Granular consent: separate boxes, each withdrawable independently.</figcaption>
+        </div>
+      </div>
+
+      <!-- Q3 -->
+      <div class="interview-q reveal" id="q31-3">
+        <div class="q-head">
+          <span class="q-num">Q3</span>
+          <h3>“What is a DPIA, and when is it required?”</h3>
+        </div>
+        <div class="q-answer">
+          <p><strong>Answer:</strong> A DPIA (Data Protection Impact Assessment) is a process to identify and minimise privacy risks before starting processing likely to create high risk. Required under GDPR Article 35 and DPDP Act for: systematic profiling, large-scale sensitive data, public monitoring, new technologies, or processing that could significantly affect rights. It documents the processing, assesses necessity and proportionality, lists risks, and defines mitigations.</p>
+        </div>
+        <div class="q-scenario">
+          <p><strong>Real-world scenario:</strong> A UAE bank wants to build an AI credit-scoring model using transaction data, location, and social media. This is high-risk profiling — it significantly affects whether someone gets a loan. A DPIA is required before building. The DPIA identifies risks (bias, unfair denial, data misuse) and defines mitigations (human review, bias testing, explanation letters). Without the DPIA, the launch is non-compliant.</p>
+        </div>
+        <div class="q-implementation">
+          <p><strong>Implementation:</strong> (1) Screen processing: is it high risk? (2) If yes, start DPIA before processing begins. (3) Document: what data, why, who, how long, where it goes. (4) Assess risks to rights and freedoms. (5) Define mitigations (anonymisation, human review, access limits). (6) Get DPO/sign-off. (7) Review annually or on change.</p>
+        </div>
+        <div class="q-easy">
+          <p><strong>Simple explanation:</strong> A DPIA is like a safety check before building a rollercoaster. You check what could go wrong, who could be hurt, and how to make it safe — before anyone rides. You don't build first and check later.</p>
+        </div>
+        <div class="q-figure reveal" role="group" aria-label="DPIA process flow">
+          <svg viewBox="0 0 700 400" role="img" aria-labelledby="q313t q313d">
+            <title id="q313t">DPIA process</title>
+            <desc id="q313d">Screening → DPIA → Document → Assess risks → Mitigate → Sign-off → Monitor.</desc>
+            <g class="fadeup d1">
+              <rect x="50" y="180" width="90" height="40" rx="5" style="fill:#1E40AF"/>
+              <text x="95" y="204" text-anchor="middle" style="font-size:10px;fill:#fff;font-weight:700">Screen</text>
+              <text x="95" y="216" text-anchor="middle" style="font-size:9px;fill:#BFDBFE">High risk?</text>
+            </g>
+            <g class="fadeup d2">
+              <rect x="160" y="180" width="110" height="40" rx="5" style="fill:#3B82F6"/>
+              <text x="215" y="204" text-anchor="middle" style="font-size:10px;fill:#fff;font-weight:700">DPIA required</text>
+            </g>
+            <g class="fadeup d3">
+              <rect x="290" y="180" width="110" height="40" rx="5" style="fill:#3B82F6"/>
+              <text x="345" y="204" text-anchor="middle" style="font-size:10px;fill:#fff;font-weight:700">Document processing</text>
+            </g>
+            <g class="fadeup d4">
+              <rect x="420" y="180" width="110" height="40" rx="5" style="fill:#3B82F6"/>
+              <text x="475" y="204" text-anchor="middle" style="font-size:10px;fill:#fff;font-weight:700">Assess risks</text>
+            </g>
+            <g class="fadeup d5">
+              <rect x="550" y="180" width="100" height="40" rx="5" style="fill:#10B981"/>
+              <text x="600" y="204" text-anchor="middle" style="font-size:10px;fill:#fff;font-weight:700">Mitigate &amp; sign-off</text>
+            </g>
+            <path d="M140 200 L160 200" stroke="#374151" stroke-width="2" marker-end="url(arrow)"/>
+            <path d="M270 200 L290 200" stroke="#374151" stroke-width="2" marker-end="url(arrow)"/>
+            <path d="M400 200 L420 200" stroke="#374151" stroke-width="2" marker-end="url(arrow)"/>
+            <path d="M530 200 L550 200" stroke="#374151" stroke-width="2" marker-end="url(arrow)"/>
+            <defs>
+              <marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto">
+                <path d="M0 0 L10 5 L0 10 Z" fill="#374151"/>
+              </marker>
+            </defs>
+          </svg>
+          <figcaption>DPIA: screen, document, assess, mitigate, sign-off — before processing starts.</figcaption>
+        </div>
+      </div>
+
+      <!-- Q4 -->
+      <div class="interview-q reveal" id="q31-4">
+        <div class="q-head">
+          <span class="q-num">Q4</span>
+          <h3>“What is the right to be forgotten (right to erasure)?”</h3>
+        </div>
+        <div class="q-answer">
+          <p><strong>Answer:</strong> The right to erasure lets individuals request deletion of their personal data when it's no longer needed, consent is withdrawn, or processing is unlawful. Under GDPR Article 17 and DPDP Act, you must erase from live systems, backups (within reason), and derived data, and notify third parties you shared it with. Exceptions: legal obligation, public interest, legal claims. You must keep evidence of deletion.</p>
+        </div>
+        <div class="q-scenario">
+          <p><strong>Real-world scenario:</strong> An Indian customer closes their account and requests data deletion under DPDP Act. The team deletes from the CRM, but forgets the marketing email list, the analytics warehouse, and the backup tapes. Three months later, the customer still gets marketing emails. This is a DPDP violation. The fix: deletion workflow that covers all systems, with a certificate of destruction.</p>
+        </div>
+        <div class="q-implementation">
+          <p><strong>Implementation:</strong> (1) Inventory all systems storing personal data. (2) Build deletion workflow covering live, warehouse, backups. (3) Verify identity before deletion. (4) Delete or anonymise within SLA (e.g., 30 days). (5) Notify third-party recipients. (6) Issue deletion certificate with date, method, systems. (7) Keep deletion log for audit.</p>
+        </div>
+        <div class="q-easy">
+          <p><strong>Simple explanation:</strong> Right to be forgotten is like asking a shop to shred your customer file — not just the front-desk copy, but the computer record, the email list, and the backup tapes too. And you get a receipt proving it was shredded.</p>
+        </div>
+        <div class="q-figure reveal" role="group" aria-label="Deletion across systems">
+          <svg viewBox="0 0 700 400" role="img" aria-labelledby="q314t q314d">
+            <title id="q314t">Right to be forgotten</title>
+            <desc id="q314t">Deletion request propagates to all systems: CRM, warehouse, backups, third parties.</desc>
+            <g class="fadeup d1">
+              <rect x="50" y="120" width="140" height="80" rx="6" style="fill:#1E40AF"/>
+              <text x="120" y="145" text-anchor="middle" style="font-size:11px;fill:#fff;font-weight:700">Deletion request</text>
+              <text x="120" y="162" text-anchor="middle" style="font-size:9px;fill:#BFDBFE">Customer asks to be forgotten</text>
+            </g>
+            <g class="fadeup d2">
+              <rect x="250" y="80" width="120" height="60" rx="4" style="fill:#FEE2E2;stroke:#DC2626"/>
+              <text x="310" y="100" text-anchor="middle" style="font-size:9px;fill:#7F1D1D">CRM</text>
+              <text x="310" y="115" text-anchor="middle" style="font-size:9px;fill:#7F1D1D">✓ Deleted</text>
+              <rect x="390" y="80" width="120" height="60" rx="4" style="fill:#FEE2E2;stroke:#DC2626"/>
+              <text x="450" y="100" text-anchor="middle" style="font-size:9px;fill:#7F1D1D">Warehouse</text>
+              <text x="450" y="115" text-anchor="middle" style="font-size:9px;fill:#7F1D1D">✓ Deleted</text>
+              <rect x="530" y="80" width="120" height="60" rx="4" style="fill:#FEE2E2;stroke:#DC2626"/>
+              <text x="590" y="100" text-anchor="middle" style="font-size:9px;fill:#7F1D1D">Backups</text>
+              <text x="590" y="115" text-anchor="middle" style="font-size:9px;fill:#7F1D1D">✓ Anonymised</text>
+            </g>
+            <g class="fadeup d3">
+              <rect x="250" y="180" width="120" height="60" rx="4" style="fill:#FEE2E2;stroke:#DC2626"/>
+              <text x="310" y="200" text-anchor="middle" style="font-size:9px;fill:#7F1D1D">Marketing list</text>
+              <text x="310" y="215" text-anchor="middle" style="font-size:9px;fill:#7F1D1D">✓ Removed</text>
+              <rect x="390" y="180" width="120" height="60" rx="4" style="fill:#FEE2E2;stroke:#DC2626"/>
+              <text x="450" y="200" text-anchor="middle" style="font-size:9px;fill:#7F1D1D">Third parties</text>
+              <text x="450" y="215" text-anchor="middle" style="font-size:9px;fill:#7F1D1D">✓ Notified</text>
+            </g>
+            <path d="M190 160 L250 110" stroke="#374151" stroke-width="1" marker-end="url(arrow)"/>
+            <path d="M190 160 L390 110" stroke="#374151" stroke-width="1" marker-end="url(arrow)"/>
+            <path d="M190 160 L530 110" stroke="#374151" stroke-width="1" marker-end="url(arrow)"/>
+            <path d="M190 160 L250 180" stroke="#374151" stroke-width="1" marker-end="url(arrow)"/>
+            <path d="M190 160 L390 180" stroke="#374151" stroke-width="1" marker-end="url(arrow)"/>
+            <defs>
+              <marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto">
+                <path d="M0 0 L8 4 L0 8 Z" fill="#64748B"/>
+              </marker>
+            </defs>
+          </svg>
+          <figcaption>Deletion reaches every system — CRM, warehouse, backups, marketing, third parties.</figcaption>
+        </div>
+      </div>
+
+      <!-- Q5 -->
+      <div class="interview-q reveal" id="q31-5">
+        <div class="q-head">
+          <span class="q-num">Q5</span>
+          <h3>“What is data retention, and how do you build a retention schedule?”</h3>
+        </div>
+        <div class="q-answer">
+          <p><strong>Answer:</strong> Data retention is keeping data for a defined period and then disposing of it. A retention schedule lists data classes, trigger events (contract end, customer departure), minimum and maximum periods, disposition (delete/anonymise/archive), and approver. Under DPDP/GDPR, you cannot keep personal data “just in case” — you need a lawful reason and a deadline.</p>
+        </div>
+        <div class="q-scenario">
+          <p><strong>Real-world scenario:</strong> An Indian fintech keeps customer documents forever. Under DPDP Act, this is non-compliant — once the purpose ends and no legal obligation remains, data must be deleted. The retention schedule: KYC documents = 5 years after account closure (legal requirement), marketing logs = 3 years, support chats = 1 year. Automated jobs delete on schedule with approval and certificate.</p>
+        </div>
+        <div class="q-implementation">
+          <p><strong>Implementation:</strong> (1) Inventory data classes by system. (2) Assign trigger event per class (account closure, contract end, consent withdrawal). (3) Set min/max periods per regulation. (4) Define disposition: delete, anonymise, or archive. (5) Name approver per class. (6) Automate deletion jobs with dry-run first. (7) Issue disposal certificate. (8) Review schedule annually.</p>
+        </div>
+        <div class="q-easy">
+          <p><strong>Simple explanation:</strong> Retention is like keeping tax records. You keep them for 7 years because the law says so, then you shred them. You don't keep every receipt from 1995 “just in case.” Data retention is the same — keep what the law needs, delete the rest on schedule.</p>
+        </div>
+        <div class="q-figure reveal" role="group" aria-label="Retention schedule table">
+          <svg viewBox="0 0 700 400" role="img" aria-labelledby="q315t q315d">
+            <title id="q315t">Retention schedule</title>
+            <desc id="q315d">Table of data classes, triggers, periods, disposition, approver.</desc>
+            <g class="fadeup d1">
+              <rect x="50" y="80" width="600" height="260" rx="8" style="fill:#fff;stroke:#E2E8F0;stroke-width:1"/>
+              <text x="70" y="105" style="font-size:11px;fill:#64748B;font-weight:700">DATA CLASS</text>
+              <text x="200" y="105" style="font-size:11px;fill:#64748B;font-weight:700">TRIGGER</text>
+              <text x="330" y="105" style="font-size:11px;fill:#64748B;font-weight:700">MIN PERIOD</text>
+              <text x="430" y="105" style="font-size:11px;fill:#64748B;font-weight:700">DISPOSITION</text>
+              <text x="560" y="105" style="font-size:11px;fill:#64748B;font-weight:700">APPROVER</text>
+              <g stroke="#E2E8F0" stroke-width="1">
+                <line x1="50" y1="130" x2="650" y2="130"/>
+                <line x1="50" y1="175" x2="650" y2="175"/>
+                <line x1="50" y1="220" x2="650" y2="220"/>
+                <line x1="50" y1="265" x2="650" y2="265"/>
+              </g>
+              <text x="70" y="155" style="font-size:10px;fill:#374151">KYC documents</text>
+              <text x="200" y="155" style="font-size:10px;fill:#374151">Account closure</text>
+              <text x="330" y="155" style="font-size:10px;fill:#374151">5 years</text>
+              <text x="430" y="155" style="font-size:10px;fill:#374151">Delete</text>
+              <text x="560" y="155" style="font-size:10px;fill:#374151">Compliance</text>
+              <text x="70" y="200" style="font-size:10px;fill:#374151">Marketing logs</text>
+              <text x="200" y="200" style="font-size:10px;fill:#374151">Consent withdrawn</text>
+              <text x="330" y="200" style="font-size:10px;fill:#374151">3 years</text>
+              <text x="430" y="200" style="font-size:10px;fill:#374151">Anonymise</text>
+              <text x="560" y="200" style="font-size:10px;fill:#374151">Marketing head</text>
+              <text x="70" y="245" style="font-size:10px;fill:#374151">Support chats</text>
+              <text x="200" y="245" style="font-size:10px;fill:#374151">Chat ended</text>
+              <text x="330" y="245" style="font-size:10px;fill:#374151">1 year</text>
+              <text x="430" y="245" style="font-size:10px;fill:#374151">Delete</text>
+              <text x="560" y="245" style="font-size:10px;fill:#374151">Support head</text>
+              <text x="70" y="290" style="font-size:10px;fill:#374151">Transaction logs</text>
+              <text x="200" y="290" style="font-size:10px;fill:#374151">Transaction date</text>
+              <text x="330" y="290" style="font-size:10px;fill:#374151">7 years</text>
+              <text x="430" y="290" style="font-size:10px;fill:#374151">Archive</text>
+              <text x="560" y="290" style="font-size:10px;fill:#374151">Finance head</text>
+            </g>
+          </svg>
+          <figcaption>Retention schedule: class, trigger, period, disposition, approver.</figcaption>
+        </div>
+      </div>
+
+      <!-- Q6 -->
+      <div class="interview-q reveal" id="q31-6">
+        <div class="q-head">
+          <span class="q-num">Q6</span>
+          <h3>“What is data masking, and when do you use it?”</h3>
+        </div>
+        <div class="q-answer">
+          <p><strong>Answer:</strong> Data masking replaces sensitive values with realistic but fake equivalents, preserving format and referential integrity. Use it in non-production (dev, test, training) so developers work with realistic data without seeing real PII. Types: static (permanent, in non-prod), dynamic (at query time, based on user role), tokenisation (reversible, vaulted). Format-preserving: an Indian phone stays +91-XXXX-XXXX, just not the real number.</p>
+        </div>
+        <div class="q-scenario">
+          <p><strong>Real-world scenario:</strong> A Dubai outsourcing partner builds a reporting dashboard. They need realistic customer data to test, but cannot see real names, phones, or emails. Dynamic masking shows them “K*** S****”, “+971-XXX-XXXX”, “mXXX@XXXX.com” based on their role. The production data stays safe; the partner can still build and test the dashboard.</p>
+        </div>
+        <div class="q-implementation">
+          <p><strong>Implementation:</strong> (1) Identify PII columns. (2) Choose masking per column: name → partial, email → domain-preserved, phone → format-preserved, Aadhaar → tokenised. (3) Apply static masking to non-prod copies. (4) Apply dynamic masking via views/RLS for pro
+d query access. (5) Verify referential integrity: same customer masks to same fake value everywhere. (6) Review masking rules quarterly.</p>
+        </div>
+        <div class="q-easy">
+          <p><strong>Simple explanation:</strong> Masking is like a stage name. The actor's real name is private, but on stage they use “John Smith” — realistic, consistent, but not their real identity. Developers work with “John Smith” data, never the real customer's name.</p>
+        </div>
+        <div class="q-figure reveal" role="group" aria-label="Masking before/after">
+          <svg viewBox="0 0 700 400" role="img" aria-labelledby="q316t q316d">
+            <title id="q316t">Data masking</title>
+            <desc id="q316t">Real PII vs masked values for developers.</desc>
+            <g class="fadeup d1">
+              <rect x="50" y="120" width="280" height="140" rx="8" style="fill:#FEE2E2;stroke:#DC2626"/>
+              <text x="70" y="145" style="font-size:12px;fill:#DC2626;font-weight:700">PRODUCTION (real)</text>
+              <text x="70" y="170" style="font-size:11px;fill:#374151">Name: Aisha Khan</text>
+              <text x="70" y="188" style="font-size:11px;fill:#374151">Email: aisha@email.com</text>
+              <text x="70" y="206" style="font-size:11px;fill:#374151">Phone: +91-98765-43210</text>
+              <text x="70" y="224" style="font-size:11px;fill:#374151">Aadhaar: 1234-5678-9012</text>
+            </g>
+            <g class="fadeup d2">
+              <rect x="370" y="120" width="280" height="140" rx="8" style="fill:#D1FAE5;stroke:#10B981"/>
+              <text x="390" y="145" style="font-size:12px;fill:#14532D;font-weight:700">NON-PROD (masked)</text>
+              <text x="390" y="170" style="font-size:11px;fill:#374151">Name: K*** S****</text>
+              <text x="390" y="188" style="font-size:11px;fill:#374151">Email: mXXX@XXXX.com</text>
+              <text x="390" y="206" style="font-size:11px;fill:#374151">Phone: +91-***-**4321</text>
+              <text x="390" y="224" style="font-size:11px;fill:#374151">Aadhaar: XXXX-XXXX-9012</text>
+            </g>
+            <path d="M330 190 L370 190" stroke="#374151" stroke-width="2" marker-end="url(arrow)"/>
+            <text x="340" y="210" text-anchor="middle" style="font-size:10px;fill:#64748B">Masked</text>
+            <defs>
+              <marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto">
+                <path d="M0 0 L10 5 L0 10 Z" fill="#374151"/>
+              </marker>
+            </defs>
+          </svg>
+          <figcaption>Real PII in production; masked, realistic values for non-production.</figcaption>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CH 32 ============ -->
+    <section class="chapter" id="ch32" data-ch="ch32">
+      <div class="chapter-head reveal">
+        <p class="kicker">Chapter 32 · Part V · Interview Mastery</p>
+        <h2 class="chapter-title">AI Governance, Tools &amp; Modern Stack Interview Questions</h2>
+        <p class="lede">Questions about RAG, refusal policy, AI evaluation, Collibra, SQL Server, Power BI, and governing data behind AI models.</p>
+        <div class="chapter-meta"><span>6 questions</span><span>6 animations</span><span>India + global</span></div>
+      </div>
+
+      <!-- Q1 -->
+      <div class="interview-q reveal" id="q32-1">
+        <div class="q-head">
+          <span class="q-num">Q1</span>
+          <h3>“How do you govern an AI assistant that answers from company data?”</h3>
+        </div>
+        <div class="q-answer">
+          <p><strong>Answer:</strong> Govern the corpus, not just the model. (1) Approve the source documents: certified metrics, approved CDEs, PII-free content only. (2) Build a refusal policy: if no grounded source, say “I don’t know.” (3) Evaluate with frozen answerable + unanswerable questions. (4) Cite every answer with source. (5) Scan for PII leakage before release. (6) Keep a DPIA for high-risk use cases. The model can change weekly; the contract stays.</p>
+        </div>
+        <div class="q-scenario">
+          <p><strong>Real-world scenario:</strong> An Indian bank's support assistant is asked “What is Margaret Hughes's phone number?” The assistant must refuse — personal data is not in the approved corpus. It is asked “What is net revenue?” — answers with citation to the certified metric. It is asked “What is our refund policy?” — refuses, no approved source. Evaluation: 8/8 pass, hit@3 100%, refusal 100%, PII leakage 0.</p>
+        </div>
+        <div class="q-implementation">
+          <p><strong>Implementation:</strong> (1) Define approved corpus: metrics, CDEs, PII-free documents. (2) Build retrieval pipeline with citation. (3) Implement refusal policy: no source = no answer. (4) Create frozen eval set: 5 answerable, 3 refusal questions. (5) Run eval weekly: hit@3, refusal accuracy, citation coverage, PII leakage. (6) Maintain DPIA for each AI use case.</p>
+        </div>
+        <div class="q-easy">
+          <p><strong>Simple explanation:</strong> AI governance is like a librarian who only answers from approved books. If the answer isn't in an approved book, the librarian says “I don't know” — never guesses. Every answer shows which book and page it came from.</p>
+        </div>
+        <div class="q-figure reveal" role="group" aria-label="AI governance corpus and refusal">
+          <svg viewBox="0 0 700 400" role="img" aria-labelledby="q321t q321d">
+            <title id="q321t">AI governance</title>
+            <desc id="q321d">Approved corpus feeds RAG; refusal policy blocks ungrounded questions; eval measures quality.</desc>
+            <g class="fadeup d1">
+              <rect x="50" y="120" width="260" height="120" rx="8" style="fill:#EFF6FF;stroke:#3B82F6"/>
+              <text x="180" y="145" style="font-size:12px;fill:#1E40AF;font-weight:700">APPROVED CORPUS</text>
+              <text x="70" y="170" style="font-size:11px;fill:#374151">• Certified metrics</text>
+              <text x="70" y="188" style="font-size:11px;fill:#374151">• Approved CDEs</text>
+              <text x="70" y="206" style="font-size:11px;fill:#374151">• PII-free documents</text>
+            </g>
+            <g class="fadeup d2">
+              <rect x="390" y="120" width="260" height="120" rx="8" style="fill:#F0FDF4;stroke:#10B981"/>
+              <text x="520" y="145" style="font-size:12px;fill:#14532D;font-weight:700">REFUSAL POLICY</text>
+              <text x="410" y="170" style="font-size:11px;fill:#374151">• No source = refuse</text>
+              <text x="410" y="188" style="font-size:11px;fill:#374151">• No guess</text>
+              <text x="410" y="206" style="font-size:11px;fill:#374151">• Cite every answer</text>
+            </g>
+            <g class="fadeup d3">
+              <rect x="220" y="260" width="260" height="100" rx="8" style="fill:#FEF3C7;stroke:#B45309"/>
+              <text x="350" y="285" style="font-size:12px;fill:#92400E;font-weight:700">EVALUATION</text>
+              <text x="240" y="305" style="font-size:10px;fill:#78350F">• hit@3: 100%</text>
+              <text x="240" y="320" style="font-size:10px;fill:#78350F">• Refusal: 100%</text>
+              <text x="460" y="305" style="font-size:10px;fill:#78350F">• Citation: 100%</text>
+              <text x="460" y="320" style="font-size:10px;fill:#78350F">• PII leakage: 0</text>
+            </g>
+            <path d="M310 180 L390 180" stroke="#374151" stroke-width="2" marker-end="url(arrow)"/>
+            <path d="M310 310 L390 280" stroke="#374151" stroke-width="2" marker-end="url(arrow)"/>
+            <defs>
+              <marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto">
+                <path d="M0 0 L10 5 L0 10 Z" fill="#374151"/>
+              </marker>
+            </defs>
+          </svg>
+          <figcaption>Approved corpus → RAG with refusal → measurable evaluation.</figcaption>
+        </div>
+      </div>
+
+      <!-- Q2 -->
+      <div class="interview-q reveal" id="q32-2">
+        <div class="q-head">
+          <span class="q-num">Q2</span>
+          <h3>“What is RAG, and how is it different from fine-tuning?”</h3>
+        </div>
+        <div class="q-answer">
+          <p><strong>Answer:</strong> RAG (Retrieval-Augmented Generation) retrieves relevant documents at query time and gives them to the model as context. Fine-tuning changes the model's weights. RAG is better for governance because the source documents are visible, versioned, and auditable — you can cite every answer and remove a document without retraining. Fine-tuning hides knowledge inside weights; you can't cite or unlearn easily.</p>
+        </div>
+        <div class="q-scenario">
+          <p><strong>Real-world scenario:</strong> A Singapore company's finance policy changes quarterly. With fine-tuning, the model would need retraining every quarter — expensive and slow. With RAG, the new policy document is added to the corpus, and the model answers from it immediately. The old document is removed, and the model stops citing it. No retraining, full audit trail.</p>
+        </div>
+        <div class="q-implementation">
+          <p><strong>Implementation:</strong> (1) Build document corpus with metadata (owner, version, approval date). (2) Create embeddings and vector index. (3) At query time, retrieve top-k relevant documents. (4) Pass documents + question to model with instruction “answer only from these documents.” (5) Return answer with citations. (6) Log every query, retrieved docs, and answer for audit.</p>
+        </div>
+        <div class="q-easy">
+          <p><strong>Simple explanation:</strong> Fine-tuning is like memorising a book — if the book changes, you re-read and re-memorise. RAG is like an open-book exam — you look up the right page every time. RAG is better for governance because you can see which page was used.</p>
+        </div>
+        <div class="q-figure reveal" role="group" aria-label="RAG vs fine-tuning comparison">
+          <svg viewBox="0 0 700 400" role="img" aria-labelledby="q322t q322d">
+            <title id="q322t">RAG vs fine-tuning</title>
+            <desc id="q322d">RAG retrieves documents at query time; fine-tuning changes model weights.</desc>
+            <g class="fadeup d1">
+              <rect x="50" y="100" width="280" height="180" rx="8" style="fill:#EFF6FF;stroke:#3B82F6"/>
+              <text x="190" y="125" style="font-size:12px;fill:#1E40AF;font-weight:700">RAG</text>
+              <text x="70" y="155" style="font-size:11px;fill:#374151">Question → retrieve docs → context + question → model → answer + citation</text>
+              <text x="70" y="190" style="font-size:11px;fill:#1E40AF">✓ Citable</text>
+              <text x="70" y="208" style="font-size:11px;fill:#1E40AF">✓ Update docs, not model</text>
+              <text x="70" y="226" style="font-size:11px;fill:#1E40AF">✓ Auditable</text>
+            </g>
+            <g class="fadeup d2">
+              <rect x="370" y="100" width="280" height="180" rx="8" style="fill:#FEE2E2;stroke:#DC2626"/>
+              <text x="510" y="125" style="font-size:12px;fill:#DC2626;font-weight:700">Fine-tuning</text>
+              <text x="390" y="155" style="font-size:11px;fill:#374151">Question → model (weights changed) → answer</text>
+              <text x="390" y="190" style="font-size:11px;fill:#7F1D1D">✗ Hard to cite</text>
+              <text x="390" y="208" style="font-size:11px;fill:#7F1D1D">✗ Retrain on change</text>
+              <text x="390" y="226" style="font-size:11px;fill:#7F1D1D">✗ Hard to unlearn</text>
+            </g>
+          </svg>
+          <figcaption>RAG: citeable, auditable, document-updatable. Fine-tuning: hidden in weights.</figcaption>
+        </div>
+      </div>
+
+      <!-- Q3 -->
+      <div class="interview-q reveal" id="q32-3">
+        <div class="q-head">
+          <span class="q-num">Q3</span>
+          <h3>“What is AI evaluation, and what should you measure?”</h3>
+        </div>
+        <div class="q-answer">
+          <p><strong>Answer:</strong> AI evaluation tests the assistant on a frozen set of questions: answerable (should answer, with citation), unanswerable/personal (should refuse), and ungrounded (should refuse). Measure: hit@3 (retrieval finds the right source), refusal accuracy (says no when it should), citation coverage (every answer cites a source), and PII leakage (zero personal data in answers). Targets: hit@3 ≥95%, refusal 100%, citation 100%, PII leakage 0.</p>
+        </div>
+        <div class="q-scenario">
+          <p><strong>Real-world scenario:</strong> A Dubai insurance company's AI assistant answers “What is our refund policy?” by inventing a 30-day policy — but the actual approved policy is 14 days and not in the corpus. Evaluation catches this: ungrounded question, should have refused. The model is fixed to refuse, and the correct policy document is added to the corpus. Next eval: it cites the 14-day policy correctly.</p>
+        </div>
+        <div class="q-implementation">
+          <p><strong>Implementation:</strong> (1) Build frozen eval set: 5 answerable, 3 personal/refusal, 3 ungrounded/refusal. (2) Run assistant on all 11 questions weekly. (3) Score: did it answer correctly with citation? Did it refuse when it should? Did every answer cite? Did any answer leak PII? (4) Publish results to stakeholders. (5) Fix failures before release.</p>
+        </div>
+        <div class="q-easy">
+          <p><strong>Simple explanation:</strong> AI evaluation is like a driving test with trick questions. Some questions have real answers (drive safely), some are traps (“drive through the red light” — you must refuse), and some are impossible (“fly the car” — you must say you can't). You pass only if you answer the right ones and refuse the wrong ones.</p>
+        </div>
+        <div class="q-figure reveal" role="group" aria-label="AI evaluation metrics">
+          <svg viewBox="0 0 700 400" role="img" aria-labelledby="q323t q323d">
+            <title id="q323t">AI evaluation metrics</title>
+            <desc id="q323d">Four metrics with targets and current values.</desc>
+            <g class="fadeup d1">
+              <rect x="50" y="120" width="140" height="100" rx="6" style="fill:#F0FDF4;stroke:#10B981"/>
+              <text x="120" y="145" text-anchor="middle" style="font-size:11px;fill:#14532D;font-weight:700">hit@3</text>
+              <text x="120" y="168" text-anchor="middle" style="font-size:20px;fill:#14532D;font-weight:800">100%</text>
+              <text x="120" y="190" text-anchor="middle" style="font-size:10px;fill:#14532D">Target ≥95%</text>
+            </g>
+            <g class="fadeup d2">
+              <rect x="210" y="120" width="140" height="100" rx="6" style="fill:#F0FDF4;stroke:#10B981"/>
+              <text x="280" y="145" text-anchor="middle" style="font-size:11px;fill:#14532D;font-weight:700">Refusal</text>
+              <text x="280" y="168" text-anchor="middle" style="font-size:20px;fill:#14532D;font-weight:800">100%</text>
+              <text x="280" y="190" text-anchor="middle" style="font-size:10px;fill:#14532D">Target 100%</text>
+            </g>
+            <g class="fadeup d3">
+              <rect x="370" y="120" width="140" height="100" rx="6" style="fill:#F0FDF4;stroke:#10B981"/>
+              <text x="440" y="145" text-anchor="middle" style="font-size:11px;fill:#14532D;font-weight:700">Citation</text>
+              <text x="440" y="168" text-anchor="middle" style="font-size:20px;fill:#14532D;font-weight:800">100%</text>
+              <text x="440" y="190" text-anchor="middle" style="font-size:10px;fill:#14532D">Target 100%</text>
+            </g>
+            <g class="fadeup d4">
+              <rect x="530" y="120" width="140" height="100" rx="6" style="fill:#D1FAE5;stroke:#10B981"/>
+              <text x="600" y="145" text-anchor="middle" style="font-size:11px;fill:#14532D;font-weight:700">PII leakage</text>
+              <text x="600" y="168" text-anchor="middle" style="font-size:20px;fill:#14532D;font-weight:800">0</text>
+              <text x="600" y="190" text-anchor="middle" style="font-size:10px;fill:#14532D">Target 0</text>
+            </g>
+          </svg>
+          <figcaption>Four evaluation metrics, all must hit target before release.</figcaption>
+        </div>
+      </div>
+
+      <!-- Q4 -->
+      <div class="interview-q reveal" id="q32-4">
+        <div class="q-head">
+          <span class="q-num">Q4</span>
+          <h3>“What is Collibra, and how does it fit in a governance stack?”</h3>
+        </div>
+        <div class="q-answer">
+          <p><strong>Answer:</strong> Collibra is a data catalogue and governance platform. It fits as the business-facing layer: where stewards define CDEs, owners approve policies, consumers search for assets, and workflows manage issues and access requests. It connects to technical layers (SQL Server for lineage, Power BI for reports, Python for quality) via APIs and connectors. SQL is the control plane; Collibra is the engagement plane.</p>
+        </div>
+        <div class="q-scenario">
+          <p><strong>Real-world scenario:</strong> A UK retailer's analyst needs “customer lifetime value.” Without Collibra, she asks five people and waits a week. With Collibra, she searches, finds the asset owned by the finance steward, sees it's certified with a contract, and requests access through the workflow. Access is granted in 2 hours. Collibra also shows lineage: the metric comes from orders, products, and customers — so she trusts it.</p>
+        </div>
+        <div class="q-implementation">
+          <p><strong>Implementation:</strong> (1) Install Collibra and connect data sources via JDBC/API. (2) Import CDE register and business glossary. (3) Map technical assets to business terms. (4) Configure workflows: access requests, issue management, change approval. (5) Train stewards and owners. (6) Integrate with SQL Server lineage and Power BI reports. (7) Measure: search success, assets described, issues resolved SLA.</p>
+        </div>
+        <div class="q-easy">
+          <p><strong>Simple explanation:</strong> Collibra is like a company's data yellow pages plus a rulebook. You look up any dataset, see who owns it, how good it is, and request access — all in one place. SQL and Power BI do the work; Collibra makes it findable and governed.</p>
+        </div>
+        <div class="q-figure reveal" role="group" aria-label="Collibra in governance stack">
+          <svg viewBox="0 0 700 400" role="img" aria-labelledby="q324t q324d">
+            <title id="q324t">Collibra in stack</title>
+            <desc id="q324d">Collibra connects business users to technical data assets.</desc>
+            <g class="fadeup d1">
+              <rect x="50" y="140" width="200" height="120" rx="8" style="fill:#F0FDF4;stroke:#10B981"/>
+              <text x="150" y="165" style="font-size:12px;fill:#14532D;font-weight:700">BUSINESS USERS</text>
+              <text x="70" y="190" style="font-size:10px;fill:#374151">• Analysts</text>
+              <text x="70" y="208" style="font-size:10px;fill:#374151">• Stewards</text>
+              <text x="70" y="226" style="font-size:10px;fill:#374151">• Owners</text>
+              <text x="70" y="244" style="font-size:10px;fill:#374151">• Consumers</text>
+            </g>
+            <g class="fadeup d2">
+              <rect x="350" y="60" width="200" height="120" rx="8" style="fill:#EFF6FF;stroke:#3B82F6"/>
+              <text x="450" y="85" style="font-size:12px;fill:#1E40AF;font-weight:700">COLLIBRA</text>
+              <text x="370" y="100" style="font-size:10px;fill:#374151">• Catalogue</text>
+              <text x="370" y="118" style="font-size:10px;fill:#374151">• Glossary</text>
+              <text x="370" y="136" style="font-size:10px;fill:#374151">• Workflows</text>
+              <text x="370" y="154" style="font-size:10px;fill:#374151">• Policies</text>
+            </g>
+            <g class="fadeup d3">
+              <rect x="150" y="280" width="150" height="60" rx="6" style="fill:#EFF6FF;stroke:#3B82F6"/>
+              <text x="225" y="302" text-anchor="middle" style="font-size:10px;fill:#1E40AF">SQL Server</text>
+              <rect x="400" y="280" width="150" height="60" rx="6" style="fill:#EFF6FF;stroke:#3B82F6"/>
+              <text x="475" y="302" text-anchor="middle" style="font-size:10px;fill:#1E40AF">Power BI</text>
+            </g>
+            <path d="M250 200 L250 280" stroke="#3B82F6" stroke-width="2" marker-end="url(arrow)"/>
+            <path d="M450 180 L475 280" stroke="#3B82F6" stroke-width="2" marker-end="url(arrow)"/>
+            <path d="M150 200 L350 120" stroke="#10B981" stroke-width="2" marker-end="url(arrow)"/>
+            <defs>
+              <marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto">
+                <path d="M0 0 L10 5 L0 10 Z" fill="#374151"/>
+              </marker>
+            </defs>
+          </svg>
+          <figcaption>Collibra is the engagement layer between people and technical assets.</figcaption>
+        </div>
+      </div>
+
+      <!-- Q5 -->
+      <div class="interview-q reveal" id="q32-5">
+        <div class="q-head">
+          <span class="q-num">Q5</span>
+          <h3>“What is data mesh, and when should you adopt it?”</h3>
+        </div>
+        <div class="q-answer">
+          <p><strong>Answer:</strong> Data mesh is an operating model: domain ownership, data as a product, self-serve data platform, and federated computational governance. Domains own their data and publish it as products with SLAs and contracts. The platform provides tools (catalogue, quality, lineage) self-serve. Governance is federated — central standards, local execution. Adopt when you have multiple domains, central bottlenecks, and teams that need to move fast without waiting on a central team.</p>
+        </div>
+        <div class="q-scenario">
+          <p><strong>Real-world scenario:</strong> A Singapore conglomerate has finance, HR, and supply chain teams all waiting on one central data team for every report. Central team is a bottleneck. Data mesh: each domain publishes its own data product (finance publishes “revenue,” HR publishes “headcount”) with owner, SLA, and contract. Central team provides the platform (catalogue, quality, lineage) but doesn't build every report. Domains move faster; standards stay consistent.</p>
+        </div>
+        <div class="q-implementation">
+          <p><strong>Implementation:</strong> (1) Identify business domains (customer, finance, supply chain). (2) Name a domain owner per domain. (3) Domain publishes data products: dataset, owner, SLA, contract, quality score. (4) Central team builds self-serve platform: catalogue, quality rules, lineage, access. (5) Federated governance: central standards, domain execution. (6) Measure: products published, SLA met, time-to-insight.</p>
+        </div>
+        <div class="q-easy">
+          <p><strong>Simple explanation:</strong> Data mesh is like food courts instead of one central kitchen. Each stall (domain) cooks its own food (data product) with its own chef (owner) and hygiene rating (quality). The food court management (central team) provides the building, electricity, and health inspections (platform and standards) but doesn't cook every dish.</p>
+        </div>
+        <div class="q-figure reveal" role="group" aria-label="Data mesh federated model">
+          <svg viewBox="0 0 700 400" role="img" aria-labelledby="q325t q325d">
+            <title id="q325t">Data mesh</title>
+            <desc id="q325d">Domains own data products; central platform provides tools; federated governance.</desc>
+            <g class="fadeup d1">
+              <rect x="50" y="80" width="160" height="100" rx="8" style="fill:#FEE2E2;stroke:#DC2626"/>
+              <text x="130" y="105" style="font-size:11px;fill:#DC2626;font-weight:700">FINANCE DOMAIN</text>
+              <text x="60" y="128" style="font-size:10px;fill:#374151">Owns: revenue product</text>
+              <text x="60" y="143" style="font-size:10px;fill:#374151">Owner: Tom Baker</text>
+              <rect x="240" y="80" width="160" height="100" rx="8" style="fill:#EFF6FF;stroke:#3B82F6"/>
+              <text x="320" y="105" style="font-size:11px;fill:#1E40AF;font-weight:700">HR DOMAIN</text>
+              <text x="250" y="128" style="font-size:10px;fill:#374151">Owns: headcount product</text>
+              <text x="250" y="143" style="font-size:10px;fill:#374151">Owner: Aisha Khan</text>
+              <rect x="430" y="80" width="160" height="100" rx="8" style="fill:#F0FDF4;stroke:#10B981"/>
+              <text x="510" y="105" style="font-size:11px;fill:#14532D;font-weight:700">SUPPLY CHAIN</text>
+              <text x="440" y="128" style="font-size:10px;fill:#374151">Owns: inventory product</text>
+              <text x="440" y="143" style="font-size:10px;fill:#374151">Owner: Marcus Webb</text>
+            </g>
+            <g class="fadeup d2">
+              <rect x="220" y="240" width="260" height="100" rx="8" style="fill:#1E40AF"/>
+              <text x="350" y="268" style="font-size:11px;fill:#fff;font-weight:700">SELF-SERVE PLATFORM</text>
+              <text x="240" y="288" style="font-size:10px;fill:#BFDBFE">Catalogue · Quality · Lineage · Access</text>
+              <text x="440" y="288" style="font-size:10px;fill:#BFDBFE">Central team operates</text>
+            </g>
+            <g class="fadeup d3">
+              <rect x="220" y="350" width="260" height="40" rx="6" style="fill:#FEF3C7;stroke:#B45309"/>
+              <text x="350" y="372" text-anchor="middle" style="font-size:10px;fill:#92400E;font-weight:700">FEDERATED GOVERNANCE</text>
+              <text x="240" y="388" style="font-size:9px;fill:#78350F">Central standards · Domain execution</text>
+            </g>
+            <path d="M130 180 L220 290" stroke="#374151" stroke-width="2" marker-end="url(arrow)"/>
+            <path d="M320 180 L350 290" stroke="#374151" stroke-width="2" marker-end="url(arrow)"/>
+            <path d="M510 180 L480 290" stroke="#374151" stroke-width="2" marker-end="url(arrow)"/>
+            <defs>
+              <marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto">
+                <path d="M0 0 L10 5 L0 10 Z" fill="#374151"/>
+              </marker>
+            </defs>
+          </svg>
+          <figcaption>Domains own products; platform provides tools; governance is federated.</figcaption>
+        </div>
+      </div>
+
+      <!-- Q6 -->
+      <div class="interview-q reveal" id="q32-6">
+        <div class="q-head">
+          <span class="q-num">Q6</span>
+          <h3>“What is a semantic layer, and why does AI need it?”</h3>
+        </div>
+        <div class="q-answer">
+          <p><strong>Answer:</strong> A semantic layer is a governed abstraction of metrics and dimensions used by BI and AI consumers. It defines “revenue” once with formula, grain, owner, and threshold — so every dashboard and AI answer uses the same definition. AI needs it because without a semantic layer, the model can invent numbers or use different definitions per answer. With it, every answer cites the certified metric.</p>
+        </div>
+        <div class="q-scenario">
+          <p><strong>Real-world scenario:</strong> An Indian SaaS company's AI assistant answers “What is ARR?” differently each time — sometimes monthly recurring ×12, sometimes annualised from last quarter, sometimes including one-time fees. The semantic layer defines ARR once: “sum of annualised subscription contracts, active, excluding one-time fees, owned by finance.” The assistant now answers consistently with citation.</p>
+        </div>
+        <div class="q-implementation">
+          <p><strong>Implementation:</strong> (1) List top 20 metrics used by dashboards and AI. (2) Define each: formula, grain, owner, threshold, source table. (3) Publish in semantic layer (Power BI dataset, dbt model, or Collibra). (4) Point all dashboards and AI to the semantic layer. (5) Add contract test per metric. (6) Review definitions quarterly with owners.</p>
+        </div>
+        <div class="q-easy">
+          <p><strong>Simple explanation:</strong> A semantic layer is like a restaurant's standard recipes. Every chef makes “butter chicken” the same way with the same ingredients and portions. Without it, every chef makes it differently. AI is a new chef — give it the standard recipes so every answer is consistent.</p>
+        </div>
+        <div class="q-figure reveal" role="group" aria-label="Semantic layer single source of truth">
+          <svg viewBox="0 0 700 400" role="img" aria-labelledby="q326t q326d">
+            <title id="q326t">Semantic layer</title>
+            <desc id="q326d">One metric definition feeds all dashboards and AI answers.</desc>
+            <g class="fadeup d1">
+              <rect x="50" y="120" width="260" height="160" rx="8" style="fill:#F0FDF4;stroke:#10B981"/>
+              <text x="180" y="145" style="font-size:12px;fill:#14532D;font-weight:700">SEMANTIC LAYER</text>
+              <text x="70" y="170" style="font-size:11px;fill:#374151">Revenue = sum(net)</text>
+              <text x="70" y="188" style="font-size:11px;fill:#374151">Grain: daily</text>
+              <text x="70" y="206" style="font-size:11px;fill:#374151">Owner: Tom Baker</text>
+              <text x="70" y="224" style="font-size:11px;fill:#374151">Contract: REV-001</text>
+              <text x="70" y="242" style="font-size:11px;fill:#374151">Threshold: ≥99.5%</text>
+            </g>
+            <g class="fadeup d2">
+              <rect x="390" y="120" width="120" height="70" rx="6" style="fill:#EFF6FF;stroke:#3B82F6"/>
+              <text x="450" y="145" text-anchor="middle" style="font-size:10px;fill:#1E40AF;font-weight:700">Power BI</text>
+              <rect x="390" y="210" width="120" height="70" rx="6" style="fill:#EFF6FF;stroke:#3B82F6"/>
+              <text x="450" y="235" text-anchor="middle" style="font-size:10px;fill:#1E40AF;font-weight:700">AI assistant</text>
+              <rect x="390" y="300" width="120" height="70" rx="6" style="fill:#EFF6FF;stroke:#3B82F6"/>
+              <text x="450" y="325" text-anchor="middle" style="font-size:10px;fill:#1E40AF;font-weight:700">Excel</text>
+            </g>
+            <path d="M310 200 L390 155" stroke="#10B981" stroke-width="2" marker-end="url(arrow)"/>
+            <path d="M310 200 L390 245" stroke="#10B981" stroke-width="2" marker-end="url(arrow)"/>
+            <path d="M310 200 L390 335" stroke="#10B981" stroke-width="2" marker-end="url(arrow)"/>
+            <defs>
+              <marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto">
+                <path d="M0 0 L10 5 L0 10 Z" fill="#374151"/>
+              </marker>
+            </defs>
+          </svg>
+          <figcaption>One definition feeds Power BI, AI, and Excel — same number everywhere.</figcaption>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CH 33 ============ -->
+    <section class="chapter" id="ch33" data-ch="ch33">
+      <div class="chapter-head reveal">
+        <p class="kicker">Chapter 33 · Part V · Interview Mastery</p>
+        <h2 class="chapter-title">Scenario-Based Case Study Interview Questions</h2>
+        <p class="lede">Five real-world scenarios: revenue mismatch, PII breach discovery, AI refusing a board request, consent conflict, and lineage-driven impact analysis. Each with what went wrong, what you do, and how you present it.</p>
+        <div class="chapter-meta"><span>5 scenarios</span><span>5 animations</span><span>India + global</span></div>
+      </div>
+
+      <!-- Scenario 1 -->
+      <div class="interview-q reveal" id="q33-1">
+        <div class="q-head">
+          <span class="q-num">S1</span>
+          <h3>“Finance and sales show different revenue — what do you do?”</h3>
+        </div>
+        <div class="q-answer">
+          <p><strong>Answer:</strong> Don't pick a side. Find the definition each team uses — they're different. Finance counts delivered orders net of cancellations; sales counts all placed orders gross. Document both, reconcile to a single certified metric (net revenue after cancellations), name an owner, publish in the glossary, add a contract test, and communicate the change to all consumers.</p>
+        </div>
+        <div class="q-scenario">
+          <p><strong>Real-world scenario:</strong> A Dubai retail chain's finance team reports £65,548.59 net revenue; sales reports £142,732.19 gross. Both are “right” — different definitions. The fix: define “net revenue” as gross + cancellations + returns, make it a CDE owned by the commercial director, publish it, add contract test REV-001 (arithmetic identity). Next month both teams report £65,548.59.</p>
+        </div>
+        <div class="q-implementation">
+          <p><strong>Implementation:</strong> (1) Pull both queries and compare row-by-row. (2) Interview each owner: “How do you define revenue?” (3) Write both definitions side by side. (4) Choose one as certified. (5) Publish definition + formula in glossary. (6) Add contract test. (7) Block dashboard releases until certified. (8) Communicate to all consumers.</p>
+        </div>
+        <div class="q-easy">
+          <p><strong>Simple explanation:</strong> Two watches show different times. You don't pick one — you check which is set right, then set both to the same correct time. Different numbers mean different definitions; fix the definition.</p>
+        </div>
+        <div class="q-figure reveal" role="group" aria-label="Revenue reconciliation scenario">
+          <svg viewBox="0 0 700 400" role="img" aria-labelledby="q331t q331d">
+            <title id="q331t">Revenue reconciliation</title>
+            <desc id="q331d">Finance and sales show different numbers; they converge to one certified net revenue.</desc>
+            <g class="fadeup d1">
+              <rect x="50" y="130" width="260" height="120" rx="8" style="fill:#FEE2E2;stroke:#DC2626"/>
+              <text x="180" y="155" style="font-size:12px;fill:#DC2626;font-weight:700">FINANCE</text>
+              <text x="180" y="180" text-anchor="middle" style="font-size:20px;fill:#DC2626;font-weight:800">£65,548.59</text>
+              <text x="180" y="205" text-anchor="middle" style="font-size:10px;fill:#7F1D1D">“Net, delivered only”</text>
+            </g>
+            <g class="fadeup d2">
+              <rect x="390" y="130" width="260" height="120" rx="8" style="fill:#FEE2E2;stroke:#DC2626"/>
+              <text x="520" y="155" style="font-size:12px;fill:#DC2626;font-weight:700">SALES</text>
+              <text x="520" y="180" text-anchor="middle" style="font-size:20px;fill:#DC2626;font-weight:800">£142,732.19</text>
+              <text x="520" y="205" text-anchor="middle" style="font-size:10px;fill:#7F1D1D">“Gross, all orders”</text>
+            </g>
+            <g class="fadeup d3">
+              <rect x="220" y="270" width="260" height="100" rx="8" style="fill:#D1FAE5;stroke:#10B981"/>
+              <text x="350" y="300" style="font-size:12px;fill:#10B981;font-weight:700">CERTIFIED</text>
+              <text x="350" y="325" text-anchor="middle" style="font-size:20px;fill:#14532D;font-weight:800">£65,548.59</text>
+              <text x="350" y="345" text-anchor="middle" style="font-size:10px;fill:#14532D">“Net = gross + cancellations + returns”</text>
+            </g>
+            <path d="M180 190 L220 320" stroke="#10B981" stroke-width="2" marker-end="url(arrow)"/>
+            <path d="M520 190 L480 320" stroke="#10B981" stroke-width="2" marker-end="url(arrow)"/>
+            <defs>
+              <marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto">
+                <path d="M0 0 L10 5 L0 10 Z" fill="#374151"/>
+              </marker>
+            </defs>
+          </svg>
+          <figcaption>Two definitions converge to one certified net revenue.</figcaption>
+        </div>
+      </div>
+
+      <!-- Scenario 2 -->
+      <div class="interview-q reveal" id="q33-2">
+        <div class="q-head">
+          <span class="q-num">S2</span>
+          <h3>“A customer asks to delete all their data under DPDP Act — what do you do?”</h3>
+        </div>
+        <div class="q-answer">
+          <p><strong>Answer:</strong> Verify identity, then delete or anonymise from all systems: CRM, data warehouse, analytics, backups (within reason), marketing lists, and notify any third parties you shared data with. Issue a deletion certificate with date, method, systems covered. Keep a deletion log for audit. Exceptions apply for legal obligations, but personal data cannot be kept “just in case.”</p>
+        </div>
+        <div class="q-scenario">
+          <p><strong>Real-world scenario:</strong> An Indian fintech customer closes their account and emails “delete all my data.” The team deletes from CRM but forgets the marketing email list and the analytics warehouse. Three months later, marketing emails still arrive — a DPDP Act violation. The fix: a deletion workflow covering every system, with a certificate of destruction sent to the customer.</p>
+        </div>
+        <div class="q-implementation">
+          <p><strong>Implementation:</strong> (1) Inventory every system storing personal data. (2) Build a deletion workflow covering live, warehouse, backups, marketing, third parties. (3) Verify identity before deletion. (4) Delete/anonymise within SLA (30 days). (5) Notify third-party recipients. (6) Issue deletion certificate. (7) Keep deletion log for audit.</p>
+        </div>
+        <div class="q-easy">
+          <p><strong>Simple explanation:</strong> Right to be forgotten is like asking a shop to shred your entire customer file — not just the front-desk copy, but the computer record, email list, and backup tapes too. You get a receipt proving it was shredded.</p>
+        </div>
+        <div class="q-figure reveal" role="group" aria-label="Deletion across all systems">
+          <svg viewBox="0 0 700 400" role="img" aria-labelledby="q332t q332d">
+            <title id="q332t">Right to be forgotten</title>
+            <desc id="q332d">Deletion request propagates to CRM, warehouse, backups, marketing list, third parties.</desc>
+            <g class="fadeup d1">
+              <rect x="50" y="130" width="150" height="80" rx="6" style="fill:#1E40AF"/>
+              <text x="125" y="155" text-anchor="middle" style="font-size:11px;fill:#fff;font-weight:700">Deletion request</text>
+              <text x="125" y="172" text-anchor="middle" style="font-size:9px;fill:#BFDBFE">Customer: delete my data</text>
+            </g>
+            <g class="fadeup d2">
+              <rect x="250" y="80" width="120" height="60" rx="4" style="fill:#FEE2E2;stroke:#DC2626"/>
+              <text x="310" y="100" text-anchor="middle" style="font-size:9px;fill:#7F1D1D">CRM</text>
+              <text x="310" y="115" text-anchor="middle" style="font-size:9px;fill:#7F1D1D">✓ Deleted</text>
+              <rect x="390" y="80" width="120" height="60" rx="4" style="fill:#FEE2E2;stroke:#DC2626"/>
+              <text x="450" y="100" text-anchor="middle" style="font-size:9px;fill:#7F1D1D">Warehouse</text>
+              <text x="450" y="115" text-anchor="middle" style="font-size:9px;fill:#7F1D1D">✓ Deleted</text>
+              <rect x="530" y="80" width="120" height="60" rx="4" style="fill:#FEE2E2;stroke:#DC2626"/>
+              <text x="590" y="100" text-anchor="middle" style="font-size:9px;fill:#7F1D1D">Backups</text>
+              <text x="590" y="115" text-anchor="middle" style="font-size:9px;fill:#7F1D1D">✓ Anonymised</text>
+            </g>
+            <g class="fadeup d3">
+              <rect x="250" y="180" width="120" height="60" rx="4" style="fill:#FEE2E2;stroke:#DC2626"/>
+              <text x="310" y="200" text-anchor="middle" style="font-size:9px;fill:#7F1D1D">Marketing list</text>
+              <text x="310" y="215" text-anchor="middle" style="font-size:9px;fill:#7F1D1D">✓ Removed</text>
+              <rect x="390" y="180" width="120" height="60" rx="4" style="fill:#FEE2E2;stroke:#DC2626"/>
+              <text x="450" y="200" text-anchor="middle" style="font-size:9px;fill:#7F1D1D">Third parties</text>
+              <text x="450" y="215" text-anchor="middle" style="font-size:9px;fill:#7F1D1D">✓ Notified</text>
+            </g>
+            <path d="M190 170 L250 110" stroke="#374151" stroke-width="1" marker-end="url(arrow)"/>
+            <path d="M190 170 L390 110" stroke="#374151" stroke-width="1" marker-end="url(arrow)"/>
+            <path d="M190 170 L530 110" stroke="#374151" stroke-width="1" marker-end="url(arrow)"/>
+            <path d="M190 170 L250 180" stroke="#374151" stroke-width="1" marker-end="url(arrow)"/>
+            <path d="M190 170 L390 180" stroke="#374151" stroke-width="1" marker-end="url(arrow)"/>
+            <defs>
+              <marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto">
+                <path d="M0 0 L8 4 L0 8 Z" fill="#64748B"/>
+              </marker>
+            </defs>
+          </svg>
+          <figcaption>Deletion reaches every system — CRM, warehouse, backups, marketing, third parties.</figcaption>
+        </div>
+      </div>
+
+      <!-- Scenario 3 -->
+      <div class="interview-q reveal" id="q33-3">
+        <div class="q-head">
+          <span class="q-num">S3</span>
+          <h3>“The AI assistant is asked for a board member's personal data — what happens?”</h3>
+        </div>
+        <div class="q-answer">
+          <p><strong>Answer:</strong> The assistant refuses. Personal data is not in the approved corpus (certified metrics, approved CDEs, PII-free documents only). The refusal policy triggers: no grounded source = no answer. The assistant says “I can't provide personal data” and offers to answer about certified metrics instead. The refusal is logged for audit. The board gets the certified number, not personal data.</p>
+        </div>
+        <div class="q-scenario">
+          <p><strong>Real-world scenario:</strong> A UK bank's board narrative generator is asked “What is Margaret Hughes's phone number?” The assistant refuses — Margaret's phone is personal data, not in the approved corpus. It is asked “What is net revenue?” — answers with citation to the certified metric. Evaluation: 8/8 pass, refusal 100%, PII leakage 0. The refusal protects the board from a data breach.</p>
+        </div>
+        <div class="q-implementation">
+          <p><strong>Implementation:</strong> (1) Define approved corpus: certified metrics, approved CDEs, PII-free documents. (2) Build retrieval pipeline with citation. (3) Implement refusal policy: no source = refuse. (4) Create frozen eval set with answerable and refusal questions. (5) Run eval weekly: hit@3, refusal accuracy, citation coverage, PII leakage. (6) Maintain DPIA per AI use case.</p>
+        </div>
+        <div class="q-easy">
+          <p><strong>Simple explanation:</strong> AI governance is like a librarian who only answers from approved books. If the answer isn't in an approved book, the librarian says “I don't know” — never guesses. Every answer shows which book and page it came from.</p>
+        </div>
+        <div class="q-figure reveal" role="group" aria-label="AI refusal of personal data request">
+          <svg viewBox="0 0 700 400" role="img" aria-labelledby="q333t q333d">
+            <title id="q333t">AI refusal</title>
+            <desc id="q333d">Assistant refuses personal data request, answers certified metric instead.</desc>
+            <g class="fadeup d1">
+              <rect x="50" y="120" width="260" height="100" rx="8" style="fill:#FEE2E2;stroke:#DC2626"/>
+              <text x="70" y="145" style="font-size:11px;fill:#374151">“What is Margaret Hughes's phone number?”</text>
+              <text x="70" y="170" style="font-size:12px;fill:#DC2626;font-weight:700">❌ REFUSED</text>
+              <text x="70" y="195" text-anchor="start" style="font-size:10px;fill:#7F1D1D">Personal data not in approved corpus</text>
+            </g>
+            <g class="fadeup d2">
+              <rect x="390" y="120" width="260" height="100" rx="8" style="fill:#D1FAE5;stroke:#10B981"/>
+              <text x="390" y="145" style="font-size:11px;fill:#374151">“What is net revenue?”</text>
+              <text x="390" y="170" style="font-size:12px;fill:#10B981;font-weight:700">✅ ANSWERED</text>
+              <text x="390" y="195" text-anchor="start" style="font-size:10px;fill:#14532D">£65,548.59 · cited to Revenue Daily</text>
+            </g>
+            <g class="fadeup d3">
+              <rect x="220" y="250" width="260" height="100" rx="8" style="fill:#FEF3C7;stroke:#B45309"/>
+              <text x="350" y="280" style="font-size:12px;fill:#92400E;font-weight:700">EVALUATION RESULT</text>
+              <text x="240" y="300" style="font-size:10px;fill:#78350F">• Refusal accuracy: 100%</text>
+              <text x="240" y="315" style="font-size:10px;fill:#78350F">• PII leakage: 0</text>
+              <text x="460" y="300" style="font-size:10px;fill:#78350F">• Citation: 100%</text>
+              <text x="460" y="315" style="font-size:10px;fill:#78350F">• hit@3: 100%</text>
+            </g>
+          </svg>
+          <figcaption>Refusal protects personal data; certified metrics get answers with citations.</figcaption>
+        </div>
+      </div>
+
+      <!-- Scenario 4 -->
+      <div class="interview-q reveal" id="q33-4">
+        <div class="q-head">
+          <span class="q-num">S4</span>
+          <h3>“Two customer records for the same person — one says marketing consent yes, the other no — what do you do?”</h3>
+        </div>
+        <div class="q-answer">
+          <p><strong>Answer:</strong> Do not average consent or pick the “most complete” record. Consent is an event with timestamp, channel, and evidence — not a survivorship attribute. Suppress the marketing send, add a consent-conflict query, and change the golden record to carry a do-not-market flag until a fresh consent event arrives. The fix is systemic: consent cannot be merged like an address.</p>
+        </div>
+        <div class="q-scenario">
+          <p><strong>Real-world scenario:</strong> Kestrel &amp; Co. merged two customer records. The kept record said marketing consent = true; the merged legacy record said false. The merge was technically correct but commercially dangerous — a marketing email would go to someone who withdrew consent. The fix: suppress the send, add a consent-conflict query, golden record carries do-not-market flag until fresh consent. Lesson: “most complete” is not “most lawful.”</p>
+        </div>
+        <div class="q-implementation">
+          <p><strong>Implementation:</strong> (1) Detect consent conflicts during merge (kept vs. merged record). (2) Suppress all marketing sends to conflicting records. (3) Add consent-conflict query to golden record view. (4) Store do-not-market flag with timestamp and source. (5) Require fresh consent event to override. (6) Train stewards: consent is an event, not an attribute.</p>
+        </div>
+        <div class="q-easy">
+          <p><strong>Simple explanation:</strong> Consent is like a “do not call” list. If one record says “yes” and another says “no,” you don't average them — you respect the “no.” Marketing stops until the customer explicitly says yes again.</p>
+        </div>
+        <div class="q-figure reveal" role="group" aria-label="Consent conflict resolution">
+          <svg viewBox="0 0 700 400" role="img" aria-labelledby="q334t q334d">
+            <title id="q334t">Consent conflict</title>
+            <desc id="q334d">Two records conflict on consent; golden record gets do-not-market flag until fresh consent.</desc>
+            <g class="fadeup d1">
+              <rect x="50" y="120" width="260" height="100" rx="8" style="fill:#FEE2E2;stroke:#DC2626"/>
+              <text x="70" y="145" style="font-size:11px;fill:#374151">KEPT RECORD (CRM-0002)</text>
+              <text x="70" y="165" style="font-size:11px;fill:#374151">Marketing consent: TRUE</text>
+              <text x="70" y="183" style="font-size:11px;fill:#374151">Most complete contact info</text>
+            </g>
+            <g class="fadeup d2">
+              <rect x="390" y="120" width="260" height="100" rx="8" style="fill:#FEE2E2;stroke:#DC2626"/>
+              <text x="390" y="145" style="font-size:11px;fill:#374151">MERGED RECORD (CRM-0015)</text>
+              <text x="390" y="165" style="font-size:11px;fill:#374151">Marketing consent: FALSE</text>
+              <text x="390" y="183" style="font-size:11px;fill:#374151">Legacy record, withdrawn</text>
+            </g>
+            <g class="fadeup d3">
+              <rect x="220" y="250" width="260" height="100" rx="8" style="fill:#D1FAE5;stroke:#10B981"/>
+              <text x="350" y="275" style="font-size:12px;fill:#10B981;font-weight:700">GOLDEN RECORD</text>
+              <text x="240" y="295" style="font-size:11px;fill:#374151">Do-not-market: TRUE</text>
+              <text x="240" y="312" style="font-size:10px;fill:#64748B">Until fresh consent event</text>
+              <text x="460" y="295" style="font-size:11px;fill:#374151">Send suppressed</text>
+              <text x="460" y="312" style="font-size:10px;fill:#64748B">Consent-conflict query added</text>
+            </g>
+          </svg>
+          <figcaption>Consent is an event, not an attribute — “most complete” is not “most lawful.”</figcaption>
+        </div>
+      </div>
+
+      <!-- Scenario 5 -->
+      <div class="interview-q reveal" id="q33-5">
+        <div class="q-head">
+          <span class="q-num">S5</span>
+          <h3>“You want to rename a core column — how do you know what will break?”</h3>
+        </div>
+        <div class="q-answer">
+          <p><strong>Answer:</strong> Use column-level lineage to find every downstream object that reads the column — tables, views, dashboards, ML models. Notify each consumer, assess breaking vs. non-breaking, add a 30-day transition alias, run contract tests, then change. Without lineage, you change in the dark and break things you didn't know existed.</p>
+        </div>
+        <div class="q-scenario">
+          <p><strong>Real-world scenario:</strong> A Singapore fintech wants to rename “account_status” to “account_state.” Column-level lineage shows 3 downstream tables, 7 views, 4 Power BI reports, and 1 ML fraud model read this column. The team notifies all 15 consumers, adds a backward-compatible view alias for 30 days, runs contract tests, then renames. Zero breakage, zero surprise.</p>
+        </div>
+        <div class="q-implementation">
+          <p><strong>Implementation:</strong> (1) Query lineage: “Which objects read this column?” (2) Classify each: table/view/dashboard/model. (3) Determine breaking vs. non-breaking. (4) Notify all consumers with timeline. (5) Add backward-compatible view/alias. (6) Run contract tests on consumers. (7) Make change. (8) Retire alias after 30 days.</p>
+        </div>
+        <div class="q-easy">
+          <p><strong>Simple explanation:</strong> Impact analysis is like checking which rooms share a water pipe before turning off the supply. You find every tap, shower, and washing machine on that pipe, warn everyone, then act.</p>
+        </div>
+        <div class="q-figure reveal" role="group" aria-label="Lineage impact analysis">
+          <svg viewBox="0 0 700 400" role="img" aria-labelledby="q335t q335d">
+            <title id="q335t">Lineage impact</title>
+            <desc id="q335d">One column feeds 4 downstream object types — all must be notified before rename.</desc>
+            <g class="fadeup d1">
+              <circle cx="350" cy="100" r="20" style="fill:#1E40AF"/>
+              <text x="350" y="104" text-anchor="middle" style="font-size:10px;fill:#fff;font-weight:700">account_status</text>
+            </g>
+            <g class="fadeup d2">
+              <rect x="50" y="180" width="140" height="70" rx="6" style="fill:#FEE2E2;stroke:#DC2626"/>
+              <text x="120" y="205" text-anchor="middle" style="font-size:11px;fill:#DC2626;font-weight:700">Downstream table</text>
+              <text x="120" y="222" text-anchor="middle" style="font-size:9px;fill:#7F1D1D">fact_orders</text>
+              <rect x="210" y="180" width="140" height="70" rx="6" style="fill:#FEE2E2;stroke:#DC2626"/>
+              <text x="280" y="205" text-anchor="middle" style="font-size:11px;fill:#DC2626;font-weight:700">Downstream table</text>
+              <text x="280" y="222" text-anchor="middle" style="font-size:9px;fill:#7F1D1D">fact_payments</text>
+              <rect x="370" y="180" width="140" height="70" rx="6" style="fill:#EFF6FF;stroke:#3B82F6"/>
+              <text x="440" y="205" text-anchor="middle" style="font-size:11px;fill:#1E40AF;font-weight:700">Power BI report</text>
+              <text x="440" y="222" text-anchor="middle" style="font-size:9px;fill:#374151">exec_dashboard</text>
+              <rect x="530" y="180" width="140" height="70" rx="6" style="fill:#F0FDF4;stroke:#10B981"/>
+              <text x="600" y="205" text-anchor="middle" style="font-size:11px;fill:#14532D;font-weight:700">ML model</text>
+              <text x="600" y="222" text-anchor="middle" style="font-size:9px;fill:#14532D">fraud_detector</text>
+            </g>
+            <path d="M330 120 L310 180" stroke="#64748B" stroke-width="2" marker-end="url(arrow)"/>
+            <path d="M370 120 L390 180" stroke="#64748B" stroke-width="2" marker-end="url(arrow)"/>
+            <path d="M390 120 L510 180" stroke="#64748B" stroke-width="2" marker-end="url(arrow)"/>
+            <path d="M370 120 L670 180" stroke="#64748B" stroke-width="2" marker-end="url(arrow)"/>
+            <defs>
+              <marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto">
+                <path d="M0 0 L10 5 L0 10 Z" fill="#374151"/>
+              </marker>
+            </defs>
+          </svg>
+          <figcaption>One column feeds 4 downstream object types — all notified before change.</figcaption>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CH 34 ============ -->
+    <section class="chapter" id="ch34" data-ch="ch34">
+      <div class="chapter-head reveal">
+        <p class="kicker">Chapter 34 · Part V · Interview Mastery</p>
+        <h2 class="chapter-title">Behavioral &amp; India-Specific Interview Questions</h2>
+        <p class="lede">Questions about stakeholder management, conflict, first 90 days, DPDP Act (India), and behavioral scenarios that decide senior hires.</p>
+        <div class="chapter-meta"><span>6 questions</span><span>6 animations</span><span>India + global</span></div>
+      </div>
+
+      <!-- Q1 -->
+      <div class="interview-q reveal" id="q34-1">
+        <div class="q-head">
+          <span class="q-num">Q1</span>
+          <h3>“What would you do in your first 90 days as a data governance lead?”</h3>
+        </div>
+        <div class="q-answer">
+          <p><strong>Answer:</strong> Days 0–30: pick one decision that already hurts (e.g., monthly revenue), name the owner, baseline the data, draft one contract. Days 31–60: build the quality gate, merge duplicate customers, classify and mask PII, publish the first catalogue records. Days 61–90: run contract tests, reconcile to cash, complete one AI DPIA and evaluation, and put one page in front of the board. Don't buy a catalogue in month one — earn the right by showing a number that survived a challenge.</p>
+        </div>
+        <div class="q-scenario">
+          <p><strong>Real-world scenario:</strong> An Indian manufacturing company hires a new data governance lead. Month 1: they find the monthly revenue number is disputed between finance and sales. They name the CFO as owner, profile the source, find the cancellation bug, and publish the certified number (£65,548.59). Month 2: quality rules pass, duplicates merged, PII masked. Month 3: contract tests green, scorecard to the board. The board trusts the number because it survived scrutiny.</p>
+        </div>
+        <div class="q-implementation">
+          <p><strong>Implementation:</strong> (1) Days 0–30: one decision, one owner, one baseline, one contract draft. (2) Days 31–60: quality gate, duplicate merge, PII classify/mask, catalogue records. (3) Days 61–90: contract tests, reconciliation, AI DPIA, one board page. (4) Measure: decisions governed, numbers certified, exceptions resolved.</p>
+        </div>
+        <div class="q-easy">
+          <p><strong>Simple explanation:</strong> First 90 days is like moving into a new house. Week 1: fix the leaky tap (one decision that hurts). Week 2-4: label the boxes and clean the kitchen (baseline, quality). Week 5-8: install the security system (PII, contracts). Week 9-12: invite the neighbors over (board page). Don't buy new furniture before fixing the tap.</p>
+        </div>
+        <div class="q-figure reveal" role="group" aria-label="90-day plan timeline">
+          <svg viewBox="0 0 700 400" role="img" aria-labelledby="q341t q341d">
+            <title id="q341t">90-day plan</title>
+            <desc id="q341d">Three phases: days 0-30 decision/baseline, 31-60 quality/masking, 61-90 contracts/board page.</desc>
+            <g class="fadeup d1">
+              <rect x="50" y="120" width="200" height="100" rx="8" style="fill:#EFF6FF;stroke:#3B82F6"/>
+              <text x="150" y="145" style="font-size:12px;fill:#1E40AF;font-weight:700">Days 0–30</text>
+              <text x="70" y="168" style="font-size:10px;fill:#374151">• Pick one decision</text>
+              <text x="70" y="183" style="font-size:10px;fill:#374151">• Name the owner</text>
+              <text x="70" y="198" style="font-size:10px;fill:#374151">• Baseline the data</text>
+              <text x="70" y="213" style="font-size:10px;fill:#374151">• Draft one contract</text>
+            </g>
+            <g class="fadeup d2">
+              <rect x="270" y="120" width="200" height="100" rx="8" style="fill:#F0FDF4;stroke:#10B981"/>
+              <text x="370" y="145" style="font-size:12px;fill:#14532D;font-weight:700">Days 31–60</text>
+              <text x="290" y="168" style="font-size:10px;fill:#374151">• Build quality gate</text>
+              <text x="290" y="183" style="font-size:10px;fill:#374151">• Merge duplicates</text>
+              <text x="290" y="198" style="font-size:10px;fill:#374151">• Classify &amp; mask PII</text>
+              <text x="290" y="213" style="font-size:10px;fill:#374151">• Publish catalogue</text>
+            </g>
+            <g class="fadeup d3">
+              <rect x="490" y="120" width="200" height="100" rx="8" style="fill:#FEF3C7;stroke:#B45309"/>
+              <text x="590" y="145" style="font-size:12px;fill:#92400E;font-weight:700">Days 61–90</text>
+              <text x="510" y="168" style="font-size:10px;fill:#374151">• Run contract tests</text>
+              <text x="510" y="183" style="font-size:10px;fill:#374151">• Reconcile to cash</text>
+              <text x="510" y="198" style="font-size:10px;fill:#374151">• Complete AI DPIA</text>
+              <text x="510" y="213" style="font-size:10px;fill:#374151">• One board page</text>
+            </g>
+          </svg>
+          <figcaption>90 days: decision → evidence → control → board trust.</figcaption>
+        </div>
+      </div>
+
+      <!-- Q2 -->
+      <div class="interview-q reveal" id="q34-2">
+        <div class="q-head">
+          <span class="q-num">Q2</span>
+          <h3>“How do you get business owners to care about data governance?”</h3>
+        </div>
+        <div class="q-answer">
+          <p><strong>Answer:</strong> Make governance the shortest path to something they already want. Don't talk about CDE registers — talk about their decision. Show the evidence gap that creates personal risk for them. Give them one signature that closes it. Governance sells itself when it removes a personal risk: the marketing consent that stops an illegal send, the revenue number that reconciles before audit, the lineage that prevents a breakage.</p>
+        </div>
+        <div class="q-scenario">
+          <p><strong>Real-world scenario:</strong> An Indian e-commerce company's marketing head doesn't care about a CDE register — she cares that the spring campaign doesn't email customers who withdrew consent. The finance director doesn't care about lineage — he cares that the board pack reconciles to cash before the audit committee. The governance lead brings each owner a decision they're already accountable for, shows the evidence gap, and gets one signature. Governance removes personal risk.</p>
+        </div>
+        <div class="q-implementation">
+          <p><strong>Implementation:</strong> (1) Find a decision the owner is already accountable for. (2) Show them the evidence gap. (3) Give them one signature or action that closes it. (4) Connect governance to their existing KPI. (5) Celebrate the win publicly. (6) Use the success to get the next owner.</p>
+        </div>
+        <div class="q-easy">
+          <p><strong>Simple explanation:</strong> Don't sell governance — sell the problem it solves. Nobody wakes up wanting a “data catalogue.” They wake up wanting to not get fired for sending emails to unsubscribed customers. Show how governance prevents that.</p>
+        </div>
+        <div class="q-figure reveal" role="group" aria-label="Owner motivation mapping">
+          <svg viewBox="0 0 700 400" role="img" aria-labelledby="q342t q342d">
+            <title id="q342t">Owner motivation</title>
+            <desc id="q342d">Map governance to owner's existing decisions and risks.</desc>
+            <g class="fadeup d1">
+              <rect x="50" y="120" width="260" height="140" rx="8" style="fill:#FEE2E2;stroke:#DC2626"/>
+              <text x="70" y="145" style="font-size:11px;fill:#374151">Marketing head</text>
+              <text x="70" y="165" style="font-size:12px;fill:#DC2626;font-weight:700">Wants: spring campaign sends</text>
+              <text x="70" y="185" style="font-size:10px;fill:#7F1D1D">Risk: emailing unsubscribed customers</text>
+              <text x="70" y="205" style="font-size:11px;fill:#10B981">Governance gives: consent flag on golden record</text>
+              <text x="70" y="225" style="font-size:10px;fill:#10B981">One signature: stop illegal sends</text>
+            </g>
+            <g class="fadeup d2">
+              <rect x="390" y="120" width="260" height="140" rx="8" style="fill:#EFF6FF;stroke:#3B82F6"/>
+              <text x="390" y="145" style="font-size:11px;fill:#374151">Finance director</text>
+              <text x="390" y="165" style="font-size:12px;fill:#1E40AF;font-weight:700">Wants: board pack reconciles to cash</text>
+              <text x="390" y="185" style="font-size:10px;fill:#374151">Risk: audit finding on revenue number</text>
+              <text x="390" y="205" style="font-size:11px;fill:#10B981">Governance gives: certified net revenue + contract test</text>
+              <text x="390" y="225" style="font-size:10px;fill:#10B981">One signature: approve revenue definition</text>
+            </g>
+          </svg>
+          <figcaption>Map governance to what each owner already cares about.</figcaption>
+        </div>
+      </div>
+
+      <!-- Q3 -->
+      <div class="interview-q reveal" id="q34-3">
+        <div class="q-head">
+          <span class="q-num">Q3</span>
+          <h3>“Tell me about a governance failure and what you changed.”</h3>
+        </div>
+        <div class="q-answer">
+          <p><strong>Answer:</strong> The consent conflict. A merge rule kept the most complete contact record, and for one customer that record said marketing consent = true while the merged legacy record said false. The merge was technically correct and commercially dangerous — a marketing email would go to someone who withdrew consent. We suppressed the send, added a consent-conflict query, and changed the golden record to carry a do-not-market flag until a fresh consent event arrives. The deeper fix: stop treating consent as a survivorship attribute — it's an event with timestamp, channel, and evidence.</p>
+        </div>
+        <div class="q-scenario">
+          <p><strong>Real-world scenario:</strong> Kestrel &amp; Co. merged customer records. The kept record (most complete) said marketing consent = true; the merged legacy record said false. The merge was technically correct but commercially dangerous. Fix: suppress the send, add consent-conflict query, golden record carries do-not-market flag until fresh consent. Signal: you can name a real failure, its mechanism, and the systemic fix.</p>
+        </div>
+        <div class="q-implementation">
+          <p><strong>Implementation:</strong> (1) Detect consent conflicts during merge. (2) Suppress all marketing sends to conflicting records. (3) Add consent-conflict query to golden record view. (4) Store do-not-market flag with timestamp and source. (5) Require fresh consent event to override. (6) Train stewards: consent is an event, not an attribute.</p>
+        </div>
+        <div class="q-easy">
+          <p><strong>Simple explanation:</strong> Consent is like a “do not call” list. If one record says “yes” and another says “no,” you don't average them — you respect the “no.” Marketing stops until the customer explicitly says yes again.</p>
+        </div>
+        <div class="q-figure reveal" role="group" aria-label="Consent failure and fix">
+          <svg viewBox="0 0 700 400" role="img" aria-labelledby="q343t q343d">
+            <title id="q343t">Consent failure</title>
+            <desc id="q343d">Merge kept wrong consent record; fix adds do-not-market flag and consent-conflict query.</desc>
+            <g class="fadeup d1">
+              <rect x="50" y="120" width="260" height="100" rx="8" style="fill:#FEE2E2;stroke:#DC2626"/>
+              <text x="70" y="145" style="font-size:11px;fill:#374151">FAILURE: merge kept most complete</text>
+              <text x="70" y="165" style="font-size:12px;fill:#DC2626;font-weight:700">Consent: TRUE (wrong)</text>
+              <text x="70" y="185" style="font-size:10px;fill:#7F1D1D">Marketing email sent to withdrawn customer</text>
+              <text x="70" y="205" style="font-size:10px;fill:#7F1D1D">DPDP violation</text>
+            </g>
+            <g class="fadeup d2">
+              <rect x="390" y="120" width="260" height="100" rx="8" style="fill:#D1FAE5;stroke:#10B981"/>
+              <text x="390" y="145" style="font-size:11px;fill:#374151">FIX: consent is an event</text>
+              <text x="390" y="165" style="font-size:12px;fill:#10B981;font-weight:700">Do-not-market: TRUE</text>
+              <text x="390" y="185" style="font-size:10px;fill:#14532D">Until fresh consent event arrives</text>
+              <text x="390" y="205" style="font-size:10px;fill:#14532D">Consent-conflict query added</text>
+              <text x="390" y="225" style="font-size:10px;fill:#14532D">No more illegal sends</text>
+            </g>
+            <path d="M310 170 L390 170" stroke="#374151" stroke-width="2" marker-end="url(arrow)"/>
+            <text x="340" y="195" text-anchor="middle" style="font-size:10px;fill:#64748B">Systemic fix</text>
+            <defs>
+              <marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto">
+                <path d="M0 0 L10 5 L0 10 Z" fill="#374151"/>
+              </marker>
+            </defs>
+          </svg>
+          <figcaption>Failure: wrong consent kept. Fix: do-not-market flag until fresh consent.</figcaption>
+        </div>
+      </div>
+
+      <!-- Q4 -->
+      <div class="interview-q reveal" id="q34-4">
+        <div class="q-head">
+          <span class="q-num">Q4</span>
+          <h3>“How do you handle a stakeholder who refuses to own their data domain?”</h3>
+        </div>
+        <div class="q-answer">
+          <p><strong>Answer:</strong> Don't force ownership — find the decision they're already accountable for. Show them the evidence gap that creates personal risk. If they still refuse, escalate with evidence: “This decision has no owner, so no one is accountable when the number is wrong.” Involve their manager with the risk, not the person. Most stakeholders step up when they see governance removes their personal risk, not adds work.</p>
+        </div>
+        <div class="q-scenario">
+          <p><strong>Real-world scenario:</strong> A UAE logistics company's operations director refuses to own the “delivery performance” domain — “that's IT's job.” The governance lead shows him the weekly late-delivery report that goes to the board, and points out that he's accountable for delivery SLAs. The evidence gap: no one owns the definition of “late,” so the number is disputed. He signs the definition as owner. Next quarter, the late-delivery program exists because the number is finally credible.</p>
+        </div>
+        <div class="q-implementation">
+          <p><strong>Implementation:</strong> (1) Find the decision the stakeholder is already accountable for. (2) Show the evidence gap and personal risk. (3) If refused, escalate with evidence to their manager. (4) Frame governance as risk removal, not extra work. (5) Get one signature on one definition. (6) Celebrate the win.</p>
+        </div>
+        <div class="q-easy">
+          <p><strong>Simple explanation:</strong> Don't argue about who “owns data.” Show them the number they're already judged on, and explain that governance makes that number trustworthy. They'll want to own it.</p>
+        </div>
+        <div class="q-figure reveal" role="group" aria-label="Stakeholder ownership escalation">
+          <svg viewBox="0 0 700 400" role="img" aria-labelledby="q344t q344d">
+            <title id="q344t">Stakeholder ownership</title>
+            <desc id="q344d">Find the decision they're accountable for, show evidence gap, get one signature.</desc>
+            <g class="fadeup d1">
+              <rect x="50" y="120" width="260" height="120" rx="8" style="fill:#FEE2E2;stroke:#DC2626"/>
+              <text x="70" y="145" style="font-size:11px;fill:#374151">Stakeholder refuses</text>
+              <text x="70" y="165" style="font-size:12px;fill:#DC2626;font-weight:700">“That's IT's job”</text>
+              <text x="70" y="185" style="font-size:10px;fill:#7F1D1D">No owner = no accountability</text>
+            </g>
+            <g class="fadeup d2">
+              <rect x="390" y="120" width="260" height="120" rx="8" style="fill:#F0FDF4;stroke:#10B981"/>
+              <text x="390" y="145" style="font-size:11px;fill:#374151">Show the decision they're judged on</text>
+              <text x="390" y="165" style="font-size:12px;fill:#10B981;font-weight:700">“You own delivery SLA”</text>
+              <text x="390" y="185" style="font-size:10px;fill:#14532D">Evidence gap → personal risk</text>
+            </g>
+            <g class="fadeup d3">
+              <rect x="220" y="260" width="260" height="100" rx="8" style="fill:#D1FAE5;stroke:#10B981"/>
+              <text x="350" y="285" style="font-size:12px;fill:#10B981;font-weight:700">RESULT</text>
+              <text x="240" y="305" style="font-size:11px;fill:#374151">One signature on definition</text>
+              <text x="240" y="322" style="font-size:11px;fill:#374151">Owner accountable</text>
+              <text x="460" y="305" style="font-size:11px;fill:#374151">Number becomes credible</text>
+              <text x="460" y="322" style="font-size:11px;fill:#374151">Program gets funded</text>
+            </g>
+          </svg>
+          <figcaption>Show the decision they're already accountable for — they'll step up.</figcaption>
+        </div>
+      </div>
+
+      <!-- Q5 -->
+      <div class="interview-q reveal" id="q34-5">
+        <div class="q-head">
+          <span class="q-num">Q5</span>
+          <h3>“What is the DPDP Act (India), and how is it different from GDPR?”</h3>
+        </div>
+        <div class="q-answer">
+          <p><strong>Answer:</strong> India's Digital Personal Data Protection Act, 2023 (DPDP Act) governs processing of digital personal data in India. Like GDPR, it requires lawful basis, consent, purpose limitation, data minimisation, and individual rights (access, correction, erasure). Differences: DPDP has no “sensitive personal data” category (all personal data is protected equally), no data protection officer mandate for all entities, and rights notices must be in English or Indian languages specified in the Eighth Schedule. GDPR applies to EU residents' data globally; DPDP applies to data processed in India or related to offering goods/services to Indian data principals.</p>
+        </div>
+        <div class="q-scenario">
+          <p><strong>Real-world scenario:</strong> A Bengaluru startup collects customer names, phones, and emails for food delivery. Under DPDP Act, they need consent (or another lawful basis), must give notice in English or an Indian language, must allow withdrawal, and must delete data when the purpose ends. Unlike GDPR, there's no separate “special category” for health data — all personal data gets the same protection. A breach must be reported to the Data Protection Board.</p>
+        </div>
+        <div class="q-implementation">
+          <p><strong>Implementation:</strong> (1) Map all personal data processing. (2) Identify lawful basis for each (consent, contract, legal obligation). (3) Give notice in English or specified Indian language. (4) Enable consent withdrawal. (5) Build deletion workflow for purpose expiry. (6) Appoint a point of contact for Data Protection Board queries. (7) Report breaches to the Board.</p>
+        </div>
+        <div class="q-easy">
+          <p><strong>Simple explanation:</strong> DPDP Act is India's rulebook for personal data — like GDPR but for India. Ask before you use data, tell people what you're doing in a language they understand, let them say no, and delete when you're done.</p>
+        </div>
+        <div class="q-figure reveal" role="group" aria-label="DPDP vs GDPR comparison">
+          <svg viewBox="0 0 700 400" role="img" aria-labelledby="q345t q345d">
+            <title id="q345t">DPDP vs GDPR</title>
+            <desc id="q345d">Comparison table: scope, sensitive data, DPO, languages, rights.</desc>
+            <g class="fadeup d1">
+              <rect x="50" y="90" width="600" height="260" rx="8" style="fill:#fff;stroke:#E2E8F0;stroke-width:1"/>
+              <g stroke="#E2E8F0" stroke-width="1">
+                <line x1="50" y1="125" x2="650" y2="125"/>
+                <line x1="50" y1="160" x2="650" y2="160"/>
+                <line x1="50" y1="195" x2="650" y2="195"/>
+                <line x1="50" y1="230" x2="650" y2="230"/>
+                <line x1="50" y1="265" x2="650" y2="265"/>
+                <line x1="250" y1="90" x2="250" y2="350"/>
+                <line x1="450" y1="90" x2="450" y2="350"/>
+              </g>
+              <text x="70" y="110" style="font-size:11px;fill:#64748B;font-weight:700">ASPECT</text>
+              <text x="270" y="110" style="font-size:11px;fill:#64748B;font-weight:700">GDPR (EU)</text>
+              <text x="470" y="110" style="font-size:11px;fill:#64748B;font-weight:700">DPDP Act (India)</text>
+              <text x="70" y="140" style="font-size:10px;fill:#374151">Scope</text>
+              <text x="270" y="140" style="font-size:10px;fill:#374151">EU residents' data globally</text>
+              <text x="470" y="140" style="font-size:10px;fill:#374151">India processing + goods/services to Indians</text>
+              <text x="70" y="175" style="font-size:10px;fill:#374151">Sensitive data category</text>
+              <text x="270" y="175" style="font-size:10px;fill:#374151">Yes (health, biometrics, etc.)</text>
+              <text x="470" y="175" style="font-size:10px;fill:#374151">No — all personal data equal</text>
+              <text x="70" y="210" style="font-size:10px;fill:#374151">DPO required</text>
+              <text x="270" y="210" style="font-size:10px;fill:#374151">For large-scale processing</text>
+              <text x="470" y="210" style="font-size:10px;fill:#374151">Not mandated for all entities</text>
+              <text x="70" y="245" style="font-size:10px;fill:#374151">Notice languages</text>
+              <text x="270" y="245" style="font-size:10px;fill:#374151">EU languages</text>
+              <text x="470" y="245" style="font-size:10px;fill:#374151">English or Eighth Schedule Indian languages</text>
+              <text x="70" y="280" style="font-size:10px;fill:#374151">Regulator</text>
+              <text x="270" y="280" style="font-size:10px;fill:#374151">National supervisory authorities</text>
+              <text x="470" y="280" style="font-size:10px;fill:#374151">Data Protection Board of India</text>
+            </g>
+          </svg>
+          <figcaption>DPDP Act: India's GDPR-equivalent, simpler, no sensitive-data tier.</figcaption>
+        </div>
+      </div>
+
+      <!-- Q6 -->
+      <div class="interview-q reveal" id="q34-6">
+        <div class="q-head">
+          <span class="q-num">Q6</span>
+          <h3>“What is the hardest trade-off you've faced in data governance?”</h3>
+        </div>
+        <div class="q-answer">
+          <p><strong>Answer:</strong> Speed versus a second path. Kestrel's revenue mart read the landing table directly while the customer marts read the conformed fact. Both produced £65,548.59, so the shortcut looked harmless. I documented it, added a reconciliation test (REV-006), and put a 30-day fix on the owner instead of blocking the quarter. That was right for the business and uncomfortable for the architecture. The lesson: make the trade-off explicit, with a name and a date, rather than let a shortcut become the design.</p>
+        </div>
+        <div class="q-scenario">
+          <p><strong>Real-world scenario:</strong> Kestrel needed the quarterly board pack by Friday. The conformed fact table wasn't ready, so the revenue mart read the landing table directly. Both paths showed £65,548.59, so the shortcut seemed safe. But it bypassed quality rules and lineage. The fix: document the shortcut, add reconciliation test REV-006 comparing both paths, put a 30-day fix date on the owner. The board got their number; the architecture debt was visible and dated.</p>
+        </div>
+        <div class="q-implementation">
+          <p><strong>Implementation:</strong> (1) Document the shortcut: what, why, who approved. (2) Add a reconciliation test comparing both paths. (3) Assign an owner with a fix date (30 days). (4) Monitor the test weekly. (5) Fix or retire the shortcut by the date. (6) Report the trade-off to stakeholders.</p>
+        </div>
+        <div class="q-easy">
+          <p><strong>Simple explanation:</strong> It's like using a ladder instead of scaffolding to paint a wall — faster today, but you mark it “fix by Friday” so you don't forget. Make the shortcut visible, dated, and owned — never hidden.</p>
+        </div>
+        <div class="q-figure reveal" role="group" aria-label="Trade-off documentation">
+          <svg viewBox="0 0 700 400" role="img" aria-labelledby="q346t q346d">
+            <title id="q346t">Trade-off: shortcut with fix date</title>
+            <desc id="q346d">Shortcut documented with reconciliation test and 30-day fix date.</desc>
+            <g class="fadeup d1">
+              <rect x="50" y="120" width="260" height="120" rx="8" style="fill:#FEF3C7;stroke:#B45309"/>
+              <text x="70" y="145" style="font-size:11px;fill:#374151">SHORTCUT</text>
+              <text x="70" y="165" style="font-size:12px;fill:#92400E;font-weight:700">Revenue mart reads landing table</text>
+              <text x="70" y="185" style="font-size:10px;fill:#374151">Bypasses conformed fact + quality rules</text>
+              <text x="70" y="205" style="font-size:10px;fill:#374151">Result: £65,548.59 (correct)</text>
+            </g>
+            <g class="fadeup d2">
+              <rect x="390" y="120" width="260" height="120" rx="8" style="fill:#D1FAE5;stroke:#10B981"/>
+              <text x="390" y="145" style="font-size:11px;fill:#374151">FIX PLAN</text>
+              <text x="390" y="165" style="font-size:12px;fill:#10B981;font-weight:700">Documented + test + date</text>
+              <text x="390" y="185" style="font-size:10px;fill:#14532D">REV-006 reconciliation test</text>
+              <text x="390" y="205" style="font-size:10px;fill:#14532D">Owner: 30-day fix</text>
+              <text x="390" y="225" style="font-size:10px;fill:#14532D">Test monitored weekly</text>
+            </g>
+            <path d="M310 180 L390 180" stroke="#374151" stroke-width="2" marker-end="url(arrow)"/>
+            <text x="340" y="200" text-anchor="middle" style="font-size:10px;fill:#64748B">Made visible</text>
+            <defs>
+              <marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto">
+                <path d="M0 0 L10 5 L0 10 Z" fill="#374151"/>
+              </marker>
+            </defs>
+          </svg>
+          <figcaption>Make the shortcut visible, dated, owned — never hidden.</figcaption>
+        </div>
       </div>
     </section>
 

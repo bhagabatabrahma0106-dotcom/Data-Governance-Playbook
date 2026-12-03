@@ -60,13 +60,20 @@ chapters = [
     ("26", "Two records, one customer, and a consent that cannot be averaged"),
     ("27", "Privacy is a path, not a policy"),
     ("28", "The number, the contract and the evidence behind it"),
+    ("29", "Data Governance & Data Quality interview questions"),
+    ("30", "Metadata, Lineage & Master Data interview questions"),
+    ("31", "Privacy, Compliance & DPDP/GDPR interview questions"),
+    ("32", "AI Governance, Tools & Stack interview questions"),
+    ("33", "Scenario-Based Case Study interview questions"),
+    ("34", "Behavioral & India-Specific interview questions"),
 ]
 
 parts = [
     ("Part I — Foundations", "Decide how decisions get made", chapters[:3]),
     ("Part II — The backbone", "Make the invisible visible", chapters[3:13]),
     ("Part III — Scale and prove value", "Turn control into growth", chapters[13:20]),
-    ("Part IV — Run it live", "Run it live: one company, one dataset, every control", chapters[20:]),
+    ("Part IV — Run it live", "Run it live: one company, one dataset, every control", chapters[20:28]),
+    ("Part V — Interview Mastery", "Crack the data governance interview", chapters[28:]),
 ]
 
 toc = []

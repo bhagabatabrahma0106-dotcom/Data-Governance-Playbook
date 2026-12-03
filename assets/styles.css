@@ -723,6 +723,34 @@ html.no-motion .draw{stroke-dashoffset:0}
   .draw{stroke-dashoffset:0}
 }
 
+/* ---------- Part V interview questions ---------- */
+.interview-q{margin:0 0 34px;background:var(--surface);border:1px solid var(--line);border-radius:12px;overflow:hidden;page-break-inside:avoid}
+.interview-q .q-head{display:flex;align-items:center;gap:12px;padding:14px 20px 10px;background:linear-gradient(150deg,#0B1220 0%,#10202D 100%);color:#DCE7EF}
+.interview-q .q-num{display:inline-flex;align-items:center;justify-content:center;width:28px;height:28px;border-radius:50%;background:var(--teal);color:#fff;font-size:11px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;flex-shrink:0}
+.interview-q .q-head h3{font-size:16px;line-height:1.35;margin:0;color:#FBF6EA;font-weight:500}
+.q-answer,.q-scenario,.q-implementation,.q-easy{padding:12px 20px;border-bottom:1px solid var(--line-2)}
+.q-answer{background:rgba(15,118,110,.04)}
+.q-scenario{background:rgba(180,83,9,.04)}
+.q-implementation{background:rgba(59,130,246,.04)}
+.q-easy{background:rgba(139,92,246,.04)}
+.q-answer p,.q-scenario p,.q-implementation p,.q-easy p{margin:0 0 6px;font-size:13.2px;line-height:1.6}
+.q-answer p:last-child,.q-scenario p:last-child,.q-implementation p:last-child,.q-easy p:last-child{margin-bottom:0}
+.q-label{display:inline-block;font-size:8.5px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;margin-bottom:4px}
+.q-answer .q-label{color:var(--teal-ink)}
+.q-scenario .q-label{color:var(--amber)}
+.q-implementation .q-label{color:var(--teal)}
+.q-easy .q-label{color:var(--violet)}
+.q-figure{padding:16px 20px}
+.q-figure figcaption{margin-top:10px;font-size:11.5px;color:var(--muted);text-align:center}
+.q-figure svg{max-width:100%;height:auto;display:block;margin:0 auto}
+.q-figure .fadeup{opacity:0;animation:fadeup 0.7s cubic-bezier(.2,.7,.3,1) both}
+.q-figure .fadeup.d1{animation-delay:0.1s}
+.q-figure .fadeup.d2{animation-delay:0.2s}
+.q-figure .fadeup.d3{animation-delay:0.3s}
+.q-figure .fadeup.d4{animation-delay:0.4s}
+.q-figure .fadeup.d5{animation-delay:0.5s}
+@keyframes fadeup{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:translateY(0)}}
+
 /* ---------- print ---------- */
 @media print{
   @page{size:A4;margin:16mm 15mm}
