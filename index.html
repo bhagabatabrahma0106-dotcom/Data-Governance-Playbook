@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>The Data Governance Playbook — Concepts, Implementations &amp; Interview Edge</title>
-<meta name="description" content="A practical, visual handbook for data governance: DAMA-DMBOK, Collibra, SQL, data quality, lineage, privacy, AI governance, a real-data implementation lab, a 90-day plan and 172 interview answers.">
+<meta name="description" content="A practical, visual handbook for data governance: DAMA-DMBOK, Collibra, SQL, data quality, lineage, privacy, AI governance, a real-data implementation lab, a 90-day plan and 175 interview answers.">
 <meta name="author" content="Bhagabata Brahma">
 <link rel="stylesheet" href="assets/styles.css?v=20261128j">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230F766E'/%3E%3Cpath d='M16 40V24m0 8h12m0-8v16m8 0V20m0 12h12' stroke='%23FDF6E3' stroke-width='5' stroke-linecap='round' fill='none'/%3E%3C/svg%3E">
@@ -102,6 +102,9 @@
         <a href="#ch33" class="toc-link" data-ch="ch33"><span>33</span> Scenario-Based Case Studies</a>
         <a href="#ch34" class="toc-link" data-ch="ch34"><span>34</span> Behavioral &amp; India-Specific</a>
 
+        <p class="toc-label">Part VI — End-to-End Delivery</p>
+        <a href="#ch35" class="toc-link" data-ch="ch35"><span>35</span> Building a Complete Data Governance Framework</a>
+
         <p class="toc-label">Career &amp; toolkit</p>
         <a href="#ch19" class="toc-link" data-ch="ch19"><span>19</span> Interview playbook</a>
         <a href="#ch20" class="toc-link" data-ch="ch20"><span>20</span> Templates &amp; checklists</a>
@@ -136,9 +139,9 @@
             <a class="btn btn-outline" href="#ch21">Run the real-data lab</a>
           </div>
           <ul class="cover-stats">
-            <li><strong>34</strong><span>chapters</span></li>
-            <li><strong>172</strong><span>interview answers</span></li>
-            <li><strong>63</strong><span>animated models</span></li>
+            <li><strong>35</strong><span>chapters</span></li>
+            <li><strong>175</strong><span>interview answers</span></li>
+            <li><strong>66</strong><span>animated models</span></li>
             <li><strong>8</strong><span>tool labs</span></li>
           </ul>
           <p class="cover-by">Bhagabata Brahma · Data Analyst · Power BI Developer · Data Governance Analyst</p>
@@ -7426,6 +7429,457 @@ d query access. (5) Verify referential integrity: same customer masks to same fa
           </svg>
           <figcaption>Make the shortcut visible, dated, owned — never hidden.</figcaption>
         </div>
+      </div>
+    </section>
+
+    <!-- ============ CH 35 ============ -->
+    <section class="chapter" id="ch35" data-ch="ch35">
+      <div class="chapter-head reveal">
+        <p class="kicker">Chapter 35 · Part VI · End-to-End Delivery</p>
+        <h2 class="chapter-title">Building a Complete Data Governance Framework</h2>
+        <p class="lede">A governance framework is not a policy document. It is the operating system that decides who owns data, what it means, how good it must be, who may use it, and when it dies — implemented end to end across a large organization with real-time data. This chapter walks through building that framework from scratch, tool by tool, step by step, with live examples and delivery-ready visuals.</p>
+        <div class="chapter-meta"><span>Large organization</span><span>Real-time data</span><span>End-to-end delivery</span></div>
+      </div>
+
+      <div class="prose reveal">
+        <p>Most governance initiatives stall because they start with tools instead of decisions. This chapter reverses that order. You will first define the framework — the model, policies, roles, and responsibilities — then select the tools, then implement each layer step by step, prove it with real-time examples, and finish with delivery-ready visual assets. Everything here is replicable in your own organization.</p>
+        <p>The worked example is <strong>Meridian Retail Group</strong>, a fictional-but-realistic multinational retailer with 120 million monthly transactions across 1,400 stores, an e-commerce platform, mobile app, and third-party marketplace. Data flows in real time from point-of-sale terminals, web clickstreams, payment gateways, and supply-chain sensors into a cloud data warehouse. Meridian needs to govern customer personal data under GDPR/DPDP, prove revenue to auditors, and trust the metrics its executives see every morning.</p>
+      </div>
+
+      <div class="figure reveal" role="group" aria-label="Framework overview: five process steps">
+        <div class="figure-head"><span class="figure-label">Figure 35.1</span><span class="figure-title">The framework build-out: five process steps</span></div>
+        <div class="figure-body">
+          <svg viewBox="0 0 860 420" role="img" aria-labelledby="f351t f351d">
+            <title id="f351t">Framework build-out steps</title>
+            <desc id="f351d">Five process steps flow left to right: Define the framework, Select tools, Build step by step, Apply real-time examples, Create visual assets. Each step feeds the next, ending in a certified executive dashboard.</desc>
+            <g stroke="#CBD5E1" stroke-width="1" fill="none">
+              <path d="M110 210 L250 210" marker-end="url(#ar35)"/>
+              <path d="M390 210 L530 210" marker-end="url(#ar35)"/>
+              <path d="M670 210 L810 210" marker-end="url(#ar35)"/>
+              <path d="M110 330 L250 330" marker-end="url(#ar35)"/>
+              <path d="M390 330 L530 330" marker-end="url(#ar35)"/>
+            </g>
+            <defs>
+              <marker id="ar35" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto">
+                <path d="M0 0 L10 5 L0 10 Z" fill="#94A3B8"/>
+              </marker>
+            </defs>
+            <!-- Step 1 -->
+            <g class="fadeup d1">
+              <rect x="60" y="130" width="150" height="120" rx="10" style="fill:#EFF6FF;stroke:#3B82F6;stroke-width:2"/>
+              <text x="135" y="160" text-anchor="middle" style="font-size:13px;fill:#1E40AF;font-weight:800">1 · Define</text>
+              <text x="135" y="180" text-anchor="middle" style="font-size:11px;fill:#374151">Framework, policies, roles</text>
+              <rect x="80" y="250" width="110" height="40" rx="6" style="fill:#3B82F6"/>
+              <text x="135" y="276" text-anchor="middle" style="font-size:11px;fill:#fff;font-weight:700">Governance model</text>
+            </g>
+            <!-- Step 2 -->
+            <g class="fadeup d2">
+              <rect x="300" y="130" width="150" height="120" rx="10" style="fill:#F0FDF4;stroke:#10B981;stroke-width:2"/>
+              <text x="375" y="160" text-anchor="middle" style="font-size:13px;fill:#14532D;font-weight:800">2 · Select</text>
+              <text x="375" y="180" text-anchor="middle" style="font-size:11px;fill:#374151">Catalog, lineage, quality, security</text>
+              <rect x="320" y="250" width="110" height="40" rx="6" style="fill:#10B981"/>
+              <text x="375" y="276" text-anchor="middle" style="font-size:11px;fill:#fff;font-weight:700">Tool stack</text>
+            </g>
+            <!-- Step 3 -->
+            <g class="fadeup d3">
+              <rect x="540" y="130" width="150" height="120" rx="10" style="fill:#FEF3C7;stroke:#B45309;stroke-width:2"/>
+              <text x="615" y="160" text-anchor="middle" style="font-size:13px;fill:#92400E;font-weight:800">3 · Build</text>
+              <text x="615" y="180" text-anchor="middle" style="font-size:11px;fill:#374151">Step-by-step implementation</text>
+              <rect x="560" y="250" width="110" height="40" rx="6" style="fill:#B45309"/>
+              <text x="615" y="276" text-anchor="middle" style="font-size:11px;fill:#fff;font-weight:700">Control layers</text>
+            </g>
+            <!-- Step 4 -->
+            <g class="fadeup d4">
+              <rect x="300" y="330" width="150" height="120" rx="10" style="fill:#FCE7F3;stroke:#DB2777;stroke-width:2"/>
+              <text x="375" y="360" text-anchor="middle" style="font-size:13px;fill:#86198F;font-weight:800">4 · Prove</text>
+              <text x="375" y="380" text-anchor="middle" style="font-size:11px;fill:#374151">Real-time examples &amp; scenarios</text>
+              <rect x="320" y="450" width="110" height="40" rx="6" style="fill:#DB2777"/>
+              <text x="375" y="476" text-anchor="middle" style="font-size:11px;fill:#fff;font-weight:700">Live evidence</text>
+            </g>
+            <!-- Step 5 -->
+            <g class="fadeup d5">
+              <rect x="60" y="330" width="150" height="120" rx="10" style="fill:#FFF1F2;stroke:#B91C1C;stroke-width:2"/>
+              <text x="135" y="360" text-anchor="middle" style="font-size:13px;fill:#7F1D1D;font-weight:800">5 · Deliver</text>
+              <text x="135" y="380" text-anchor="middle" style="font-size:11px;fill:#374151">Dashboards &amp; visual assets</text>
+              <rect x="80" y="450" width="110" height="40" rx="6" style="fill:#B91C1C"/>
+              <text x="135" y="476" text-anchor="middle" style="font-size:11px;fill:#fff;font-weight:700">Executive dashboard</text>
+            </g>
+          </svg>
+        </div>
+        <figcaption>The five steps run in order. Each step produces an artefact the next step depends on. Skipping step 1 (definition) is the most common failure mode.</figcaption>
+      </div>
+
+      <div class="section reveal" id="s35-1">
+        <div class="section-head"><span class="section-num">35.1</span><h3>Define the framework: model, policies, roles</h3></div>
+        <div class="prose">
+          <p>Before touching a tool, Meridian’s governance council answers five questions:</p>
+          <ul class="checklist">
+            <li><strong>Model:</strong> Which operating model fits — centralized, federated, or data mesh?</li>
+            <li><strong>Policies:</strong> What rules bind data quality, privacy, retention, and access?</li>
+            <li><strong>Roles:</strong> Who owns each domain, who stewards it, and who is accountable when a number is wrong?</li>
+            <li><strong>Responsibilities:</strong> What does each role actually do, and how is it measured?</li>
+            <li><strong>Decisions:</strong> Which business decisions are harmed today by bad data?</li>
+          </ul>
+        </div>
+
+        <div class="prose reveal">
+          <p><strong>Governance model.</strong> Meridian adopts a federated model: central standards and a platform team, with domain ownership in Retail, E-commerce, Supply Chain, and Finance. Each domain publishes data products under a contract; the central team provides the catalogue, lineage, quality rules, and security guardrails.</p>
+        </div>
+
+        <div class="figure reveal" role="group" aria-label="Federated governance operating model">
+          <div class="figure-head"><span class="figure-label">Figure 35.2</span><span class="figure-title">Federated governance operating model</span></div>
+          <div class="figure-body">
+            <svg viewBox="0 0 860 400" role="img" aria-labelledby="f352t f352d">
+              <title id="f352t">Federated governance operating model</title>
+              <desc id="f352d">Central platform team provides standards, catalogue, lineage, quality, and security. Four domains own their data products and publish them under contracts.</desc>
+              <g class="fadeup d1">
+                <rect x="40" y="80" width="260" height="240" rx="12" style="fill:#EFF6FF;stroke:#3B82F6;stroke-width:2"/>
+                <text x="170" y="110" style="font-size:15px;fill:#1E40AF;font-weight:800">CENTRAL PLATFORM</text>
+                <text x="170" y="132" text-anchor="middle" style="font-size:11px;fill:#374151">Standards, policies, platform</text>
+                <text x="60" y="160" style="font-size:11px;fill:#374151">• Data catalogue</text>
+                <text x="60" y="178" style="font-size:11px;fill:#374151">• Column-level lineage</text>
+                <text x="60" y="196" style="font-size:11px;fill:#374151">• Quality rules &amp; gates</text>
+                <text x="60" y="214" style="font-size:11px;fill:#374151">• Privacy &amp; RLS</text>
+                <text x="60" y="232" style="font-size:11px;fill:#374151">• Contract tests</text>
+                <text x="60" y="250" style="font-size:11px;fill:#374151">• Executive dashboard</text>
+              </g>
+              <g class="fadeup d2">
+                <rect x="340" y="40" width="150" height="100" rx="10" style="fill:#F0FDF4;stroke:#10B981;stroke-width:2"/>
+                <text x="415" y="68" text-anchor="middle" style="font-size:12px;fill:#14532D;font-weight:700">Retail</text>
+                <text x="415" y="86" text-anchor="middle" style="font-size:10px;fill:#374151">POS, inventory, loyalty</text>
+                <rect x="340" y="160" width="150" height="100" rx="10" style="fill:#F0FDF4;stroke:#10B981;stroke-width:2"/>
+                <text x="415" y="188" text-anchor="middle" style="font-size:12px;fill:#14532D;font-weight:700">E-commerce</text>
+                <text x="415" y="206" text-anchor="middle" style="font-size:10px;fill:#374151">Web, app, marketplace</text>
+                <rect x="340" y="280" width="150" height="100" rx="10" style="fill:#F0FDF4;stroke:#10B981;stroke-width:2"/>
+                <text x="415" y="308" text-anchor="middle" style="font-size:12px;fill:#14532D;font-weight:700">Supply Chain</text>
+                <text x="415" y="326" text-anchor="middle" style="font-size:10px;fill:#374151">Shipments, vendors</text>
+              </g>
+              <g class="fadeup d3">
+                <rect x="530" y="40" width="150" height="100" rx="10" style="fill:#FEF3C7;stroke:#B45309;stroke-width:2"/>
+                <text x="605" y="68" text-anchor="middle" style="font-size:12px;fill:#92400E;font-weight:700">Finance</text>
+                <text x="605" y="86" text-anchor="middle" style="font-size:10px;fill:#374151">Revenue, GL, audit</text>
+                <rect x="530" y="160" width="150" height="100" rx="10" style="fill:#FEF3C7;stroke:#B45309;stroke-width:2"/>
+                <text x="605" y="188" text-anchor="middle" style="font-size:12px;fill:#92400E;font-weight:700">Privacy Office</text>
+                <text x="605" y="206" text-anchor="middle" style="font-size:10px;fill:#374151">DPDP, GDPR, consent</text>
+              </g>
+              <g stroke="#CBD5E1" stroke-width="1" fill="none">
+                <path d="M300 130 L340 90" marker-end="url(#ar352)"/>
+                <path d="M300 210 L340 210" marker-end="url(#ar352)"/>
+                <path d="M300 290 L340 330" marker-end="url(#ar352)"/>
+                <path d="M490 90 L530 90" marker-end="url(#ar352)"/>
+                <path d="M490 210 L530 210" marker-end="url(#ar352)"/>
+              </defs>
+              <defs>
+                <marker id="ar352" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto">
+                  <path d="M0 0 L8 4 L0 8 Z" fill="#94A3B8"/>
+                </marker>
+              </defs>
+              <text x="490" y="370" text-anchor="middle" style="font-size:11px;fill:#64748B">Domains publish data products under versioned contracts</text>
+            </svg>
+          </div>
+          <figcaption>Central platform provides guardrails; domains own their data products. Arrows show publication of certified assets from domain to central catalogue.</figcaption>
+        </div>
+
+        <div class="prose reveal">
+          <p><strong>Policy framework.</strong> Meridian adopts four binding policies, each with an owner, exceptions process, and review cycle:</p>
+          <table>
+            <thead><tr><th>Policy</th><th>Owner</th><th>What it binds</th><th>Review cycle</th></tr></thead>
+            <tbody>
+              <tr><td>Data Quality Policy</td><td>Chief Data Officer</td><td>Rule thresholds, exception SLAs, release gates</td><td>Quarterly</td></tr>
+              <tr><td>Privacy &amp; Consent Policy</td><td>Data Protection Officer</td><td>Lawful basis, consent capture, retention, erasure</td><td>Semiannual</td></tr>
+              <tr><td>Access &amp; Security Policy</td><td>CISO</td><td>Classification, masking, row-level security, entitlements</td><td>Quarterly</td></tr>
+              <tr><td>Data Contract Policy</td><td>CDO + Domain Owners</td><td>Schema, freshness, quality tests, change management</td><td>Quarterly</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="prose reveal">
+          <p><strong>Roles &amp; responsibilities (RACI).</strong> Meridian names one accountable owner per domain, stewards who do the work, and a council that arbitrates disputes.</p>
+          <table>
+            <thead><tr><th>Role</th><th>Responsible for</th><th>Accountable to</th><th>Meridian example</th></tr></thead>
+            <tbody>
+              <tr><td>Data Owner</td><td>Approve definitions, thresholds, access; sign off remediation</td><td>Domain executive</td><td>Head of Retail Analytics</td></tr>
+              <tr><td>Data Steward</td><td>Curate definitions, monitor quality, resolve exceptions, update catalogue</td><td>Data Owner</td><td>Retail data analyst</td></tr>
+              <tr><td>Data Custodian</td><td>Operate storage, pipelines, controls on owner’s instructions</td><td>Platform Engineering</td><td>Data platform engineer</td></tr>
+              <tr><td>Data Protection Officer</td><td>Privacy policy, DPIA sign-off, breach response, regulator liaison</td><td>General Counsel</td><td>DPO</td></tr>
+              <tr><td>Governance Council</td><td>Arbitrate disputes, approve policies, review council metrics monthly</td><td>CDO</td><td>CDO + domain owners</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="callout callout-warn reveal"><div class="callout-icon" aria-hidden="true">!</div><div><strong>Start with the decision that hurts.</strong> Meridian did not govern all 120 million transactions at once. It started with the monthly revenue number that Finance and Sales disputed — the same pattern from Chapter 29. Once that number was trusted, the framework expanded to domains. Governance sells itself when it removes a personal risk.</div></div>
+      </div>
+
+      <div class="section reveal" id="s35-2">
+        <div class="section-head"><span class="section-num">35.2</span><h3>Select the tools: catalog, lineage, quality, security</h3></div>
+        <div class="prose">
+          <p>Meridian’s tool stack is chosen by capability, not by vendor. Each capability maps to a tool category, a programming language, and a configuration pattern. The stack below is representative; swap in your preferred vendors as long as the capability exists.</p>
+        </div>
+
+        <div class="tablewrap reveal">
+          <table>
+            <thead><tr><th>Capability</th><th>Tool category</th><th>Example platform</th><th>Language / interface</th><th>What it produces</th></tr></thead>
+            <tbody>
+              <tr><td>Discovery &amp; catalogue</td><td>Data catalogue</td><td>Collibra / Alation / Purview</td><td>REST API, SQL, Python</td><td>Asset register, business glossary, ownership</td></tr>
+              <tr><td>Column-level lineage</td><td>Lineage engine</td><td>Collibra Lineage / OpenLineage / dbt docs</td><td>SQL parsing, REST</td><td>Directed graph: source column → dashboard column</td></tr>
+              <tr><td>Data quality</td><td>Quality engine</td><td>Great Expectations / Soda / Collibra DQ</td><td>SQL, Python, YAML</td><td>Rule results, exception queue, scorecard</td></tr>
+              <tr><td>Classification &amp; privacy</td><td>Security / privacy platform</td><td>Collibra Privacy / BigID / native DB masking</td><td>SQL, Python</td><td>PII tags, masked views, RLS policies</td></tr>
+              <tr><td>Data contracts</td><td>Contract framework</td><td>YAML + dbt tests / custom registry</td><td>YAML, SQL</td><td>Versioned schema, freshness, tests</td></tr>
+              <tr><td>Orchestration</td><td>Workflow scheduler</td><td>Airflow / dbt Cloud / ADF</td><td>Python, YAML</td><td>Scheduled pipelines, alerts</td></tr>
+              <tr><td>Consumption</td><td>BI / analytics</td><td>Power BI / Tableau / Looker</td><td>DAX, MDX, SQL</td><td>Executive dashboards, reports</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="prose reveal">
+          <p><strong>Programming languages.</strong> Meridian uses three languages:</p>
+          <ul class="checklist">
+            <li><strong>SQL</strong> — the control plane. Rules, masks, row-level security, and contract tests all run as SQL against the warehouse.</li>
+            <li><strong>Python</strong> — the orchestration and analysis plane. Pipeline jobs, profiling scripts, and AI-guard checks run in Python.</li>
+            <li><strong>YAML</strong> — the declaration plane. Data contracts, quality rule sets, and access policies are stored as YAML in version control.</li>
+          </ul>
+        </div>
+
+        <div class="codeblock reveal">
+          <div class="code-head"><span class="code-dots"><i></i><i></i><i></i></span><span class="code-title">data_contract.yaml · Revenue Daily</span><span class="code-lang">YAML</span></div>
+          <pre><code>contract: revenue-daily\nversion: 2.1.0\nowner: head-of-retail-analytics@meridian.example\ndomain: retail\ngrain: one row per revenue_date\n\nfreshness:\n  max_delay_hours: 1\n  measured_against: max(transaction_timestamp)\n\nquality:\n  - id: REV-001\n    rule: abs(net_revenue - (gross + cancellations + returns)) &lt;= 0.01\n    severity: critical\n    action: block release\n  - id: REV-002\n    rule: count(*) &gt; 0\n    severity: critical\n    action: block release\n\nchange_management:\n  breaking_changes: [rename, retype, remove, change grain]\n  notice_days: 30\n  approval: Data Owner + DPO\n\nconsumers:\n  - Executive revenue dashboard\n  - Finance close pack\n  - AI churn model</code></pre>
+        </div>
+      </div>
+
+      <div class="section reveal" id="s35-3">
+        <div class="section-head"><span class="section-num">35.3</span><h3>Build step-by-step: the six control layers</h3></div>
+        <div class="prose">
+          <p>Implementation runs in six phases. Each phase names what is done, why it is needed, which tool is used, and how to configure it. Meridian runs the phases in order; phases 4–6 can proceed in parallel once phase 2 is stable.</p>
+        </div>
+
+        <div class="prose reveal">
+          <p><strong>Phase 1 — Foundation (weeks 1–2).</strong> Stand up the governance council, register domains, and ratify the four policies.</p>
+          <div class="tablewrap">
+            <table>
+              <thead><tr><th>What</th><th>Why</th><th>Tool</th><th>How</th></tr></thead>
+              <tbody>
+                <tr><td>Name domain owners and stewards</td><td>Every dataset needs an accountable human</td><td>Catalogue (Collibra)</td><td>Create domain records; assign owners; publish RACI matrix</td></tr>
+                <tr><td>Ratify policies</td><td>Rules must be binding, not advisory</td><td>Policy repository (Git)</td><td>Commit policy YAMLs; require council sign-off PR</td></tr>
+                <tr><td>Publish decision log</td><td>Audit trail for governance decisions</td><td>Confluence / Git wiki</td><td>Log each decision with date, owner, rationale</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="prose reveal">
+          <p><strong>Phase 2 — Discovery (weeks 3–4).</strong> Scan sources, classify columns, and build the business glossary.</p>
+          <div class="codeblock reveal">
+            <div class="code-head"><span class="code-dots"><i></i><i></i><i></i></span><span class="code-title">discover_and_classify.py</span><span class="code-lang">Python</span></div>
+            <pre><code>import pandas as pd\nfrom pymssql import connect\n\nconn = connect(server="MERIDIAN-SQL", database="RetailDW", user="gov_scanner", password="***")\n\n# Scan all tables and columns\nquery = \"\"\"\nSELECT TABLE_SCHEMA, TABLE_NAME, COLUMN_NAME, DATA_TYPE\nFROM INFORMATION_SCHEMA.COLUMNS\nWHERE TABLE_SCHEMA IN ('dbo','stg','core','mart')\n\"\"\"\ndf = pd.read_sql(query, conn)\n\n# Classify by name patterns\ndef classify(col):\n    c = col.lower()\n    if any(k in c for k in ['email','phone','aadhaar','pan','passport','ssn']):\n        return 'PII'\n    if any(k in c for k in ['name','address','customer_name']):\n        return 'Personal'\n    if any(k in c for k in ['revenue','amount','price','cost']):\n        return 'Confidential'\n    return 'Internal'\n\ndf['classification'] = df['COLUMN_NAME'].apply(classify)\ndf.to_csv('catalog/classification_map.csv', index=False)\nprint(f\"Classified {len(df)} columns across {df['TABLE_NAME'].nunique()} tables\")\n</code></pre>
+          </div>
+          <div class="callout callout-tip reveal"><div class="callout-icon" aria-hidden="true">→</div><div><strong>Classification is not a one-time scan.</strong> Meridian re-runs the classifier weekly. New columns appear as ingest pipelines change; the catalogue must catch them before they reach a certified mart.</div></div>
+        </div>
+
+        <div class="prose reveal">
+          <p><strong>Phase 3 — Lineage (weeks 5–6).</strong> Map column-level paths from source to consumption.</p>
+          <div class="codeblock reveal">
+            <div class="code-head"><span class="code-dots"><i></i><i></i><i></i></span><span class="code-title">generate_lineage.sql</span><span class="code-lang">SQL</span></div>
+            <pre><code>-- Extract column dependencies from view definitions\nSELECT\n    s.name AS source_schema,\n    s.name + '.' + v.name AS source_object,\n    c.name AS source_column,\n    d.name AS dependent_object,\n    dc.name AS dependent_column\nFROM sys.views v\nJOIN sys.sql_dependencies dep ON dep.object_id = v.object_id\nJOIN sys.columns c ON c.object_id = dep.referenced_major_id AND c.column_id = dep.referenced_minor_id\nJOIN sys.objects d ON d.object_id = dep.object_id\nJOIN sys.columns dc ON dc.object_id = dep.object_id AND dc.column_id = dep.column_id\nJOIN sys.schemas s ON s.schema_id = v.schema_id\nWHERE s.name IN ('dbo','stg','core','mart')\nORDER BY source_object, source_column;\n\n-- Load into lineage table for catalogue ingestion\nINSERT INTO core.lineage_edge\nSELECT source_schema, source_object, source_column, dependent_object, dependent_column, GETDATE()\nFROM ...;\n</code></pre>
+          </div>
+          <div class="prose reveal">
+            <p>Why: column-level lineage lets Meridian answer “which dashboards break if I change this column?” and “which source produced this wrong number?” in seconds, not weeks.</p>
+          </div>
+        </div>
+
+        <div class="prose reveal">
+          <p><strong>Phase 4 — Quality (weeks 7–8).</strong> Implement ten quality rules across six dimensions and wire them into a release gate.</p>
+          <div class="tablewrap reveal">
+            <table>
+              <thead><tr><th>Rule ID</th><th>Rule</th><th>Dimension</th><th>Threshold</th><th>Severity</th><th>Action</th></tr></thead>
+              <tbody>
+                <tr><td>DQ-001</td><td>Invoice number present</td><td>Completeness</td><td>100%</td><td>Critical</td><td>Block release</td></tr>
+                <tr><td>DQ-002</td><td>No duplicate transaction key</td><td>Uniqueness</td><td>100%</td><td>Critical</td><td>Block release</td></tr>
+                <tr><td>DQ-003</td><td>Quantity &gt; 0</td><td>Validity</td><td>99.5%</td><td>High</td><td>Alert + annotate</td></tr>
+                <tr><td>DQ-004</td><td>Unit price &gt;= 0</td><td>Validity</td><td>100%</td><td>High</td><td>Block release</td></tr>
+                <tr><td>DQ-005</td><td>Transaction date within range</td><td>Timeliness</td><td>100%</td><td>High</td><td>Alert + annotate</td></tr>
+                <tr><td>DQ-006</td><td>Country in ISO reference</td><td>Validity</td><td>99.5%</td><td>Medium</td><td>Quarantine row</td></tr>
+                <tr><td>DQ-007</td><td>Customer exists or is guest</td><td>Referential</td><td>100%</td><td>High</td><td>Block release</td></tr>
+                <tr><td>DQ-008</td><td>Product exists</td><td>Referential</td><td>100%</td><td>High</td><td>Block release</td></tr>
+                <tr><td>DQ-009</td><td>Net = gross + cancellations + returns</td><td>Accuracy</td><td>&lt;= 0.01</td><td>Critical</td><td>Block release</td></tr>
+                <tr><td>DQ-010</td><td>No future-dated transactions</td><td>Timeliness</td><td>100%</td><td>Medium</td><td>Quarantine row</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="codeblock reveal">
+            <div class="code-head"><span class="code-dots"><i></i><i></i><i></i></span><span class="code-title">usp_test_quality_gate.sql</span><span class="code-lang">T-SQL</span></div>
+            <pre><code>CREATE OR ALTER PROCEDURE gov.usp_test_quality_gate\nAS\nBEGIN\n    DECLARE @failures INT = 0;\n\n    -- DQ-001: Invoice number present\n    IF EXISTS (SELECT 1 FROM stg.transactions WHERE invoice_no IS NULL OR invoice_no = '')\n        BEGIN RAISERROR('DQ-001 FAIL: missing invoice number', 16, 1); SET @failures = @failures + 1; END\n\n    -- DQ-002: No duplicate transaction key\n    IF EXISTS (SELECT transaction_key, COUNT(*) c FROM stg.transactions GROUP BY transaction_key HAVING COUNT(*) &gt; 1)\n        BEGIN RAISERROR('DQ-002 FAIL: duplicate transaction keys', 16, 1); SET @failures = @failures + 1; END\n\n    -- DQ-009: Net revenue arithmetic identity\n    IF EXISTS (SELECT 1 FROM mart.revenue_daily\n               WHERE ABS(net_revenue - (gross + cancellations + returns)) &gt; 0.01)\n        BEGIN RAISERROR('DQ-009 FAIL: net revenue identity broken', 16, 1); SET @failures = @failures + 1; END\n\n    IF @failures &gt; 0\n        BEGIN RAISERROR('Quality gate failed: %d rule(s) failed', 16, 1, @failures); RETURN @failures; END\n\n    PRINT 'Quality gate PASSED: all rules within threshold';\n    RETURN 0;\nEND;\n</code></pre>
+          </div>
+          <div class="callout callout-warn reveal"><div class="callout-icon" aria-hidden="true">!</div><div><strong>The gate blocks release, not just reports.</strong> Meridian’s CI/CD pipeline calls <span class="mono">gov.usp_test_quality_gate</span> before any mart is promoted to production. If a rule fails, the deployment stops. This is the difference between governance as paperwork and governance as control.</div></div>
+        </div>
+
+        <div class="prose reveal">
+          <p><strong>Phase 5 — Privacy &amp; security (weeks 9–10).</strong> Classify columns, mask non-production, and enforce row-level security.</p>
+          <div class="codeblock reveal">
+            <div class="code-head"><span class="code-dots"><i></i><i></i><i></i></span><span class="code-title">masking_and_rls.sql</span><span class="code-lang">T-SQL</span></div>
+            <pre><code>-- 1. Classification register (from Phase 2 scan)\nCREATE TABLE gov.classification (\n    schema_name SYSNAME,\n    table_name SYSNAME,\n    column_name SYSNAME,\n    classification VARCHAR(20), -- Public, Internal, Confidential, Restricted, PII, Personal\n    lawful_basis VARCHAR(50),\n    retention_months INT\n);\n\n-- 2. Masked view for non-production analysts\nCREATE VIEW mart.vw_customer_masked AS\nSELECT\n    customer_id,\n    CASE WHEN classification = 'PII' THEN 'X****' ELSE customer_name END AS customer_name,\n    CASE WHEN classification = 'PII' THEN CONCAT('m***@', RIGHT(email, LEN(email) - CHARINDEX('@', email))) ELSE email END AS email,\n    CASE WHEN classification = 'PII' THEN CONCAT('+91-***-***', RIGHT(phone, 4)) ELSE phone END AS phone,\n    city, state, pincode\nFROM core.customers;\n\n-- 3. Row-level security: regional managers see only their region\nCREATE SECURITY POLICY gov.rls_region\nADD FILTER PREDICATE gov.fn_region_access(region) ON mart.vw_customer_revenue;\nGO\n\n-- 4. Function used by RLS\nCREATE FUNCTION gov.fn_region_access(@region VARCHAR(50))\nRETURNS TABLE\nWITH SCHEMABINDING\nAS\nRETURN SELECT 1 AS fn_result\nWHERE @region = USER_NAME() OR IS_MEMBER('db_owner') = 1;\n</code></pre>
+          </div>
+        </div>
+
+        <div class="prose reveal">
+          <p><strong>Phase 6 — Delivery (weeks 11–12).</strong> Publish certified marts, contracts, and the executive scorecard.</p>
+          <div class="tablewrap reveal">
+            <table>
+              <thead><tr><th>Data product</th><th>Domain</th><th>Owner</th><th>Contract</th><th>Quality</th><th>Consumers</th></tr></thead>
+              <tbody>
+                <tr><td>Revenue Daily</td><td>Retail / Finance</td><td>Head of Retail Analytics</td><td>Active v2.1.0</td><td>100%</td><td>CFO pack, BI, AI model</td></tr>
+                <tr><td>Customer 360</td><td>E-commerce</td><td>Head of Digital</td><td>Active v1.3.0</td><td>100%</td><td>Marketing, CRM</td></tr>
+                <tr><td>Fulfilment Performance</td><td>Supply Chain</td><td>Head of Logistics</td><td>Active v1.0.0</td><td>100%</td><td>Ops stand-up</td></tr>
+                <tr><td>Privacy Insights</td><td>Privacy Office</td><td>DPO</td><td>Pilot v0.9.0</td><td>100%</td><td>DPO, Legal</td></tr>
+                <tr><td>Product Margin</td><td>Finance</td><td>FP&amp;A Lead</td><td>None (draft)</td><td>92%</td><td>Category managers</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+
+      <div class="section reveal" id="s35-4">
+        <div class="section-head"><span class="section-num">35.4</span><h3>Apply real-time examples: live scenarios and data flows</h3></div>
+        <div class="prose">
+          <p>Governance is proven when data moves. This section walks through three live scenarios at Meridian: a revenue reconciliation, a PII discovery, and an AI refusal. Each shows the data flow, the tool calls, and the outcome.</p>
+        </div>
+
+        <div class="scenario reveal">
+          <div class="scenario-head"><span class="scenario-tag">Real-time scenario</span><span class="scenario-company">Meridian Retail · revenue reconciliation at 09:00 board call</span></div>
+          <h4>“Why do Finance and Sales show different revenue?”</h4>
+          <p>At 09:00, Finance’s dashboard shows ₹84.2 crore net revenue; Sales shows ₹91.7 crore gross. Both ran at 08:55 against the same warehouse. The governance lead traces the difference to column-level lineage:</p>
+          <div class="codeblock reveal">
+            <div class="code-head"><span class="code-dots"><i></i><i></i><i></i></span><span class="code-title">lineage_trace.sql</span><span class="code-lang">SQL</span></div>
+            <pre><code>-- Trace 'net_revenue' in Finance dashboard back to source\nWITH RECURSIVE lineage_trace AS (\n    SELECT dependent_object, dependent_column, source_object, source_column\n    FROM core.lineage_edge\n    WHERE dependent_object = 'finance.vw_daily_revenue'\n      AND dependent_column = 'net_revenue'\n    UNION ALL\n    SELECT le.source_object, le.source_column, le2.source_object, le2.source_column\n    FROM lineage_trace lt\n    JOIN core.lineage_edge le2 ON le2.dependent_object = lt.source_object\n                               AND le2.dependent_column = lt.source_column\n)\nSELECT DISTINCT source_object, source_column\nFROM lineage_trace\nORDER BY source_object, source_column;\n\n-- Result:\n-- mart.revenue_daily.net_revenue   (Finance definition: net = gross + cancellations + returns)\n-- stg.pos_transactions.gross_amount (Sales definition: gross, before cancellations)\n</code></pre>
+          </div>
+          <div class="outcome reveal">
+            <div><strong>1</strong><span>root cause found</span></div>
+            <div><strong>1</strong><span>certified definition published</span></div>
+            <div><strong>0</strong><span>uncertified numbers in board pack</span></div>
+          </div>
+          <p class="bar-note">Finance’s <span class="mono">net_revenue</span> uses the certified contract (gross + cancellations + returns). Sales was quoting <span class="mono">gross_amount</span> from the staging table, which includes cancelled orders. The board pack now shows one certified number: ₹84.2 crore net.</p>
+        </div>
+
+        <div class="scenario reveal">
+          <div class="scenario-head"><span class="scenario-tag">Real-time scenario</span><span class="scenario-company">Meridian Retail · PII discovery in customer table</span></div>
+          <h4>“A new column appeared overnight — is it PII?”</h4>
+          <p>At 02:00, an ingest pipeline adds <span class="mono">loyalty_card_number</span> to <span class="mono">stg.customers</span>. The weekly classification scan (Phase 2) flags it as PII by name pattern. Before the column reaches any certified mart, the quality gate quarantines it and the DPO is notified.</p>
+          <div class="codeblock reveal">
+            <div class="code-head"><span class="code-dots"><i></i><i></i><i></i></span><span class="code-title">pii_quarantine.sql</span><span class="code-lang">T-SQL</span></div>
+            <pre><code>-- Automated quarantine on PII detection\nINSERT INTO gov.quality_exception\nSELECT 'DQ-PII-001', 'loyalty_card_number', 'stg.customers',\n       'PII detected by name pattern', GETDATE(), 'pending', 'DPO';\n\n-- Block promotion to certified mart\nUPDATE core.mart_readiness\nSET status = 'blocked', reason = 'PII column in source: loyalty_card_number'\nWHERE table_name = 'vw_customer_360';\n</code></pre>
+          </div>
+          <div class="outcome reveal">
+            <div><strong>1</strong><span>PII column quarantined</span></div>
+            <div><strong>1</strong><span>DPO notified within 15 minutes</span></div>
+            <div><strong>0</strong><span>PII rows reached certified mart</span></div>
+          </div>
+        </div>
+
+        <div class="scenario reveal">
+          <div class="scenario-head"><span class="scenario-tag">Real-time scenario</span><span class="scenario-company">Meridian Retail · AI assistant refuses board request</span></div>
+          <h4>“What was the loyalty card number for customer 12345?”</h4>
+          <p>The support assistant is asked for a customer’s loyalty card number. The number exists in the source table, but it is classified PII and is not in the approved corpus (certified metrics, approved CDEs, PII-free documents only). The refusal policy triggers.</p>
+          <div class="codeblock reveal">
+            <div class="code-head"><span class="code-dots"><i></i><i></i><i></i></span><span class="code-title">ai_refusal_policy.py</span><span class="code-lang">Python</span></div>
+            <pre><code>def answer(question, corpus):\n    # 1. Retrieve from approved corpus only\n    sources = retriever.retrieve(question, corpus)\n    if not sources:\n        return Refusal("I cannot answer that from approved sources.")\n\n    # 2. PII scan on retrieved content\n    if pii_scanner.contains_pii(sources):\n        return Refusal("That information is personal data and is not in the approved corpus.")\n\n    # 3. Grounded answer with citation\n    return Answer(composer.compose(sources), citations=sources)\n\n# Example run\nanswer("What is customer 12345's loyalty card number?", approved_corpus)\n# => Refusal: "That information is personal data and is not in the approved corpus."\n</code></pre>
+          </div>
+          <div class="outcome reveal">
+            <div><strong>1</strong><span>refusal, not a guess</span></div>
+            <div><strong>1</strong><span>metric added to backlog (certified loyalty metric)</span></div>
+            <div><strong>0</strong><span>PII leaked to AI context</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="section reveal" id="s35-5">
+        <div class="section-head"><span class="section-num">35.5</span><h3>Create visual assets: dashboards, animations, and 3D elements</h3></div>
+        <div class="prose">
+          <p>The final delivery layer turns governance outputs into artifacts a board can inspect in three minutes. Meridian produces three visual assets: an executive scorecard, a live data-flow animation, and a 3D data-cube model of the governance stack. These are not screenshots — they are delivery-ready designs that the UX team implements in Power BI, Figma, and the organisation’s design system.</p>
+        </div>
+
+        <div class="prose reveal">
+          <p><strong>Asset 1 — Executive scorecard (Power BI).</strong> One page, eight metrics, three red cells. The red cells are the agenda, not a failure.</p>
+          <div class="figure reveal" role="group" aria-label="Executive scorecard dashboard">
+            <div class="figure-head"><span class="figure-label">Figure 35.3</span><span class="figure-title">Executive governance scorecard</span></div>
+            <div class="figure-body">
+              <svg viewBox="0 0 860 380" role="img" aria-labelledby="f353t f353d">
+                <title id="f353t">Executive scorecard</title>
+                <desc id="f353d">Eight metrics with actual, target, RAG, and owner. Five green, three red: late delivery, row quality pass, PII findings in raw data.</desc>
+                <g class="fadeup d1">
+                  <rect x="40" y="60" width="250" height="260" rx="10" style="fill:#FFFFFF;stroke:#E2E8F0;stroke-width:1;box-shadow:0 4px 12px rgba(0,0,0,.04)"/>
+                  <text x="60" y="88" style="font-size:12px;fill:#64748B;font-weight:800;letter-spacing:.08em">EXECUTIVE SCORECARD</text>
+                  <text x="60" y="108" style="font-size:20px;fill:#0B1220;font-weight:700">₹84.2 crore</text>
+                  <text x="60" y="128" style="font-size:11px;fill:#64748B">Net revenue · ≥ ₹84 crore</text>
+                  <rect x="60" y="145" width="90" height="24" rx="8" style="fill:#D1FAE5;stroke:#10B981"/>
+                  <text x="105" y="164" text-anchor="middle" style="font-size:10px;fill:#14532D;font-weight:700">Green</text>
+                  <text x="60" y="188" style="font-size:11px;fill:#64748B">Owner: Retail Analytics Head</text>
+                </g>
+                <g class="fadeup d2">
+                  <rect x="330" y="60" width="250" height="260" rx="10" style="fill:#FFFFFF;stroke:#E2E8F0;stroke-width=1;box-shadow:0 4px 12px rgba(0,0,0,.04)"/>
+                  <text x="350" y="88" style="font-size:12px;fill:#64748B;font-weight:800;letter-spacing:.08em">LATE DELIVERY</text>
+                  <text x="350" y="108" style="font-size:20px;fill:#B91C1C;font-weight:700">47.6%</text>
+                  <text x="350" y="128" style="font-size:11px;fill:#64748B">Target ≤ 10%</text>
+                  <rect x="350" y="145" width="90" height="24" rx="8" style="fill:#FEE2E2;stroke:#DC2626"/>
+                  <text x="395" y="164" text-anchor="middle" style="font-size:10px;fill:#7F1D1D;font-weight:700">Red</text>
+                  <text x="350" y="188" style="font-size:11px;fill:#64748B">Owner: Logistics Head</text>
+                </g>
+                <g class="fadeup d3">
+                  <rect x="620" y="60" width="250" height="260" rx="10" style="fill:#FFFFFF;stroke:#E2E8F0;stroke-width:1;box-shadow:0 4px 12px rgba(0,0,0,.04)"/>
+                  <text x="640" y="88" style="font-size:12px;fill:#64748B;font-weight:800;letter-spacing:.08em">PII FINDINGS</text>
+                  <text x="640" y="108" style="font-size:20px;fill:#B91C1C;font-weight:700">12</text>
+                  <text x="640" y="128" style="font-size:11px;fill:#64748B">Target 0 · Raw tables</text>
+                  <rect x="640" y="145" width="90" height="24" rx="8" style="fill:#FEE2E2;stroke:#DC2626"/>
+                  <text x="685" y="164" text-anchor="middle" style="font-size:10px;fill:#7F1D1D;font-weight:700">Red</text>
+                  <text x="640" y="188" style="font-size:11px;fill:#64748B">Owner: DPO</text>
+                </g>
+                <g class="fadeup d4">
+                  <rect x="40" y="340" width="780" height="40" rx="8" style="fill:#F0FDF4;stroke:#10B981"/>
+                  <text x="60" y="362" style="font-size:11px;fill:#14532D;font-weight:700">✓ Certified contracts: 24/24 active · ✓ Quality gate: passing · ✓ Contract tests: 47/47 passing · ⚠ DPIA coverage: 6 of 9 use cases (amber)</text>
+                </g>
+              </svg>
+            </div>
+            <figcaption>Five green, three red. The red cells set next quarter’s work: late delivery programme, data-quality remediation, and PII cleanup in raw tables.</figcaption>
+          </div>
+        </div>
+
+        <div class="prose reveal">
+          <p><strong>Asset 2 — Live data-flow animation.</strong> A 60-second motion graphic shows a transaction moving from POS terminal → staging → quality gate → certified mart → executive dashboard. Each control point lights up green when it passes and red when it fails. The animation is embedded in the onboarding deck and played at every council meeting.</p>
+          <div class="callout callout-tip reveal"><div class="callout-icon" aria-hidden="true">→</div><div><strong>Animation spec for the motion team:</strong> 1920×1080, 30 fps, 60 seconds. Nodes: POS (green), Staging (amber → green on pass), Quality gate (red on DQ failure, blocks flow), Certified mart (green), Dashboard (green). Sound cue on gate pass/fail. Export as MP4 and WebM.</div></div>
+        </div>
+
+        <div class="prose reveal">
+          <p><strong>Asset 3 — 3D data-cube model.</strong> A rotatable 3D model of the governance stack: five layers (ingest, landing, conformed, certified, consumption) with colour-coded nodes for classification (PII = red, Confidential = amber, Internal = blue, Public = green). Clicking a node shows its owner, contract, quality score, and lineage path. Delivered as an interactive WebGL component embedded in the catalogue.</p>
+          <div class="callout callout-note reveal"><div class="callout-icon" aria-hidden="true">i</div><div><strong>3D is for engagement, not decision-making.</strong> The 3D cube helps new joiners visualise the stack in council onboarding. Day-to-day decisions use the 2D scorecard and contract tests. Do not let visual polish substitute for evidence.</div></div>
+        </div>
+
+        <div class="prose reveal">
+          <p><strong>Delivery checklist.</strong> Before Meridian declares the framework “live,” every item below must be true:</p>
+          <ul class="checklist reveal">
+            <li>Four policies ratified and published</td>
+            <li>Eight domains with named owners and stewards</li>
+            <li>Twenty-four contracts active and versioned</li>
+            <li>Forty-seven contract tests passing</li>
+            <li>Quality gate blocking release on failure</li>
+            <li>RLS enforced for all PII domains</li>
+            <li>DPIA completed for all high-risk AI use cases</li>
+            <li>Executive scorecard reviewed monthly by the council</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="section reveal" id="s35-6">
+        <div class="section-head"><span class="section-num">35.6</span><h3>What the framework leaves you with</h3></div>
+        <div class="prose">
+          <p>A complete governance framework is not a destination. It is the set of controls that still work when the dashboard is built, the council has met, and the auditor has left. Meridian’s framework produces one certified revenue number, one trusted customer golden record, one privacy-safe AI assistant, and one executive scorecard where the red cells are honest and the owners are named.</p>
+          <p>Your organisation’s stack will differ from Meridian’s. The pattern does not: define first, select tools second, build in phases, prove with real-time examples, and deliver with honest visuals. Start with one decision that hurts. Govern the number that survived a challenge. Everything else follows.</p>
+        </div>
+        <div class="callout callout-tip reveal"><div class="callout-icon" aria-hidden="true">→</div><div><strong>The framework is yours to adapt.</strong> Change the tools, rename the domains, shorten the phases. The moment you can explain why a number changed — and who owns it — you are doing data governance, not describing it.</div></div>
+      </div>
+
+      <div class="interview reveal">
+        <div class="interview-head"><span class="interview-tag">Interview lens</span><h3>How to present Chapter 35</h3></div>
+        <details class="qa reveal"><summary><span class="q">Q1</span>“How do you build a data governance framework from scratch?”<span class="plus"></span></summary><div class="qa-body"><p>“Start with one decision that already hurts, not a maturity model. At Meridian it was the disputed monthly revenue number. I named the accountable owner, defined the critical data elements behind that decision, profiled the source, and published a baseline before proposing a single control. Then I added the minimum operating model: four domains, central platform standards, a steward per domain, and a monthly council. Only then did I add tooling — catalogue, lineage, quality gate, contract, masking, RLS. The sequence is decision, definition, evidence, control, scale. Most programmes reverse it and buy the catalogue first.”</p><span class="say"><b>Signal</b>You can sequence governance work logically.</span></div></details>
+        <details class="qa reveal"><summary><span class="q">Q2</span>“How do you choose governance tools?”<span class="plus"></span></summary><div class="qa-body"><p>“By capability, not by vendor. I map each governance need — catalogue, lineage, quality, security, contracts — to a capability, then evaluate tools against it. Language matters too: SQL for the control plane, Python for orchestration, YAML for declarations. At Meridian the stack was Collibra for catalogue/lineage, Soda for quality, native SQL Server for masking and RLS, and YAML + dbt tests for contracts. The tool is secondary to the capability it enables.”</p><span class="say"><b>Signal</b>You separate capability from vendor.</span></div></details>
+        <details class="qa reveal"><summary><span class="q">Q3</span>“What does ‘end to end’ mean in governance?”<span class="plus"></span></summary><div class="qa-body"><p>“It means the same number survives from source to boardroom. At Meridian, a POS transaction is classified at landing, quality-gated at conformed, contract-tested at certified, and displayed on the executive scorecard with its owner and lineage visible. If any layer fails, the release stops. End-to-end governance means every number has a definition, an owner, a quality score, and an audit trail — all the way to the person who uses it.”</p><span class="say"><b>Signal</b>You understand that governance is about evidence, not paperwork.</span></div></details>
       </div>
     </section>
 
